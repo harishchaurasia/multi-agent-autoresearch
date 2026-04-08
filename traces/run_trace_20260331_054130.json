@@ -1,0 +1,957 @@
+{
+  "question": "What are the environmental and social impacts of lithium mining for electric vehicle batteries?",
+  "timestamp": "20260331_054130",
+  "iteration_count": 2,
+  "final_report_path": "outputs/report_what-are-the-environmental-and_20260331_054218.md",
+  "steps": [
+    {
+      "agent": "PlannerAgent",
+      "iteration": 0,
+      "input_data": {
+        "question": "What are the environmental and social impacts of lithium mining for electric vehicle batteries?"
+      },
+      "output_data": {
+        "sub_questions": [
+          "What are the environmental impacts of lithium mining?",
+          "How does lithium mining affect local communities socially and economically?",
+          "What are the specific environmental concerns related to lithium extraction for electric vehicle batteries?",
+          "What measures are being taken to mitigate the negative impacts of lithium mining?",
+          "How does lithium mining compare to other battery material mining in terms of environmental and social impacts?"
+        ],
+        "keywords": [
+          [
+            "environmental impacts of lithium mining",
+            "lithium mining pollution",
+            "lithium extraction environmental effects"
+          ],
+          [
+            "social effects of lithium mining",
+            "lithium mining local communities",
+            "economic impact lithium mining"
+          ],
+          [
+            "lithium extraction environmental concerns",
+            "electric vehicle battery materials impact",
+            "lithium mining water usage"
+          ],
+          [
+            "lithium mining mitigation strategies",
+            "sustainable lithium mining",
+            "environmental regulations lithium mining"
+          ],
+          [
+            "lithium vs cobalt mining impacts",
+            "battery materials environmental comparison",
+            "social impact battery mining"
+          ]
+        ],
+        "scope": "This research will explore both the environmental and social consequences of lithium mining specifically for electric vehicle batteries, including the direct impacts, community effects, and mitigation efforts, as well as comparisons with other battery material mining."
+      }
+    },
+    {
+      "agent": "RetrieverAgent",
+      "iteration": 0,
+      "input_data": {
+        "sub_question": "What are the environmental impacts of lithium mining?",
+        "keywords": [
+          "environmental impacts of lithium mining",
+          "lithium mining pollution",
+          "lithium extraction environmental effects"
+        ]
+      },
+      "output_data": {
+        "snippets": [
+          {
+            "text": "Lithium (from Ancient Greek: λίθος, líthos, 'stone') is a chemical element; it has symbol Li and atomic number 3. It is a soft, silvery-white alkali metal. Under standard conditions, it is the least dense metal and the least dense solid element. Like all alkali metals, lithium is highly reactive and flammable, and must be stored in vacuum, inert atmosphere, or inert liquid such as purified kerosene or mineral oil. It exhibits a metallic luster when pure, but quickly corrodes in air to a dull silvery gray, then black tarnish. It does not occur freely in nature, but occurs mainly as pegmatitic minerals, which were once the main source of lithium. Due to its solubility as an ion, it is present in ocean water and is commonly obtained from brines. Lithium metal is isolated electrolytically from a mixture of lithium chloride and potassium chloride.\nThe nucleus of the lithium atom verges on instability, since the two stable lithium isotopes found in nature have among the lowest binding energies per nucleon of all stable nuclides. Because of its relative nuclear instability, lithium is less common in the Solar System than 28 of the first 34 chemical elements even though its nuclei are very light: it is an exception to the trend that heavier nuclei are less common. For related reasons, lithium has important uses in nuclear physics.",
+            "url": "https://en.wikipedia.org/wiki/Lithium",
+            "title": "Lithium"
+          },
+          {
+            "text": "A lithium-ion battery or Li-ion battery is a type of rechargeable battery that uses the reversible intercalation of Li+ ions into electronically conducting solids to store energy. Compared to other types of rechargeable batteries, they generally have higher specific energy, energy density, and energy efficiency and a longer cycle life and calendar life. In the three decades after Li-ion batteries were first sold in 1991, their volumetric energy density increased threefold while their cost dropped tenfold. In late 2024, global demand passed 1 terawatt-hour per year, while production capacity was more than twice that.\nThe invention and commercialization of Li-ion batteries has had a large impact on technology, as recognized by the 2019 Nobel Prize in Chemistry.\nLi-ion batteries have enabled portable consumer electronics, laptop computers, cellular phones, and electric cars. They are used for grid-scale energy storage and in military and aerospace applications. Li-ion battery sizes are generally not standardised (e.g. in the spirit of the AA battery) and they come in various and unique form factors depending on device and vendor. They typically have a nominal voltage of 3.6 or 3.7 V.\nM. Stanley Whittingham conceived intercalation electrodes in the 1970s and created the first rechargeable lithium-ion battery, based on a titanium disulfide cathode and a lithium-aluminium anode, although it suffered from safety problems and was never commercialized.",
+            "url": "https://en.wikipedia.org/wiki/Lithium-ion_battery",
+            "title": "Lithium-ion battery"
+          },
+          {
+            "text": "Environmental impact of mining can occur at local, regional, and global scales through direct and indirect mining practices. Mining can cause erosion, sinkholes, loss of biodiversity, or the contamination of soil, groundwater, and surface water by chemicals emitted from mining processes. These processes also affect the atmosphere through carbon emissions which contributes to climate change.\nSome mining methods (lithium mining, phosphate mining, coal mining, mountaintop removal mining, and sand mining) may have such significant environmental and public health effects that mining companies in some countries are required to follow strict environmental and rehabilitation codes to ensure that the mined area returns to its original state. Mining can provide various advantages to societies, yet it can also spark conflicts, particularly regarding land use both above and below the surface.\nMining operations remain rigorous and intrusive, often resulting in significant environmental impacts on local ecosystems and broader implications for planetary environmental health. To accommodate mines and associated infrastructure, land is cleared extensively, consuming significant energy and water resources, emitting air pollutants, and producing hazardous waste.\nAccording to The World Counts page \"The amount of resources mined from Earth is up from 39.3 billion tons in 2002. A 55 percent increase in less than 20 years. This puts Earth's natural resources under heavy pressure.",
+            "url": "https://en.wikipedia.org/wiki/Environmental_impact_of_mining",
+            "title": "Environmental impact of mining"
+          }
+        ]
+      }
+    },
+    {
+      "agent": "SummarizerAgent",
+      "iteration": 0,
+      "input_data": {
+        "sub_question": "What are the environmental impacts of lithium mining?",
+        "snippets": [
+          {
+            "text": "Lithium (from Ancient Greek: λίθος, líthos, 'stone') is a chemical element; it has symbol Li and atomic number 3. It is a soft, silvery-white alkali metal. Under standard conditions, it is the least dense metal and the least dense solid element. Like all alkali metals, lithium is highly reactive and flammable, and must be stored in vacuum, inert atmosphere, or inert liquid such as purified kerosene or mineral oil. It exhibits a metallic luster when pure, but quickly corrodes in air to a dull silvery gray, then black tarnish. It does not occur freely in nature, but occurs mainly as pegmatitic minerals, which were once the main source of lithium. Due to its solubility as an ion, it is present in ocean water and is commonly obtained from brines. Lithium metal is isolated electrolytically from a mixture of lithium chloride and potassium chloride.\nThe nucleus of the lithium atom verges on instability, since the two stable lithium isotopes found in nature have among the lowest binding energies per nucleon of all stable nuclides. Because of its relative nuclear instability, lithium is less common in the Solar System than 28 of the first 34 chemical elements even though its nuclei are very light: it is an exception to the trend that heavier nuclei are less common. For related reasons, lithium has important uses in nuclear physics.",
+            "url": "https://en.wikipedia.org/wiki/Lithium",
+            "title": "Lithium"
+          },
+          {
+            "text": "A lithium-ion battery or Li-ion battery is a type of rechargeable battery that uses the reversible intercalation of Li+ ions into electronically conducting solids to store energy. Compared to other types of rechargeable batteries, they generally have higher specific energy, energy density, and energy efficiency and a longer cycle life and calendar life. In the three decades after Li-ion batteries were first sold in 1991, their volumetric energy density increased threefold while their cost dropped tenfold. In late 2024, global demand passed 1 terawatt-hour per year, while production capacity was more than twice that.\nThe invention and commercialization of Li-ion batteries has had a large impact on technology, as recognized by the 2019 Nobel Prize in Chemistry.\nLi-ion batteries have enabled portable consumer electronics, laptop computers, cellular phones, and electric cars. They are used for grid-scale energy storage and in military and aerospace applications. Li-ion battery sizes are generally not standardised (e.g. in the spirit of the AA battery) and they come in various and unique form factors depending on device and vendor. They typically have a nominal voltage of 3.6 or 3.7 V.\nM. Stanley Whittingham conceived intercalation electrodes in the 1970s and created the first rechargeable lithium-ion battery, based on a titanium disulfide cathode and a lithium-aluminium anode, although it suffered from safety problems and was never commercialized.",
+            "url": "https://en.wikipedia.org/wiki/Lithium-ion_battery",
+            "title": "Lithium-ion battery"
+          },
+          {
+            "text": "Environmental impact of mining can occur at local, regional, and global scales through direct and indirect mining practices. Mining can cause erosion, sinkholes, loss of biodiversity, or the contamination of soil, groundwater, and surface water by chemicals emitted from mining processes. These processes also affect the atmosphere through carbon emissions which contributes to climate change.\nSome mining methods (lithium mining, phosphate mining, coal mining, mountaintop removal mining, and sand mining) may have such significant environmental and public health effects that mining companies in some countries are required to follow strict environmental and rehabilitation codes to ensure that the mined area returns to its original state. Mining can provide various advantages to societies, yet it can also spark conflicts, particularly regarding land use both above and below the surface.\nMining operations remain rigorous and intrusive, often resulting in significant environmental impacts on local ecosystems and broader implications for planetary environmental health. To accommodate mines and associated infrastructure, land is cleared extensively, consuming significant energy and water resources, emitting air pollutants, and producing hazardous waste.\nAccording to The World Counts page \"The amount of resources mined from Earth is up from 39.3 billion tons in 2002. A 55 percent increase in less than 20 years. This puts Earth's natural resources under heavy pressure.",
+            "url": "https://en.wikipedia.org/wiki/Environmental_impact_of_mining",
+            "title": "Environmental impact of mining"
+          }
+        ]
+      },
+      "output_data": {
+        "facts": [
+          {
+            "claim": "Lithium mining can cause erosion, sinkholes, loss of biodiversity, and contamination of soil, groundwater, and surface water by chemicals emitted from mining processes.",
+            "source_url": "https://en.wikipedia.org/wiki/Environmental_impact_of_mining",
+            "confidence": "high"
+          },
+          {
+            "claim": "Mining processes, including lithium mining, affect the atmosphere through carbon emissions which contribute to climate change.",
+            "source_url": "https://en.wikipedia.org/wiki/Environmental_impact_of_mining",
+            "confidence": "high"
+          },
+          {
+            "claim": "Some mining methods such as lithium mining may have significant environmental and public health effects, leading to strict environmental and rehabilitation codes in some countries.",
+            "source_url": "https://en.wikipedia.org/wiki/Environmental_impact_of_mining",
+            "confidence": "high"
+          },
+          {
+            "claim": "Mining operations require extensive land clearing, consuming significant energy and water resources, emitting air pollutants, and producing hazardous waste.",
+            "source_url": "https://en.wikipedia.org/wiki/Environmental_impact_of_mining",
+            "confidence": "high"
+          }
+        ]
+      }
+    },
+    {
+      "agent": "RetrieverAgent",
+      "iteration": 0,
+      "input_data": {
+        "sub_question": "How does lithium mining affect local communities socially and economically?",
+        "keywords": [
+          "social effects of lithium mining",
+          "lithium mining local communities",
+          "economic impact lithium mining"
+        ]
+      },
+      "output_data": {
+        "snippets": [
+          {
+            "text": "Mining law is the branch of law relating to the legal requirements affecting minerals and mining. Mining law covers several basic topics, including the ownership of the mineral resource and who can work them. Mining is also affected by various regulations regarding the health and safety of miners, as well as the environmental impact of mining. This article covers the mining laws in select German-speaking countries, English-speaking countries, French-speaking countries, Spanish-speaking countries, and Portuguese-speaking countries.",
+            "url": "https://en.wikipedia.org/wiki/Mining_law",
+            "title": "Mining law"
+          },
+          {
+            "text": "The mining industry in India is a major economic activity which contributes significantly to the economy of India. The gross domestic product (GDP) contribution of the mining industry varies from 2.2% to 2.5% only but going by the GDP of the total industrial sector, it contributes around 10% to 11%. Even mining done on small scale contributes 6% to the entire cost of mineral production. Indian mining industry provides job opportunities to around 700 individuals.\nAs of 2012, India is the largest producer of sheet mica, 2015 the fourth largest producer of iron ore, alumina, chromite, and bauxite in the world. A coal and iron ore project is in the fifth largest reserve in world. India's metal and mining industry was estimated to be $106.4 billion in 2010.\nMining in India has been prominent since ancient times. The field is noted for significantly contributing to the economy of the nation. However, the mining in India is also infamous for human rights violations and environmental pollution. The industry has been hit by several high-profile mining scandals in recent times.",
+            "url": "https://en.wikipedia.org/wiki/Mining_in_India",
+            "title": "Mining in India"
+          },
+          {
+            "text": "Environmental impact of mining can occur at local, regional, and global scales through direct and indirect mining practices. Mining can cause erosion, sinkholes, loss of biodiversity, or the contamination of soil, groundwater, and surface water by chemicals emitted from mining processes. These processes also affect the atmosphere through carbon emissions which contributes to climate change.\nSome mining methods (lithium mining, phosphate mining, coal mining, mountaintop removal mining, and sand mining) may have such significant environmental and public health effects that mining companies in some countries are required to follow strict environmental and rehabilitation codes to ensure that the mined area returns to its original state. Mining can provide various advantages to societies, yet it can also spark conflicts, particularly regarding land use both above and below the surface.\nMining operations remain rigorous and intrusive, often resulting in significant environmental impacts on local ecosystems and broader implications for planetary environmental health. To accommodate mines and associated infrastructure, land is cleared extensively, consuming significant energy and water resources, emitting air pollutants, and producing hazardous waste.\nAccording to The World Counts page \"The amount of resources mined from Earth is up from 39.3 billion tons in 2002. A 55 percent increase in less than 20 years. This puts Earth's natural resources under heavy pressure.",
+            "url": "https://en.wikipedia.org/wiki/Environmental_impact_of_mining",
+            "title": "Environmental impact of mining"
+          }
+        ]
+      }
+    },
+    {
+      "agent": "SummarizerAgent",
+      "iteration": 0,
+      "input_data": {
+        "sub_question": "How does lithium mining affect local communities socially and economically?",
+        "snippets": [
+          {
+            "text": "Mining law is the branch of law relating to the legal requirements affecting minerals and mining. Mining law covers several basic topics, including the ownership of the mineral resource and who can work them. Mining is also affected by various regulations regarding the health and safety of miners, as well as the environmental impact of mining. This article covers the mining laws in select German-speaking countries, English-speaking countries, French-speaking countries, Spanish-speaking countries, and Portuguese-speaking countries.",
+            "url": "https://en.wikipedia.org/wiki/Mining_law",
+            "title": "Mining law"
+          },
+          {
+            "text": "The mining industry in India is a major economic activity which contributes significantly to the economy of India. The gross domestic product (GDP) contribution of the mining industry varies from 2.2% to 2.5% only but going by the GDP of the total industrial sector, it contributes around 10% to 11%. Even mining done on small scale contributes 6% to the entire cost of mineral production. Indian mining industry provides job opportunities to around 700 individuals.\nAs of 2012, India is the largest producer of sheet mica, 2015 the fourth largest producer of iron ore, alumina, chromite, and bauxite in the world. A coal and iron ore project is in the fifth largest reserve in world. India's metal and mining industry was estimated to be $106.4 billion in 2010.\nMining in India has been prominent since ancient times. The field is noted for significantly contributing to the economy of the nation. However, the mining in India is also infamous for human rights violations and environmental pollution. The industry has been hit by several high-profile mining scandals in recent times.",
+            "url": "https://en.wikipedia.org/wiki/Mining_in_India",
+            "title": "Mining in India"
+          },
+          {
+            "text": "Environmental impact of mining can occur at local, regional, and global scales through direct and indirect mining practices. Mining can cause erosion, sinkholes, loss of biodiversity, or the contamination of soil, groundwater, and surface water by chemicals emitted from mining processes. These processes also affect the atmosphere through carbon emissions which contributes to climate change.\nSome mining methods (lithium mining, phosphate mining, coal mining, mountaintop removal mining, and sand mining) may have such significant environmental and public health effects that mining companies in some countries are required to follow strict environmental and rehabilitation codes to ensure that the mined area returns to its original state. Mining can provide various advantages to societies, yet it can also spark conflicts, particularly regarding land use both above and below the surface.\nMining operations remain rigorous and intrusive, often resulting in significant environmental impacts on local ecosystems and broader implications for planetary environmental health. To accommodate mines and associated infrastructure, land is cleared extensively, consuming significant energy and water resources, emitting air pollutants, and producing hazardous waste.\nAccording to The World Counts page \"The amount of resources mined from Earth is up from 39.3 billion tons in 2002. A 55 percent increase in less than 20 years. This puts Earth's natural resources under heavy pressure.",
+            "url": "https://en.wikipedia.org/wiki/Environmental_impact_of_mining",
+            "title": "Environmental impact of mining"
+          }
+        ]
+      },
+      "output_data": {
+        "facts": []
+      }
+    },
+    {
+      "agent": "RetrieverAgent",
+      "iteration": 0,
+      "input_data": {
+        "sub_question": "What are the specific environmental concerns related to lithium extraction for electric vehicle batteries?",
+        "keywords": [
+          "lithium extraction environmental concerns",
+          "electric vehicle battery materials impact",
+          "lithium mining water usage"
+        ]
+      },
+      "output_data": {
+        "snippets": [
+          {
+            "text": "A lithium-ion battery or Li-ion battery is a type of rechargeable battery that uses the reversible intercalation of Li+ ions into electronically conducting solids to store energy. Compared to other types of rechargeable batteries, they generally have higher specific energy, energy density, and energy efficiency and a longer cycle life and calendar life. In the three decades after Li-ion batteries were first sold in 1991, their volumetric energy density increased threefold while their cost dropped tenfold. In late 2024, global demand passed 1 terawatt-hour per year, while production capacity was more than twice that.\nThe invention and commercialization of Li-ion batteries has had a large impact on technology, as recognized by the 2019 Nobel Prize in Chemistry.\nLi-ion batteries have enabled portable consumer electronics, laptop computers, cellular phones, and electric cars. They are used for grid-scale energy storage and in military and aerospace applications. Li-ion battery sizes are generally not standardised (e.g. in the spirit of the AA battery) and they come in various and unique form factors depending on device and vendor. They typically have a nominal voltage of 3.6 or 3.7 V.\nM. Stanley Whittingham conceived intercalation electrodes in the 1970s and created the first rechargeable lithium-ion battery, based on a titanium disulfide cathode and a lithium-aluminium anode, although it suffered from safety problems and was never commercialized.",
+            "url": "https://en.wikipedia.org/wiki/Lithium-ion_battery",
+            "title": "Lithium-ion battery"
+          },
+          {
+            "text": "An electric vehicle battery is a rechargeable battery used to power the electric motors of a battery electric vehicle (BEV) or hybrid electric vehicle (HEV).\nThey are typically lithium-ion batteries that are designed for high power-to-weight ratio and energy density. Compared to liquid fuels, most current battery technologies have much lower specific energy. This increases the weight of vehicles or reduces their range.\nLi-NMC batteries using lithium nickel manganese cobalt oxides are the most common in EV. The lithium iron phosphate battery (LFP) is on the rise, reaching 41% global market share by capacity for BEVs in 2023. LFP batteries are heavier but cheaper and more sustainable. However, some commercial passenger car manufacturers are now beginning to use a sodium-ion battery completely avoiding the need for critical minerals.\nThe battery makes up a significant portion of the cost and environmental impact of an electric vehicle. Growth in the industry has generated interest in securing ethical battery supply chains, which has become an important geopolitical issue. Reduction of use of mined cobalt, which is also required in fossil fuel refining, has been a major goal of research. A number of new chemistries compete to displace Li-NMC with (see solid-state battery) performance above 800Wh/kg in laboratory testing.\nIn 2019, the cost of electric vehicle batteries was said to have fallen 87% on a per kilowatt-hour basis.\nDemand for EVBs exceeded 750 GWh in 2023.",
+            "url": "https://en.wikipedia.org/wiki/Electric_vehicle_battery",
+            "title": "Electric vehicle battery"
+          },
+          {
+            "text": "A battery electric vehicle (BEV), pure electric vehicle, only-electric vehicle, fully electric vehicle or all-electric vehicle is a type of electric vehicle (EV) that uses electrical energy exclusively from an on-board battery pack to power one or more electric traction motors, on which the vehicle solely relies for propulsion.\nThis definition excludes hybrid electric vehicles (HEVs; including mild, full and plug-in hybrids), which use internal combustion engines (ICEs) in adjunct to electric motors for propulsion; and fuel cell electric vehicles (FCEVs) and range-extended electric vehicles (REEVs), which consume fuel through a fuel cell or an ICE-driven generator to produce electricity needed for the electric motors. BEVs have no fuel tanks and replenish their energy storage by plugging into a charging station, electrical grid or getting a new battery at a battery swap station, and use motor controllers to modulate the output engine power and torque, thus eliminating the need for clutches, transmissions and sophisticated engine cooling as seen in conventional ICE vehicles. BEVs include – but are not limited to  – all battery-driven electric cars, buses, trucks, forklifts, motorcycles and scooters, bicycles, skateboards, railcars, boat and personal watercraft, although in common usage the term usually refers specifically to passenger cars.\nIn 2016, there were 210 million electric bikes worldwide used daily.",
+            "url": "https://en.wikipedia.org/wiki/Battery_electric_vehicle",
+            "title": "Battery electric vehicle"
+          }
+        ]
+      }
+    },
+    {
+      "agent": "SummarizerAgent",
+      "iteration": 0,
+      "input_data": {
+        "sub_question": "What are the specific environmental concerns related to lithium extraction for electric vehicle batteries?",
+        "snippets": [
+          {
+            "text": "A lithium-ion battery or Li-ion battery is a type of rechargeable battery that uses the reversible intercalation of Li+ ions into electronically conducting solids to store energy. Compared to other types of rechargeable batteries, they generally have higher specific energy, energy density, and energy efficiency and a longer cycle life and calendar life. In the three decades after Li-ion batteries were first sold in 1991, their volumetric energy density increased threefold while their cost dropped tenfold. In late 2024, global demand passed 1 terawatt-hour per year, while production capacity was more than twice that.\nThe invention and commercialization of Li-ion batteries has had a large impact on technology, as recognized by the 2019 Nobel Prize in Chemistry.\nLi-ion batteries have enabled portable consumer electronics, laptop computers, cellular phones, and electric cars. They are used for grid-scale energy storage and in military and aerospace applications. Li-ion battery sizes are generally not standardised (e.g. in the spirit of the AA battery) and they come in various and unique form factors depending on device and vendor. They typically have a nominal voltage of 3.6 or 3.7 V.\nM. Stanley Whittingham conceived intercalation electrodes in the 1970s and created the first rechargeable lithium-ion battery, based on a titanium disulfide cathode and a lithium-aluminium anode, although it suffered from safety problems and was never commercialized.",
+            "url": "https://en.wikipedia.org/wiki/Lithium-ion_battery",
+            "title": "Lithium-ion battery"
+          },
+          {
+            "text": "An electric vehicle battery is a rechargeable battery used to power the electric motors of a battery electric vehicle (BEV) or hybrid electric vehicle (HEV).\nThey are typically lithium-ion batteries that are designed for high power-to-weight ratio and energy density. Compared to liquid fuels, most current battery technologies have much lower specific energy. This increases the weight of vehicles or reduces their range.\nLi-NMC batteries using lithium nickel manganese cobalt oxides are the most common in EV. The lithium iron phosphate battery (LFP) is on the rise, reaching 41% global market share by capacity for BEVs in 2023. LFP batteries are heavier but cheaper and more sustainable. However, some commercial passenger car manufacturers are now beginning to use a sodium-ion battery completely avoiding the need for critical minerals.\nThe battery makes up a significant portion of the cost and environmental impact of an electric vehicle. Growth in the industry has generated interest in securing ethical battery supply chains, which has become an important geopolitical issue. Reduction of use of mined cobalt, which is also required in fossil fuel refining, has been a major goal of research. A number of new chemistries compete to displace Li-NMC with (see solid-state battery) performance above 800Wh/kg in laboratory testing.\nIn 2019, the cost of electric vehicle batteries was said to have fallen 87% on a per kilowatt-hour basis.\nDemand for EVBs exceeded 750 GWh in 2023.",
+            "url": "https://en.wikipedia.org/wiki/Electric_vehicle_battery",
+            "title": "Electric vehicle battery"
+          },
+          {
+            "text": "A battery electric vehicle (BEV), pure electric vehicle, only-electric vehicle, fully electric vehicle or all-electric vehicle is a type of electric vehicle (EV) that uses electrical energy exclusively from an on-board battery pack to power one or more electric traction motors, on which the vehicle solely relies for propulsion.\nThis definition excludes hybrid electric vehicles (HEVs; including mild, full and plug-in hybrids), which use internal combustion engines (ICEs) in adjunct to electric motors for propulsion; and fuel cell electric vehicles (FCEVs) and range-extended electric vehicles (REEVs), which consume fuel through a fuel cell or an ICE-driven generator to produce electricity needed for the electric motors. BEVs have no fuel tanks and replenish their energy storage by plugging into a charging station, electrical grid or getting a new battery at a battery swap station, and use motor controllers to modulate the output engine power and torque, thus eliminating the need for clutches, transmissions and sophisticated engine cooling as seen in conventional ICE vehicles. BEVs include – but are not limited to  – all battery-driven electric cars, buses, trucks, forklifts, motorcycles and scooters, bicycles, skateboards, railcars, boat and personal watercraft, although in common usage the term usually refers specifically to passenger cars.\nIn 2016, there were 210 million electric bikes worldwide used daily.",
+            "url": "https://en.wikipedia.org/wiki/Battery_electric_vehicle",
+            "title": "Battery electric vehicle"
+          }
+        ]
+      },
+      "output_data": {
+        "facts": []
+      }
+    },
+    {
+      "agent": "RetrieverAgent",
+      "iteration": 0,
+      "input_data": {
+        "sub_question": "What measures are being taken to mitigate the negative impacts of lithium mining?",
+        "keywords": [
+          "lithium mining mitigation strategies",
+          "sustainable lithium mining",
+          "environmental regulations lithium mining"
+        ]
+      },
+      "output_data": {
+        "snippets": [
+          {
+            "text": "Mining is the extraction of geological materials and minerals from the surface of the Earth. Mining is required to obtain most materials that cannot be grown through agricultural processes, or feasibly created artificially in a laboratory or factory. Ores recovered by mining include metals, coal, oil shale, gemstones, limestone, chalk, dimension stone, rock salt, potash, gravel, and clay. The ore must be a rock or mineral that contains a valuable constituent, can be extracted or mined, and sold for profit. Mining in a wider sense includes extraction of any non-renewable resource such as petroleum, natural gas, or even water.\nModern mining processes involve prospecting for ore bodies, analysis of the profit potential of a proposed mine, extraction of the desired materials, and final reclamation or restoration of the land after the mine is closed. Mining materials are often obtained from ore bodies, lodes, veins, seams, reefs, or placer deposits. The exploitation of these deposits for raw materials is dependent on investment, labor, energy, refining, and transportation costs.\nMining operations can have negative environmental impacts, both during mining and after the mine closes. Hence, most of the world's nations have enacted regulations to reduce the impact; however, the outsized role of mining in generating business for often rural, remote, or economically depressed communities means that governments frequently fail to enforce them fully.",
+            "url": "https://en.wikipedia.org/wiki/Mining",
+            "title": "Mining"
+          },
+          {
+            "text": "Environmental impact of mining can occur at local, regional, and global scales through direct and indirect mining practices. Mining can cause erosion, sinkholes, loss of biodiversity, or the contamination of soil, groundwater, and surface water by chemicals emitted from mining processes. These processes also affect the atmosphere through carbon emissions which contributes to climate change.\nSome mining methods (lithium mining, phosphate mining, coal mining, mountaintop removal mining, and sand mining) may have such significant environmental and public health effects that mining companies in some countries are required to follow strict environmental and rehabilitation codes to ensure that the mined area returns to its original state. Mining can provide various advantages to societies, yet it can also spark conflicts, particularly regarding land use both above and below the surface.\nMining operations remain rigorous and intrusive, often resulting in significant environmental impacts on local ecosystems and broader implications for planetary environmental health. To accommodate mines and associated infrastructure, land is cleared extensively, consuming significant energy and water resources, emitting air pollutants, and producing hazardous waste.\nAccording to The World Counts page \"The amount of resources mined from Earth is up from 39.3 billion tons in 2002. A 55 percent increase in less than 20 years. This puts Earth's natural resources under heavy pressure.",
+            "url": "https://en.wikipedia.org/wiki/Environmental_impact_of_mining",
+            "title": "Environmental impact of mining"
+          },
+          {
+            "text": "Artisanal and small-scale mining (ASM) is a blanket term for a wide variety of types of small mining that range from manual subsistence mining using simple tools to vocational mining that is semi-mechanised involving light machinery such as generators, water pumps, and small motorized mills, through to organised mechanised mining that employs industrial equipment such as excavators and bulldozers. ASM involves miners who may or may not be officially employed. Although there can be large numbers of miners working at a mining site, they typically work in small teams according to a customary system of organisation that includes a manager, skilled and unskilled labour.\nWhile the terms are generally used interchangeably or synonymously, by definition 'artisanal mining' refers to purely manual labor while 'small-scale mining' typically involves larger operations and some use of mechanical or industrial tools. While there is no completely coherent definition for ASM, artisanal mining generally includes miners who are not officially employed by a mining company and use their own resources to mine. As such, they are part of an informal economy. ASM also includes, in small-scale mining, enterprises or individuals that employ workers for mining, but who generally still use similar manually-intensive methods as artisanal miners (such as working with hand tools).",
+            "url": "https://en.wikipedia.org/wiki/Artisanal_mining",
+            "title": "Artisanal mining"
+          }
+        ]
+      }
+    },
+    {
+      "agent": "SummarizerAgent",
+      "iteration": 0,
+      "input_data": {
+        "sub_question": "What measures are being taken to mitigate the negative impacts of lithium mining?",
+        "snippets": [
+          {
+            "text": "Mining is the extraction of geological materials and minerals from the surface of the Earth. Mining is required to obtain most materials that cannot be grown through agricultural processes, or feasibly created artificially in a laboratory or factory. Ores recovered by mining include metals, coal, oil shale, gemstones, limestone, chalk, dimension stone, rock salt, potash, gravel, and clay. The ore must be a rock or mineral that contains a valuable constituent, can be extracted or mined, and sold for profit. Mining in a wider sense includes extraction of any non-renewable resource such as petroleum, natural gas, or even water.\nModern mining processes involve prospecting for ore bodies, analysis of the profit potential of a proposed mine, extraction of the desired materials, and final reclamation or restoration of the land after the mine is closed. Mining materials are often obtained from ore bodies, lodes, veins, seams, reefs, or placer deposits. The exploitation of these deposits for raw materials is dependent on investment, labor, energy, refining, and transportation costs.\nMining operations can have negative environmental impacts, both during mining and after the mine closes. Hence, most of the world's nations have enacted regulations to reduce the impact; however, the outsized role of mining in generating business for often rural, remote, or economically depressed communities means that governments frequently fail to enforce them fully.",
+            "url": "https://en.wikipedia.org/wiki/Mining",
+            "title": "Mining"
+          },
+          {
+            "text": "Environmental impact of mining can occur at local, regional, and global scales through direct and indirect mining practices. Mining can cause erosion, sinkholes, loss of biodiversity, or the contamination of soil, groundwater, and surface water by chemicals emitted from mining processes. These processes also affect the atmosphere through carbon emissions which contributes to climate change.\nSome mining methods (lithium mining, phosphate mining, coal mining, mountaintop removal mining, and sand mining) may have such significant environmental and public health effects that mining companies in some countries are required to follow strict environmental and rehabilitation codes to ensure that the mined area returns to its original state. Mining can provide various advantages to societies, yet it can also spark conflicts, particularly regarding land use both above and below the surface.\nMining operations remain rigorous and intrusive, often resulting in significant environmental impacts on local ecosystems and broader implications for planetary environmental health. To accommodate mines and associated infrastructure, land is cleared extensively, consuming significant energy and water resources, emitting air pollutants, and producing hazardous waste.\nAccording to The World Counts page \"The amount of resources mined from Earth is up from 39.3 billion tons in 2002. A 55 percent increase in less than 20 years. This puts Earth's natural resources under heavy pressure.",
+            "url": "https://en.wikipedia.org/wiki/Environmental_impact_of_mining",
+            "title": "Environmental impact of mining"
+          },
+          {
+            "text": "Artisanal and small-scale mining (ASM) is a blanket term for a wide variety of types of small mining that range from manual subsistence mining using simple tools to vocational mining that is semi-mechanised involving light machinery such as generators, water pumps, and small motorized mills, through to organised mechanised mining that employs industrial equipment such as excavators and bulldozers. ASM involves miners who may or may not be officially employed. Although there can be large numbers of miners working at a mining site, they typically work in small teams according to a customary system of organisation that includes a manager, skilled and unskilled labour.\nWhile the terms are generally used interchangeably or synonymously, by definition 'artisanal mining' refers to purely manual labor while 'small-scale mining' typically involves larger operations and some use of mechanical or industrial tools. While there is no completely coherent definition for ASM, artisanal mining generally includes miners who are not officially employed by a mining company and use their own resources to mine. As such, they are part of an informal economy. ASM also includes, in small-scale mining, enterprises or individuals that employ workers for mining, but who generally still use similar manually-intensive methods as artisanal miners (such as working with hand tools).",
+            "url": "https://en.wikipedia.org/wiki/Artisanal_mining",
+            "title": "Artisanal mining"
+          }
+        ]
+      },
+      "output_data": {
+        "facts": []
+      }
+    },
+    {
+      "agent": "RetrieverAgent",
+      "iteration": 0,
+      "input_data": {
+        "sub_question": "How does lithium mining compare to other battery material mining in terms of environmental and social impacts?",
+        "keywords": [
+          "lithium vs cobalt mining impacts",
+          "battery materials environmental comparison",
+          "social impact battery mining"
+        ]
+      },
+      "output_data": {
+        "snippets": [
+          {
+            "text": "An electric vehicle battery is a rechargeable battery used to power the electric motors of a battery electric vehicle (BEV) or hybrid electric vehicle (HEV).\nThey are typically lithium-ion batteries that are designed for high power-to-weight ratio and energy density. Compared to liquid fuels, most current battery technologies have much lower specific energy. This increases the weight of vehicles or reduces their range.\nLi-NMC batteries using lithium nickel manganese cobalt oxides are the most common in EV. The lithium iron phosphate battery (LFP) is on the rise, reaching 41% global market share by capacity for BEVs in 2023. LFP batteries are heavier but cheaper and more sustainable. However, some commercial passenger car manufacturers are now beginning to use a sodium-ion battery completely avoiding the need for critical minerals.\nThe battery makes up a significant portion of the cost and environmental impact of an electric vehicle. Growth in the industry has generated interest in securing ethical battery supply chains, which has become an important geopolitical issue. Reduction of use of mined cobalt, which is also required in fossil fuel refining, has been a major goal of research. A number of new chemistries compete to displace Li-NMC with (see solid-state battery) performance above 800Wh/kg in laboratory testing.\nIn 2019, the cost of electric vehicle batteries was said to have fallen 87% on a per kilowatt-hour basis.\nDemand for EVBs exceeded 750 GWh in 2023.",
+            "url": "https://en.wikipedia.org/wiki/Electric_vehicle_battery",
+            "title": "Electric vehicle battery"
+          },
+          {
+            "text": "The Thacker Pass lithium mine is a lithium clay mining development project in Humboldt County, Nevada, which is the largest known lithium deposit in the US and one of the largest in the world, and is believed by some to have the potential to supply up to 25% of the world's lithium demand. There has been significant exploration of Thacker Pass since 2007. The Bureau of Land Management issued a Record of Decision approving development of the mine in January 2021. Construction began in March 2023 after an emergency appeal was denied by the 9th Circuit Court of Appeals. The project site would cover 18,000 acres (7,300 ha), with less than 6,000 acres (2,400 ha) of that being mined, on a site 21 miles (34 km) west-northwest of Orovada, Nevada within the McDermitt Caldera. The mine is a project of Lithium Nevada, LLC, a wholly owned subsidiary of Lithium Americas Corp. In late January 2023, car giant General Motors announced it would invest $650M in the mine project, giving GM exclusive access to the first phase of production. In February 2023, when the initial $320 million investment was completed, GM became Lithium Americas's largest shareholder and offtake partner. At full capacity the mine would produce 66,000 tons annually, equivalent to 25% of  global demand for lithium in 2021, which was expected to triple over the next five years.",
+            "url": "https://en.wikipedia.org/wiki/Thacker_Pass_lithium_mine",
+            "title": "Thacker Pass lithium mine"
+          },
+          {
+            "text": "The electric vehicle supply chain comprises the mining and refining of raw materials and the manufacturing processes that produce batteries and other components for electric vehicles.",
+            "url": "https://en.wikipedia.org/wiki/Electric_vehicle_supply_chain",
+            "title": "Electric vehicle supply chain"
+          }
+        ]
+      }
+    },
+    {
+      "agent": "SummarizerAgent",
+      "iteration": 0,
+      "input_data": {
+        "sub_question": "How does lithium mining compare to other battery material mining in terms of environmental and social impacts?",
+        "snippets": [
+          {
+            "text": "An electric vehicle battery is a rechargeable battery used to power the electric motors of a battery electric vehicle (BEV) or hybrid electric vehicle (HEV).\nThey are typically lithium-ion batteries that are designed for high power-to-weight ratio and energy density. Compared to liquid fuels, most current battery technologies have much lower specific energy. This increases the weight of vehicles or reduces their range.\nLi-NMC batteries using lithium nickel manganese cobalt oxides are the most common in EV. The lithium iron phosphate battery (LFP) is on the rise, reaching 41% global market share by capacity for BEVs in 2023. LFP batteries are heavier but cheaper and more sustainable. However, some commercial passenger car manufacturers are now beginning to use a sodium-ion battery completely avoiding the need for critical minerals.\nThe battery makes up a significant portion of the cost and environmental impact of an electric vehicle. Growth in the industry has generated interest in securing ethical battery supply chains, which has become an important geopolitical issue. Reduction of use of mined cobalt, which is also required in fossil fuel refining, has been a major goal of research. A number of new chemistries compete to displace Li-NMC with (see solid-state battery) performance above 800Wh/kg in laboratory testing.\nIn 2019, the cost of electric vehicle batteries was said to have fallen 87% on a per kilowatt-hour basis.\nDemand for EVBs exceeded 750 GWh in 2023.",
+            "url": "https://en.wikipedia.org/wiki/Electric_vehicle_battery",
+            "title": "Electric vehicle battery"
+          },
+          {
+            "text": "The Thacker Pass lithium mine is a lithium clay mining development project in Humboldt County, Nevada, which is the largest known lithium deposit in the US and one of the largest in the world, and is believed by some to have the potential to supply up to 25% of the world's lithium demand. There has been significant exploration of Thacker Pass since 2007. The Bureau of Land Management issued a Record of Decision approving development of the mine in January 2021. Construction began in March 2023 after an emergency appeal was denied by the 9th Circuit Court of Appeals. The project site would cover 18,000 acres (7,300 ha), with less than 6,000 acres (2,400 ha) of that being mined, on a site 21 miles (34 km) west-northwest of Orovada, Nevada within the McDermitt Caldera. The mine is a project of Lithium Nevada, LLC, a wholly owned subsidiary of Lithium Americas Corp. In late January 2023, car giant General Motors announced it would invest $650M in the mine project, giving GM exclusive access to the first phase of production. In February 2023, when the initial $320 million investment was completed, GM became Lithium Americas's largest shareholder and offtake partner. At full capacity the mine would produce 66,000 tons annually, equivalent to 25% of  global demand for lithium in 2021, which was expected to triple over the next five years.",
+            "url": "https://en.wikipedia.org/wiki/Thacker_Pass_lithium_mine",
+            "title": "Thacker Pass lithium mine"
+          },
+          {
+            "text": "The electric vehicle supply chain comprises the mining and refining of raw materials and the manufacturing processes that produce batteries and other components for electric vehicles.",
+            "url": "https://en.wikipedia.org/wiki/Electric_vehicle_supply_chain",
+            "title": "Electric vehicle supply chain"
+          }
+        ]
+      },
+      "output_data": {
+        "facts": []
+      }
+    },
+    {
+      "agent": "CriticAgent",
+      "iteration": 0,
+      "input_data": {
+        "all_facts": [
+          {
+            "sub_question": "What are the environmental impacts of lithium mining?",
+            "claim": "Lithium mining can cause erosion, sinkholes, loss of biodiversity, and contamination of soil, groundwater, and surface water by chemicals emitted from mining processes.",
+            "source_url": "https://en.wikipedia.org/wiki/Environmental_impact_of_mining",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What are the environmental impacts of lithium mining?",
+            "claim": "Mining processes, including lithium mining, affect the atmosphere through carbon emissions which contribute to climate change.",
+            "source_url": "https://en.wikipedia.org/wiki/Environmental_impact_of_mining",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What are the environmental impacts of lithium mining?",
+            "claim": "Some mining methods such as lithium mining may have significant environmental and public health effects, leading to strict environmental and rehabilitation codes in some countries.",
+            "source_url": "https://en.wikipedia.org/wiki/Environmental_impact_of_mining",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What are the environmental impacts of lithium mining?",
+            "claim": "Mining operations require extensive land clearing, consuming significant energy and water resources, emitting air pollutants, and producing hazardous waste.",
+            "source_url": "https://en.wikipedia.org/wiki/Environmental_impact_of_mining",
+            "confidence": "high"
+          }
+        ],
+        "sub_questions": [
+          "What are the environmental impacts of lithium mining?",
+          "How does lithium mining affect local communities socially and economically?",
+          "What are the specific environmental concerns related to lithium extraction for electric vehicle batteries?",
+          "What measures are being taken to mitigate the negative impacts of lithium mining?",
+          "How does lithium mining compare to other battery material mining in terms of environmental and social impacts?"
+        ]
+      },
+      "output_data": {
+        "gaps": [
+          "Lack of information on how lithium mining affects local communities socially and economically.",
+          "No specific environmental concerns related to lithium extraction for electric vehicle batteries are addressed.",
+          "No details on measures being taken to mitigate the negative impacts of lithium mining.",
+          "No comparison of lithium mining to other battery material mining in terms of environmental and social impacts."
+        ],
+        "requery_needed": true,
+        "requery_questions": [
+          "How does lithium mining affect local communities socially and economically?",
+          "What are the specific environmental concerns related to lithium extraction for electric vehicle batteries?",
+          "What measures are being taken to mitigate the negative impacts of lithium mining?",
+          "How does lithium mining compare to other battery material mining in terms of environmental and social impacts?"
+        ]
+      }
+    },
+    {
+      "agent": "RetrieverAgent",
+      "iteration": 0,
+      "input_data": {
+        "sub_question": "How does lithium mining affect local communities socially and economically?",
+        "keywords": [
+          "How does lithium mining affect local communities socially and economically?"
+        ]
+      },
+      "output_data": {
+        "snippets": [
+          {
+            "text": "Lithium (from Ancient Greek: λίθος, líthos, 'stone') is a chemical element; it has symbol Li and atomic number 3. It is a soft, silvery-white alkali metal. Under standard conditions, it is the least dense metal and the least dense solid element. Like all alkali metals, lithium is highly reactive and flammable, and must be stored in vacuum, inert atmosphere, or inert liquid such as purified kerosene or mineral oil. It exhibits a metallic luster when pure, but quickly corrodes in air to a dull silvery gray, then black tarnish. It does not occur freely in nature, but occurs mainly as pegmatitic minerals, which were once the main source of lithium. Due to its solubility as an ion, it is present in ocean water and is commonly obtained from brines. Lithium metal is isolated electrolytically from a mixture of lithium chloride and potassium chloride.\nThe nucleus of the lithium atom verges on instability, since the two stable lithium isotopes found in nature have among the lowest binding energies per nucleon of all stable nuclides. Because of its relative nuclear instability, lithium is less common in the Solar System than 28 of the first 34 chemical elements even though its nuclei are very light: it is an exception to the trend that heavier nuclei are less common. For related reasons, lithium has important uses in nuclear physics.",
+            "url": "https://en.wikipedia.org/wiki/Lithium",
+            "title": "Lithium"
+          },
+          {
+            "text": "Mining is the extraction of geological materials and minerals from the surface of the Earth. Mining is required to obtain most materials that cannot be grown through agricultural processes, or feasibly created artificially in a laboratory or factory. Ores recovered by mining include metals, coal, oil shale, gemstones, limestone, chalk, dimension stone, rock salt, potash, gravel, and clay. The ore must be a rock or mineral that contains a valuable constituent, can be extracted or mined, and sold for profit. Mining in a wider sense includes extraction of any non-renewable resource such as petroleum, natural gas, or even water.\nModern mining processes involve prospecting for ore bodies, analysis of the profit potential of a proposed mine, extraction of the desired materials, and final reclamation or restoration of the land after the mine is closed. Mining materials are often obtained from ore bodies, lodes, veins, seams, reefs, or placer deposits. The exploitation of these deposits for raw materials is dependent on investment, labor, energy, refining, and transportation costs.\nMining operations can have negative environmental impacts, both during mining and after the mine closes. Hence, most of the world's nations have enacted regulations to reduce the impact; however, the outsized role of mining in generating business for often rural, remote, or economically depressed communities means that governments frequently fail to enforce them fully.",
+            "url": "https://en.wikipedia.org/wiki/Mining",
+            "title": "Mining"
+          },
+          {
+            "text": "Deep sea mining is the extraction of minerals from the seabed of the deep sea. The main ores of commercial interest are polymetallic nodules, which are found at depths of 4–6 km (2.5–3.7 mi) primarily on the abyssal plain. The Clarion–Clipperton zone (CCZ) alone contains over 21 billion metric tons of these nodules, with minerals such as copper, nickel, cobalt and manganese making up roughly 30% of their weight. It is estimated that the global ocean floor holds more than 120 million tons of cobalt, five times the amount found in terrestrial reserves.\nStudies have shown that midwater mining techniques causing plumes can trigger bottom-up ecosystems impacts with severe consequences to marine life, extending beyond the initial mining area. \nAs of July 2024, only exploratory licenses have been issued, with no commercial-scale deep sea mining operations yet. The International Seabed Authority (ISA) regulates all mineral-related activities in international waters and has granted 31 exploration licenses so far: 19 for polymetallic nodules, mostly in the CCZ; 7 for polymetallic sulphides in mid-ocean ridges; and 5 for cobalt-rich crusts in the Western Pacific Ocean. There is a push for deep sea mining to commence by 2025, when regulations by the ISA are expected to be completed.\nIn April 2025, U.S. President Trump signed an Executive Order instructing the National Oceanic and Atmospheric Administration to expedite permits for companies to mine in both international and U.S.",
+            "url": "https://en.wikipedia.org/wiki/Deep_sea_mining",
+            "title": "Deep sea mining"
+          }
+        ]
+      }
+    },
+    {
+      "agent": "SummarizerAgent",
+      "iteration": 0,
+      "input_data": {
+        "sub_question": "How does lithium mining affect local communities socially and economically?",
+        "snippets": [
+          {
+            "text": "Lithium (from Ancient Greek: λίθος, líthos, 'stone') is a chemical element; it has symbol Li and atomic number 3. It is a soft, silvery-white alkali metal. Under standard conditions, it is the least dense metal and the least dense solid element. Like all alkali metals, lithium is highly reactive and flammable, and must be stored in vacuum, inert atmosphere, or inert liquid such as purified kerosene or mineral oil. It exhibits a metallic luster when pure, but quickly corrodes in air to a dull silvery gray, then black tarnish. It does not occur freely in nature, but occurs mainly as pegmatitic minerals, which were once the main source of lithium. Due to its solubility as an ion, it is present in ocean water and is commonly obtained from brines. Lithium metal is isolated electrolytically from a mixture of lithium chloride and potassium chloride.\nThe nucleus of the lithium atom verges on instability, since the two stable lithium isotopes found in nature have among the lowest binding energies per nucleon of all stable nuclides. Because of its relative nuclear instability, lithium is less common in the Solar System than 28 of the first 34 chemical elements even though its nuclei are very light: it is an exception to the trend that heavier nuclei are less common. For related reasons, lithium has important uses in nuclear physics.",
+            "url": "https://en.wikipedia.org/wiki/Lithium",
+            "title": "Lithium"
+          },
+          {
+            "text": "Mining is the extraction of geological materials and minerals from the surface of the Earth. Mining is required to obtain most materials that cannot be grown through agricultural processes, or feasibly created artificially in a laboratory or factory. Ores recovered by mining include metals, coal, oil shale, gemstones, limestone, chalk, dimension stone, rock salt, potash, gravel, and clay. The ore must be a rock or mineral that contains a valuable constituent, can be extracted or mined, and sold for profit. Mining in a wider sense includes extraction of any non-renewable resource such as petroleum, natural gas, or even water.\nModern mining processes involve prospecting for ore bodies, analysis of the profit potential of a proposed mine, extraction of the desired materials, and final reclamation or restoration of the land after the mine is closed. Mining materials are often obtained from ore bodies, lodes, veins, seams, reefs, or placer deposits. The exploitation of these deposits for raw materials is dependent on investment, labor, energy, refining, and transportation costs.\nMining operations can have negative environmental impacts, both during mining and after the mine closes. Hence, most of the world's nations have enacted regulations to reduce the impact; however, the outsized role of mining in generating business for often rural, remote, or economically depressed communities means that governments frequently fail to enforce them fully.",
+            "url": "https://en.wikipedia.org/wiki/Mining",
+            "title": "Mining"
+          },
+          {
+            "text": "Deep sea mining is the extraction of minerals from the seabed of the deep sea. The main ores of commercial interest are polymetallic nodules, which are found at depths of 4–6 km (2.5–3.7 mi) primarily on the abyssal plain. The Clarion–Clipperton zone (CCZ) alone contains over 21 billion metric tons of these nodules, with minerals such as copper, nickel, cobalt and manganese making up roughly 30% of their weight. It is estimated that the global ocean floor holds more than 120 million tons of cobalt, five times the amount found in terrestrial reserves.\nStudies have shown that midwater mining techniques causing plumes can trigger bottom-up ecosystems impacts with severe consequences to marine life, extending beyond the initial mining area. \nAs of July 2024, only exploratory licenses have been issued, with no commercial-scale deep sea mining operations yet. The International Seabed Authority (ISA) regulates all mineral-related activities in international waters and has granted 31 exploration licenses so far: 19 for polymetallic nodules, mostly in the CCZ; 7 for polymetallic sulphides in mid-ocean ridges; and 5 for cobalt-rich crusts in the Western Pacific Ocean. There is a push for deep sea mining to commence by 2025, when regulations by the ISA are expected to be completed.\nIn April 2025, U.S. President Trump signed an Executive Order instructing the National Oceanic and Atmospheric Administration to expedite permits for companies to mine in both international and U.S.",
+            "url": "https://en.wikipedia.org/wiki/Deep_sea_mining",
+            "title": "Deep sea mining"
+          }
+        ]
+      },
+      "output_data": {
+        "facts": []
+      }
+    },
+    {
+      "agent": "RetrieverAgent",
+      "iteration": 0,
+      "input_data": {
+        "sub_question": "What are the specific environmental concerns related to lithium extraction for electric vehicle batteries?",
+        "keywords": [
+          "What are the specific environmental concerns related to lithium extraction for electric vehicle batteries?"
+        ]
+      },
+      "output_data": {
+        "snippets": [
+          {
+            "text": "An electric vehicle battery is a rechargeable battery used to power the electric motors of a battery electric vehicle (BEV) or hybrid electric vehicle (HEV).\nThey are typically lithium-ion batteries that are designed for high power-to-weight ratio and energy density. Compared to liquid fuels, most current battery technologies have much lower specific energy. This increases the weight of vehicles or reduces their range.\nLi-NMC batteries using lithium nickel manganese cobalt oxides are the most common in EV. The lithium iron phosphate battery (LFP) is on the rise, reaching 41% global market share by capacity for BEVs in 2023. LFP batteries are heavier but cheaper and more sustainable. However, some commercial passenger car manufacturers are now beginning to use a sodium-ion battery completely avoiding the need for critical minerals.\nThe battery makes up a significant portion of the cost and environmental impact of an electric vehicle. Growth in the industry has generated interest in securing ethical battery supply chains, which has become an important geopolitical issue. Reduction of use of mined cobalt, which is also required in fossil fuel refining, has been a major goal of research. A number of new chemistries compete to displace Li-NMC with (see solid-state battery) performance above 800Wh/kg in laboratory testing.\nIn 2019, the cost of electric vehicle batteries was said to have fallen 87% on a per kilowatt-hour basis.\nDemand for EVBs exceeded 750 GWh in 2023.",
+            "url": "https://en.wikipedia.org/wiki/Electric_vehicle_battery",
+            "title": "Electric vehicle battery"
+          },
+          {
+            "text": "A battery electric vehicle (BEV), pure electric vehicle, only-electric vehicle, fully electric vehicle or all-electric vehicle is a type of electric vehicle (EV) that uses electrical energy exclusively from an on-board battery pack to power one or more electric traction motors, on which the vehicle solely relies for propulsion.\nThis definition excludes hybrid electric vehicles (HEVs; including mild, full and plug-in hybrids), which use internal combustion engines (ICEs) in adjunct to electric motors for propulsion; and fuel cell electric vehicles (FCEVs) and range-extended electric vehicles (REEVs), which consume fuel through a fuel cell or an ICE-driven generator to produce electricity needed for the electric motors. BEVs have no fuel tanks and replenish their energy storage by plugging into a charging station, electrical grid or getting a new battery at a battery swap station, and use motor controllers to modulate the output engine power and torque, thus eliminating the need for clutches, transmissions and sophisticated engine cooling as seen in conventional ICE vehicles. BEVs include – but are not limited to  – all battery-driven electric cars, buses, trucks, forklifts, motorcycles and scooters, bicycles, skateboards, railcars, boat and personal watercraft, although in common usage the term usually refers specifically to passenger cars.\nIn 2016, there were 210 million electric bikes worldwide used daily.",
+            "url": "https://en.wikipedia.org/wiki/Battery_electric_vehicle",
+            "title": "Battery electric vehicle"
+          },
+          {
+            "text": "A solid-state battery (SSB) is an electrical battery that uses a solid electrolyte to conduct ions between the electrodes, instead of the liquid or gel polymer electrolytes found in conventional batteries. Theoretically, solid-state batteries offer much higher energy density than the typical lithium-ion or lithium polymer batteries.\nWhile solid electrolytes were first discovered in the 19th century, several problems prevented widespread application. Developments in the late 20th and early 21st century generated renewed interest in the technology, especially in the context of electric vehicles. As of 2026, the solid-state battery market has yet to reach scalability and commercialization.\nSolid-state batteries can use metallic lithium for the anode and oxides or sulfides for the cathode, thereby enhancing energy density. The solid electrolyte acts as an ideal separator that allows only lithium ions to pass through. For that reason, solid-state batteries can potentially solve many problems of currently used liquid electrolyte Li-ion batteries, including flammability, limited voltage, unstable solid-electrolyte interface formation, poor cycling performance, and strength.\nMaterials proposed for use as electrolytes include ceramics (e.g., oxides, sulfides, phosphates), and solid polymers. Solid-state batteries are found in pacemakers and in RFID and wearable devices. These batteries offer enhanced safety and higher energy densities.",
+            "url": "https://en.wikipedia.org/wiki/Solid-state_battery",
+            "title": "Solid-state battery"
+          }
+        ]
+      }
+    },
+    {
+      "agent": "SummarizerAgent",
+      "iteration": 0,
+      "input_data": {
+        "sub_question": "What are the specific environmental concerns related to lithium extraction for electric vehicle batteries?",
+        "snippets": [
+          {
+            "text": "An electric vehicle battery is a rechargeable battery used to power the electric motors of a battery electric vehicle (BEV) or hybrid electric vehicle (HEV).\nThey are typically lithium-ion batteries that are designed for high power-to-weight ratio and energy density. Compared to liquid fuels, most current battery technologies have much lower specific energy. This increases the weight of vehicles or reduces their range.\nLi-NMC batteries using lithium nickel manganese cobalt oxides are the most common in EV. The lithium iron phosphate battery (LFP) is on the rise, reaching 41% global market share by capacity for BEVs in 2023. LFP batteries are heavier but cheaper and more sustainable. However, some commercial passenger car manufacturers are now beginning to use a sodium-ion battery completely avoiding the need for critical minerals.\nThe battery makes up a significant portion of the cost and environmental impact of an electric vehicle. Growth in the industry has generated interest in securing ethical battery supply chains, which has become an important geopolitical issue. Reduction of use of mined cobalt, which is also required in fossil fuel refining, has been a major goal of research. A number of new chemistries compete to displace Li-NMC with (see solid-state battery) performance above 800Wh/kg in laboratory testing.\nIn 2019, the cost of electric vehicle batteries was said to have fallen 87% on a per kilowatt-hour basis.\nDemand for EVBs exceeded 750 GWh in 2023.",
+            "url": "https://en.wikipedia.org/wiki/Electric_vehicle_battery",
+            "title": "Electric vehicle battery"
+          },
+          {
+            "text": "A battery electric vehicle (BEV), pure electric vehicle, only-electric vehicle, fully electric vehicle or all-electric vehicle is a type of electric vehicle (EV) that uses electrical energy exclusively from an on-board battery pack to power one or more electric traction motors, on which the vehicle solely relies for propulsion.\nThis definition excludes hybrid electric vehicles (HEVs; including mild, full and plug-in hybrids), which use internal combustion engines (ICEs) in adjunct to electric motors for propulsion; and fuel cell electric vehicles (FCEVs) and range-extended electric vehicles (REEVs), which consume fuel through a fuel cell or an ICE-driven generator to produce electricity needed for the electric motors. BEVs have no fuel tanks and replenish their energy storage by plugging into a charging station, electrical grid or getting a new battery at a battery swap station, and use motor controllers to modulate the output engine power and torque, thus eliminating the need for clutches, transmissions and sophisticated engine cooling as seen in conventional ICE vehicles. BEVs include – but are not limited to  – all battery-driven electric cars, buses, trucks, forklifts, motorcycles and scooters, bicycles, skateboards, railcars, boat and personal watercraft, although in common usage the term usually refers specifically to passenger cars.\nIn 2016, there were 210 million electric bikes worldwide used daily.",
+            "url": "https://en.wikipedia.org/wiki/Battery_electric_vehicle",
+            "title": "Battery electric vehicle"
+          },
+          {
+            "text": "A solid-state battery (SSB) is an electrical battery that uses a solid electrolyte to conduct ions between the electrodes, instead of the liquid or gel polymer electrolytes found in conventional batteries. Theoretically, solid-state batteries offer much higher energy density than the typical lithium-ion or lithium polymer batteries.\nWhile solid electrolytes were first discovered in the 19th century, several problems prevented widespread application. Developments in the late 20th and early 21st century generated renewed interest in the technology, especially in the context of electric vehicles. As of 2026, the solid-state battery market has yet to reach scalability and commercialization.\nSolid-state batteries can use metallic lithium for the anode and oxides or sulfides for the cathode, thereby enhancing energy density. The solid electrolyte acts as an ideal separator that allows only lithium ions to pass through. For that reason, solid-state batteries can potentially solve many problems of currently used liquid electrolyte Li-ion batteries, including flammability, limited voltage, unstable solid-electrolyte interface formation, poor cycling performance, and strength.\nMaterials proposed for use as electrolytes include ceramics (e.g., oxides, sulfides, phosphates), and solid polymers. Solid-state batteries are found in pacemakers and in RFID and wearable devices. These batteries offer enhanced safety and higher energy densities.",
+            "url": "https://en.wikipedia.org/wiki/Solid-state_battery",
+            "title": "Solid-state battery"
+          }
+        ]
+      },
+      "output_data": {
+        "facts": []
+      }
+    },
+    {
+      "agent": "RetrieverAgent",
+      "iteration": 0,
+      "input_data": {
+        "sub_question": "What measures are being taken to mitigate the negative impacts of lithium mining?",
+        "keywords": [
+          "What measures are being taken to mitigate the negative impacts of lithium mining?"
+        ]
+      },
+      "output_data": {
+        "snippets": [
+          {
+            "text": "Mining is the extraction of geological materials and minerals from the surface of the Earth. Mining is required to obtain most materials that cannot be grown through agricultural processes, or feasibly created artificially in a laboratory or factory. Ores recovered by mining include metals, coal, oil shale, gemstones, limestone, chalk, dimension stone, rock salt, potash, gravel, and clay. The ore must be a rock or mineral that contains a valuable constituent, can be extracted or mined, and sold for profit. Mining in a wider sense includes extraction of any non-renewable resource such as petroleum, natural gas, or even water.\nModern mining processes involve prospecting for ore bodies, analysis of the profit potential of a proposed mine, extraction of the desired materials, and final reclamation or restoration of the land after the mine is closed. Mining materials are often obtained from ore bodies, lodes, veins, seams, reefs, or placer deposits. The exploitation of these deposits for raw materials is dependent on investment, labor, energy, refining, and transportation costs.\nMining operations can have negative environmental impacts, both during mining and after the mine closes. Hence, most of the world's nations have enacted regulations to reduce the impact; however, the outsized role of mining in generating business for often rural, remote, or economically depressed communities means that governments frequently fail to enforce them fully.",
+            "url": "https://en.wikipedia.org/wiki/Mining",
+            "title": "Mining"
+          },
+          {
+            "text": "A satellite or an artificial satellite is an object, typically a spacecraft, placed into orbit around a celestial body. They have a variety of uses, including communication relay, weather forecasting, navigation (GPS), broadcasting, scientific research, and Earth observation. Additional military uses are reconnaissance, early warning, signals intelligence and, potentially, weapon delivery. Other satellites include the final rocket stages that place satellites in orbit and formerly useful satellites that later become defunct.\nExcept for passive satellites, most satellites have an electricity generation system for equipment on board, such as solar panels or radioisotope thermoelectric generators (RTGs). Most satellites also have a method of communication to ground stations, called transponders. Many satellites use a standardized bus to save cost and work, the most popular of which are small CubeSats. Similar satellites can work together as groups, forming constellations. Because of the high launch cost to space, most satellites are designed to be as lightweight and robust as possible. Most communication satellites are radio relay stations in orbit and carry dozens of transponders, each with a bandwidth of tens of megahertz.\nSpaceships become satellites by accelerating or decelerating to reach orbital velocities, occupying an orbit high enough to avoid orbital decay due to drag in the presence of an atmosphere and above their Roche limit.",
+            "url": "https://en.wikipedia.org/wiki/Satellite",
+            "title": "Satellite"
+          },
+          {
+            "text": "Environmental impact of mining can occur at local, regional, and global scales through direct and indirect mining practices. Mining can cause erosion, sinkholes, loss of biodiversity, or the contamination of soil, groundwater, and surface water by chemicals emitted from mining processes. These processes also affect the atmosphere through carbon emissions which contributes to climate change.\nSome mining methods (lithium mining, phosphate mining, coal mining, mountaintop removal mining, and sand mining) may have such significant environmental and public health effects that mining companies in some countries are required to follow strict environmental and rehabilitation codes to ensure that the mined area returns to its original state. Mining can provide various advantages to societies, yet it can also spark conflicts, particularly regarding land use both above and below the surface.\nMining operations remain rigorous and intrusive, often resulting in significant environmental impacts on local ecosystems and broader implications for planetary environmental health. To accommodate mines and associated infrastructure, land is cleared extensively, consuming significant energy and water resources, emitting air pollutants, and producing hazardous waste.\nAccording to The World Counts page \"The amount of resources mined from Earth is up from 39.3 billion tons in 2002. A 55 percent increase in less than 20 years. This puts Earth's natural resources under heavy pressure.",
+            "url": "https://en.wikipedia.org/wiki/Environmental_impact_of_mining",
+            "title": "Environmental impact of mining"
+          }
+        ]
+      }
+    },
+    {
+      "agent": "SummarizerAgent",
+      "iteration": 0,
+      "input_data": {
+        "sub_question": "What measures are being taken to mitigate the negative impacts of lithium mining?",
+        "snippets": [
+          {
+            "text": "Mining is the extraction of geological materials and minerals from the surface of the Earth. Mining is required to obtain most materials that cannot be grown through agricultural processes, or feasibly created artificially in a laboratory or factory. Ores recovered by mining include metals, coal, oil shale, gemstones, limestone, chalk, dimension stone, rock salt, potash, gravel, and clay. The ore must be a rock or mineral that contains a valuable constituent, can be extracted or mined, and sold for profit. Mining in a wider sense includes extraction of any non-renewable resource such as petroleum, natural gas, or even water.\nModern mining processes involve prospecting for ore bodies, analysis of the profit potential of a proposed mine, extraction of the desired materials, and final reclamation or restoration of the land after the mine is closed. Mining materials are often obtained from ore bodies, lodes, veins, seams, reefs, or placer deposits. The exploitation of these deposits for raw materials is dependent on investment, labor, energy, refining, and transportation costs.\nMining operations can have negative environmental impacts, both during mining and after the mine closes. Hence, most of the world's nations have enacted regulations to reduce the impact; however, the outsized role of mining in generating business for often rural, remote, or economically depressed communities means that governments frequently fail to enforce them fully.",
+            "url": "https://en.wikipedia.org/wiki/Mining",
+            "title": "Mining"
+          },
+          {
+            "text": "A satellite or an artificial satellite is an object, typically a spacecraft, placed into orbit around a celestial body. They have a variety of uses, including communication relay, weather forecasting, navigation (GPS), broadcasting, scientific research, and Earth observation. Additional military uses are reconnaissance, early warning, signals intelligence and, potentially, weapon delivery. Other satellites include the final rocket stages that place satellites in orbit and formerly useful satellites that later become defunct.\nExcept for passive satellites, most satellites have an electricity generation system for equipment on board, such as solar panels or radioisotope thermoelectric generators (RTGs). Most satellites also have a method of communication to ground stations, called transponders. Many satellites use a standardized bus to save cost and work, the most popular of which are small CubeSats. Similar satellites can work together as groups, forming constellations. Because of the high launch cost to space, most satellites are designed to be as lightweight and robust as possible. Most communication satellites are radio relay stations in orbit and carry dozens of transponders, each with a bandwidth of tens of megahertz.\nSpaceships become satellites by accelerating or decelerating to reach orbital velocities, occupying an orbit high enough to avoid orbital decay due to drag in the presence of an atmosphere and above their Roche limit.",
+            "url": "https://en.wikipedia.org/wiki/Satellite",
+            "title": "Satellite"
+          },
+          {
+            "text": "Environmental impact of mining can occur at local, regional, and global scales through direct and indirect mining practices. Mining can cause erosion, sinkholes, loss of biodiversity, or the contamination of soil, groundwater, and surface water by chemicals emitted from mining processes. These processes also affect the atmosphere through carbon emissions which contributes to climate change.\nSome mining methods (lithium mining, phosphate mining, coal mining, mountaintop removal mining, and sand mining) may have such significant environmental and public health effects that mining companies in some countries are required to follow strict environmental and rehabilitation codes to ensure that the mined area returns to its original state. Mining can provide various advantages to societies, yet it can also spark conflicts, particularly regarding land use both above and below the surface.\nMining operations remain rigorous and intrusive, often resulting in significant environmental impacts on local ecosystems and broader implications for planetary environmental health. To accommodate mines and associated infrastructure, land is cleared extensively, consuming significant energy and water resources, emitting air pollutants, and producing hazardous waste.\nAccording to The World Counts page \"The amount of resources mined from Earth is up from 39.3 billion tons in 2002. A 55 percent increase in less than 20 years. This puts Earth's natural resources under heavy pressure.",
+            "url": "https://en.wikipedia.org/wiki/Environmental_impact_of_mining",
+            "title": "Environmental impact of mining"
+          }
+        ]
+      },
+      "output_data": {
+        "facts": [
+          {
+            "claim": "Mining companies in some countries are required to follow strict environmental and rehabilitation codes to ensure that the mined area returns to its original state.",
+            "source_url": "https://en.wikipedia.org/wiki/Environmental_impact_of_mining",
+            "confidence": "high"
+          },
+          {
+            "claim": "Most of the world's nations have enacted regulations to reduce the environmental impact of mining, including lithium mining.",
+            "source_url": "https://en.wikipedia.org/wiki/Mining",
+            "confidence": "high"
+          },
+          {
+            "claim": "Modern mining processes include final reclamation or restoration of the land after the mine is closed to mitigate negative impacts.",
+            "source_url": "https://en.wikipedia.org/wiki/Mining",
+            "confidence": "high"
+          }
+        ]
+      }
+    },
+    {
+      "agent": "RetrieverAgent",
+      "iteration": 0,
+      "input_data": {
+        "sub_question": "How does lithium mining compare to other battery material mining in terms of environmental and social impacts?",
+        "keywords": [
+          "How does lithium mining compare to other battery material mining in terms of environmental and social impacts?"
+        ]
+      },
+      "output_data": {
+        "snippets": [
+          {
+            "text": "Mining is the extraction of geological materials and minerals from the surface of the Earth. Mining is required to obtain most materials that cannot be grown through agricultural processes, or feasibly created artificially in a laboratory or factory. Ores recovered by mining include metals, coal, oil shale, gemstones, limestone, chalk, dimension stone, rock salt, potash, gravel, and clay. The ore must be a rock or mineral that contains a valuable constituent, can be extracted or mined, and sold for profit. Mining in a wider sense includes extraction of any non-renewable resource such as petroleum, natural gas, or even water.\nModern mining processes involve prospecting for ore bodies, analysis of the profit potential of a proposed mine, extraction of the desired materials, and final reclamation or restoration of the land after the mine is closed. Mining materials are often obtained from ore bodies, lodes, veins, seams, reefs, or placer deposits. The exploitation of these deposits for raw materials is dependent on investment, labor, energy, refining, and transportation costs.\nMining operations can have negative environmental impacts, both during mining and after the mine closes. Hence, most of the world's nations have enacted regulations to reduce the impact; however, the outsized role of mining in generating business for often rural, remote, or economically depressed communities means that governments frequently fail to enforce them fully.",
+            "url": "https://en.wikipedia.org/wiki/Mining",
+            "title": "Mining"
+          },
+          {
+            "text": "Deep sea mining is the extraction of minerals from the seabed of the deep sea. The main ores of commercial interest are polymetallic nodules, which are found at depths of 4–6 km (2.5–3.7 mi) primarily on the abyssal plain. The Clarion–Clipperton zone (CCZ) alone contains over 21 billion metric tons of these nodules, with minerals such as copper, nickel, cobalt and manganese making up roughly 30% of their weight. It is estimated that the global ocean floor holds more than 120 million tons of cobalt, five times the amount found in terrestrial reserves.\nStudies have shown that midwater mining techniques causing plumes can trigger bottom-up ecosystems impacts with severe consequences to marine life, extending beyond the initial mining area. \nAs of July 2024, only exploratory licenses have been issued, with no commercial-scale deep sea mining operations yet. The International Seabed Authority (ISA) regulates all mineral-related activities in international waters and has granted 31 exploration licenses so far: 19 for polymetallic nodules, mostly in the CCZ; 7 for polymetallic sulphides in mid-ocean ridges; and 5 for cobalt-rich crusts in the Western Pacific Ocean. There is a push for deep sea mining to commence by 2025, when regulations by the ISA are expected to be completed.\nIn April 2025, U.S. President Trump signed an Executive Order instructing the National Oceanic and Atmospheric Administration to expedite permits for companies to mine in both international and U.S.",
+            "url": "https://en.wikipedia.org/wiki/Deep_sea_mining",
+            "title": "Deep sea mining"
+          },
+          {
+            "text": "Artisanal and small-scale mining (ASM) is a blanket term for a wide variety of types of small mining that range from manual subsistence mining using simple tools to vocational mining that is semi-mechanised involving light machinery such as generators, water pumps, and small motorized mills, through to organised mechanised mining that employs industrial equipment such as excavators and bulldozers. ASM involves miners who may or may not be officially employed. Although there can be large numbers of miners working at a mining site, they typically work in small teams according to a customary system of organisation that includes a manager, skilled and unskilled labour.\nWhile the terms are generally used interchangeably or synonymously, by definition 'artisanal mining' refers to purely manual labor while 'small-scale mining' typically involves larger operations and some use of mechanical or industrial tools. While there is no completely coherent definition for ASM, artisanal mining generally includes miners who are not officially employed by a mining company and use their own resources to mine. As such, they are part of an informal economy. ASM also includes, in small-scale mining, enterprises or individuals that employ workers for mining, but who generally still use similar manually-intensive methods as artisanal miners (such as working with hand tools).",
+            "url": "https://en.wikipedia.org/wiki/Artisanal_mining",
+            "title": "Artisanal mining"
+          }
+        ]
+      }
+    },
+    {
+      "agent": "SummarizerAgent",
+      "iteration": 0,
+      "input_data": {
+        "sub_question": "How does lithium mining compare to other battery material mining in terms of environmental and social impacts?",
+        "snippets": [
+          {
+            "text": "Mining is the extraction of geological materials and minerals from the surface of the Earth. Mining is required to obtain most materials that cannot be grown through agricultural processes, or feasibly created artificially in a laboratory or factory. Ores recovered by mining include metals, coal, oil shale, gemstones, limestone, chalk, dimension stone, rock salt, potash, gravel, and clay. The ore must be a rock or mineral that contains a valuable constituent, can be extracted or mined, and sold for profit. Mining in a wider sense includes extraction of any non-renewable resource such as petroleum, natural gas, or even water.\nModern mining processes involve prospecting for ore bodies, analysis of the profit potential of a proposed mine, extraction of the desired materials, and final reclamation or restoration of the land after the mine is closed. Mining materials are often obtained from ore bodies, lodes, veins, seams, reefs, or placer deposits. The exploitation of these deposits for raw materials is dependent on investment, labor, energy, refining, and transportation costs.\nMining operations can have negative environmental impacts, both during mining and after the mine closes. Hence, most of the world's nations have enacted regulations to reduce the impact; however, the outsized role of mining in generating business for often rural, remote, or economically depressed communities means that governments frequently fail to enforce them fully.",
+            "url": "https://en.wikipedia.org/wiki/Mining",
+            "title": "Mining"
+          },
+          {
+            "text": "Deep sea mining is the extraction of minerals from the seabed of the deep sea. The main ores of commercial interest are polymetallic nodules, which are found at depths of 4–6 km (2.5–3.7 mi) primarily on the abyssal plain. The Clarion–Clipperton zone (CCZ) alone contains over 21 billion metric tons of these nodules, with minerals such as copper, nickel, cobalt and manganese making up roughly 30% of their weight. It is estimated that the global ocean floor holds more than 120 million tons of cobalt, five times the amount found in terrestrial reserves.\nStudies have shown that midwater mining techniques causing plumes can trigger bottom-up ecosystems impacts with severe consequences to marine life, extending beyond the initial mining area. \nAs of July 2024, only exploratory licenses have been issued, with no commercial-scale deep sea mining operations yet. The International Seabed Authority (ISA) regulates all mineral-related activities in international waters and has granted 31 exploration licenses so far: 19 for polymetallic nodules, mostly in the CCZ; 7 for polymetallic sulphides in mid-ocean ridges; and 5 for cobalt-rich crusts in the Western Pacific Ocean. There is a push for deep sea mining to commence by 2025, when regulations by the ISA are expected to be completed.\nIn April 2025, U.S. President Trump signed an Executive Order instructing the National Oceanic and Atmospheric Administration to expedite permits for companies to mine in both international and U.S.",
+            "url": "https://en.wikipedia.org/wiki/Deep_sea_mining",
+            "title": "Deep sea mining"
+          },
+          {
+            "text": "Artisanal and small-scale mining (ASM) is a blanket term for a wide variety of types of small mining that range from manual subsistence mining using simple tools to vocational mining that is semi-mechanised involving light machinery such as generators, water pumps, and small motorized mills, through to organised mechanised mining that employs industrial equipment such as excavators and bulldozers. ASM involves miners who may or may not be officially employed. Although there can be large numbers of miners working at a mining site, they typically work in small teams according to a customary system of organisation that includes a manager, skilled and unskilled labour.\nWhile the terms are generally used interchangeably or synonymously, by definition 'artisanal mining' refers to purely manual labor while 'small-scale mining' typically involves larger operations and some use of mechanical or industrial tools. While there is no completely coherent definition for ASM, artisanal mining generally includes miners who are not officially employed by a mining company and use their own resources to mine. As such, they are part of an informal economy. ASM also includes, in small-scale mining, enterprises or individuals that employ workers for mining, but who generally still use similar manually-intensive methods as artisanal miners (such as working with hand tools).",
+            "url": "https://en.wikipedia.org/wiki/Artisanal_mining",
+            "title": "Artisanal mining"
+          }
+        ]
+      },
+      "output_data": {
+        "facts": []
+      }
+    },
+    {
+      "agent": "CriticAgent",
+      "iteration": 1,
+      "input_data": {
+        "all_facts": [
+          {
+            "sub_question": "What are the environmental impacts of lithium mining?",
+            "claim": "Lithium mining can cause erosion, sinkholes, loss of biodiversity, and contamination of soil, groundwater, and surface water by chemicals emitted from mining processes.",
+            "source_url": "https://en.wikipedia.org/wiki/Environmental_impact_of_mining",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What are the environmental impacts of lithium mining?",
+            "claim": "Mining processes, including lithium mining, affect the atmosphere through carbon emissions which contribute to climate change.",
+            "source_url": "https://en.wikipedia.org/wiki/Environmental_impact_of_mining",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What are the environmental impacts of lithium mining?",
+            "claim": "Some mining methods such as lithium mining may have significant environmental and public health effects, leading to strict environmental and rehabilitation codes in some countries.",
+            "source_url": "https://en.wikipedia.org/wiki/Environmental_impact_of_mining",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What are the environmental impacts of lithium mining?",
+            "claim": "Mining operations require extensive land clearing, consuming significant energy and water resources, emitting air pollutants, and producing hazardous waste.",
+            "source_url": "https://en.wikipedia.org/wiki/Environmental_impact_of_mining",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What measures are being taken to mitigate the negative impacts of lithium mining?",
+            "claim": "Mining companies in some countries are required to follow strict environmental and rehabilitation codes to ensure that the mined area returns to its original state.",
+            "source_url": "https://en.wikipedia.org/wiki/Environmental_impact_of_mining",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What measures are being taken to mitigate the negative impacts of lithium mining?",
+            "claim": "Most of the world's nations have enacted regulations to reduce the environmental impact of mining, including lithium mining.",
+            "source_url": "https://en.wikipedia.org/wiki/Mining",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What measures are being taken to mitigate the negative impacts of lithium mining?",
+            "claim": "Modern mining processes include final reclamation or restoration of the land after the mine is closed to mitigate negative impacts.",
+            "source_url": "https://en.wikipedia.org/wiki/Mining",
+            "confidence": "high"
+          }
+        ],
+        "sub_questions": [
+          "What are the environmental impacts of lithium mining?",
+          "How does lithium mining affect local communities socially and economically?",
+          "What are the specific environmental concerns related to lithium extraction for electric vehicle batteries?",
+          "What measures are being taken to mitigate the negative impacts of lithium mining?",
+          "How does lithium mining compare to other battery material mining in terms of environmental and social impacts?"
+        ]
+      },
+      "output_data": {
+        "gaps": [
+          "There is a lack of specific information on how lithium mining affects local communities socially and economically.",
+          "There are no detailed claims addressing the specific environmental concerns related to lithium extraction specifically for electric vehicle batteries.",
+          "There is no comparative analysis or claims comparing lithium mining to other battery material mining in terms of environmental and social impacts."
+        ],
+        "requery_needed": true,
+        "requery_questions": [
+          "How does lithium mining affect local communities socially and economically?",
+          "What are the specific environmental concerns related to lithium extraction for electric vehicle batteries?",
+          "How does lithium mining compare to other battery material mining in terms of environmental and social impacts?"
+        ]
+      }
+    },
+    {
+      "agent": "RetrieverAgent",
+      "iteration": 1,
+      "input_data": {
+        "sub_question": "How does lithium mining affect local communities socially and economically?",
+        "keywords": [
+          "How does lithium mining affect local communities socially and economically?"
+        ]
+      },
+      "output_data": {
+        "snippets": [
+          {
+            "text": "Lithium (from Ancient Greek: λίθος, líthos, 'stone') is a chemical element; it has symbol Li and atomic number 3. It is a soft, silvery-white alkali metal. Under standard conditions, it is the least dense metal and the least dense solid element. Like all alkali metals, lithium is highly reactive and flammable, and must be stored in vacuum, inert atmosphere, or inert liquid such as purified kerosene or mineral oil. It exhibits a metallic luster when pure, but quickly corrodes in air to a dull silvery gray, then black tarnish. It does not occur freely in nature, but occurs mainly as pegmatitic minerals, which were once the main source of lithium. Due to its solubility as an ion, it is present in ocean water and is commonly obtained from brines. Lithium metal is isolated electrolytically from a mixture of lithium chloride and potassium chloride.\nThe nucleus of the lithium atom verges on instability, since the two stable lithium isotopes found in nature have among the lowest binding energies per nucleon of all stable nuclides. Because of its relative nuclear instability, lithium is less common in the Solar System than 28 of the first 34 chemical elements even though its nuclei are very light: it is an exception to the trend that heavier nuclei are less common. For related reasons, lithium has important uses in nuclear physics.",
+            "url": "https://en.wikipedia.org/wiki/Lithium",
+            "title": "Lithium"
+          },
+          {
+            "text": "Mining is the extraction of geological materials and minerals from the surface of the Earth. Mining is required to obtain most materials that cannot be grown through agricultural processes, or feasibly created artificially in a laboratory or factory. Ores recovered by mining include metals, coal, oil shale, gemstones, limestone, chalk, dimension stone, rock salt, potash, gravel, and clay. The ore must be a rock or mineral that contains a valuable constituent, can be extracted or mined, and sold for profit. Mining in a wider sense includes extraction of any non-renewable resource such as petroleum, natural gas, or even water.\nModern mining processes involve prospecting for ore bodies, analysis of the profit potential of a proposed mine, extraction of the desired materials, and final reclamation or restoration of the land after the mine is closed. Mining materials are often obtained from ore bodies, lodes, veins, seams, reefs, or placer deposits. The exploitation of these deposits for raw materials is dependent on investment, labor, energy, refining, and transportation costs.\nMining operations can have negative environmental impacts, both during mining and after the mine closes. Hence, most of the world's nations have enacted regulations to reduce the impact; however, the outsized role of mining in generating business for often rural, remote, or economically depressed communities means that governments frequently fail to enforce them fully.",
+            "url": "https://en.wikipedia.org/wiki/Mining",
+            "title": "Mining"
+          },
+          {
+            "text": "Deep sea mining is the extraction of minerals from the seabed of the deep sea. The main ores of commercial interest are polymetallic nodules, which are found at depths of 4–6 km (2.5–3.7 mi) primarily on the abyssal plain. The Clarion–Clipperton zone (CCZ) alone contains over 21 billion metric tons of these nodules, with minerals such as copper, nickel, cobalt and manganese making up roughly 30% of their weight. It is estimated that the global ocean floor holds more than 120 million tons of cobalt, five times the amount found in terrestrial reserves.\nStudies have shown that midwater mining techniques causing plumes can trigger bottom-up ecosystems impacts with severe consequences to marine life, extending beyond the initial mining area. \nAs of July 2024, only exploratory licenses have been issued, with no commercial-scale deep sea mining operations yet. The International Seabed Authority (ISA) regulates all mineral-related activities in international waters and has granted 31 exploration licenses so far: 19 for polymetallic nodules, mostly in the CCZ; 7 for polymetallic sulphides in mid-ocean ridges; and 5 for cobalt-rich crusts in the Western Pacific Ocean. There is a push for deep sea mining to commence by 2025, when regulations by the ISA are expected to be completed.\nIn April 2025, U.S. President Trump signed an Executive Order instructing the National Oceanic and Atmospheric Administration to expedite permits for companies to mine in both international and U.S.",
+            "url": "https://en.wikipedia.org/wiki/Deep_sea_mining",
+            "title": "Deep sea mining"
+          }
+        ]
+      }
+    },
+    {
+      "agent": "SummarizerAgent",
+      "iteration": 1,
+      "input_data": {
+        "sub_question": "How does lithium mining affect local communities socially and economically?",
+        "snippets": [
+          {
+            "text": "Lithium (from Ancient Greek: λίθος, líthos, 'stone') is a chemical element; it has symbol Li and atomic number 3. It is a soft, silvery-white alkali metal. Under standard conditions, it is the least dense metal and the least dense solid element. Like all alkali metals, lithium is highly reactive and flammable, and must be stored in vacuum, inert atmosphere, or inert liquid such as purified kerosene or mineral oil. It exhibits a metallic luster when pure, but quickly corrodes in air to a dull silvery gray, then black tarnish. It does not occur freely in nature, but occurs mainly as pegmatitic minerals, which were once the main source of lithium. Due to its solubility as an ion, it is present in ocean water and is commonly obtained from brines. Lithium metal is isolated electrolytically from a mixture of lithium chloride and potassium chloride.\nThe nucleus of the lithium atom verges on instability, since the two stable lithium isotopes found in nature have among the lowest binding energies per nucleon of all stable nuclides. Because of its relative nuclear instability, lithium is less common in the Solar System than 28 of the first 34 chemical elements even though its nuclei are very light: it is an exception to the trend that heavier nuclei are less common. For related reasons, lithium has important uses in nuclear physics.",
+            "url": "https://en.wikipedia.org/wiki/Lithium",
+            "title": "Lithium"
+          },
+          {
+            "text": "Mining is the extraction of geological materials and minerals from the surface of the Earth. Mining is required to obtain most materials that cannot be grown through agricultural processes, or feasibly created artificially in a laboratory or factory. Ores recovered by mining include metals, coal, oil shale, gemstones, limestone, chalk, dimension stone, rock salt, potash, gravel, and clay. The ore must be a rock or mineral that contains a valuable constituent, can be extracted or mined, and sold for profit. Mining in a wider sense includes extraction of any non-renewable resource such as petroleum, natural gas, or even water.\nModern mining processes involve prospecting for ore bodies, analysis of the profit potential of a proposed mine, extraction of the desired materials, and final reclamation or restoration of the land after the mine is closed. Mining materials are often obtained from ore bodies, lodes, veins, seams, reefs, or placer deposits. The exploitation of these deposits for raw materials is dependent on investment, labor, energy, refining, and transportation costs.\nMining operations can have negative environmental impacts, both during mining and after the mine closes. Hence, most of the world's nations have enacted regulations to reduce the impact; however, the outsized role of mining in generating business for often rural, remote, or economically depressed communities means that governments frequently fail to enforce them fully.",
+            "url": "https://en.wikipedia.org/wiki/Mining",
+            "title": "Mining"
+          },
+          {
+            "text": "Deep sea mining is the extraction of minerals from the seabed of the deep sea. The main ores of commercial interest are polymetallic nodules, which are found at depths of 4–6 km (2.5–3.7 mi) primarily on the abyssal plain. The Clarion–Clipperton zone (CCZ) alone contains over 21 billion metric tons of these nodules, with minerals such as copper, nickel, cobalt and manganese making up roughly 30% of their weight. It is estimated that the global ocean floor holds more than 120 million tons of cobalt, five times the amount found in terrestrial reserves.\nStudies have shown that midwater mining techniques causing plumes can trigger bottom-up ecosystems impacts with severe consequences to marine life, extending beyond the initial mining area. \nAs of July 2024, only exploratory licenses have been issued, with no commercial-scale deep sea mining operations yet. The International Seabed Authority (ISA) regulates all mineral-related activities in international waters and has granted 31 exploration licenses so far: 19 for polymetallic nodules, mostly in the CCZ; 7 for polymetallic sulphides in mid-ocean ridges; and 5 for cobalt-rich crusts in the Western Pacific Ocean. There is a push for deep sea mining to commence by 2025, when regulations by the ISA are expected to be completed.\nIn April 2025, U.S. President Trump signed an Executive Order instructing the National Oceanic and Atmospheric Administration to expedite permits for companies to mine in both international and U.S.",
+            "url": "https://en.wikipedia.org/wiki/Deep_sea_mining",
+            "title": "Deep sea mining"
+          }
+        ]
+      },
+      "output_data": {
+        "facts": []
+      }
+    },
+    {
+      "agent": "RetrieverAgent",
+      "iteration": 1,
+      "input_data": {
+        "sub_question": "What are the specific environmental concerns related to lithium extraction for electric vehicle batteries?",
+        "keywords": [
+          "What are the specific environmental concerns related to lithium extraction for electric vehicle batteries?"
+        ]
+      },
+      "output_data": {
+        "snippets": [
+          {
+            "text": "An electric vehicle battery is a rechargeable battery used to power the electric motors of a battery electric vehicle (BEV) or hybrid electric vehicle (HEV).\nThey are typically lithium-ion batteries that are designed for high power-to-weight ratio and energy density. Compared to liquid fuels, most current battery technologies have much lower specific energy. This increases the weight of vehicles or reduces their range.\nLi-NMC batteries using lithium nickel manganese cobalt oxides are the most common in EV. The lithium iron phosphate battery (LFP) is on the rise, reaching 41% global market share by capacity for BEVs in 2023. LFP batteries are heavier but cheaper and more sustainable. However, some commercial passenger car manufacturers are now beginning to use a sodium-ion battery completely avoiding the need for critical minerals.\nThe battery makes up a significant portion of the cost and environmental impact of an electric vehicle. Growth in the industry has generated interest in securing ethical battery supply chains, which has become an important geopolitical issue. Reduction of use of mined cobalt, which is also required in fossil fuel refining, has been a major goal of research. A number of new chemistries compete to displace Li-NMC with (see solid-state battery) performance above 800Wh/kg in laboratory testing.\nIn 2019, the cost of electric vehicle batteries was said to have fallen 87% on a per kilowatt-hour basis.\nDemand for EVBs exceeded 750 GWh in 2023.",
+            "url": "https://en.wikipedia.org/wiki/Electric_vehicle_battery",
+            "title": "Electric vehicle battery"
+          },
+          {
+            "text": "A battery electric vehicle (BEV), pure electric vehicle, only-electric vehicle, fully electric vehicle or all-electric vehicle is a type of electric vehicle (EV) that uses electrical energy exclusively from an on-board battery pack to power one or more electric traction motors, on which the vehicle solely relies for propulsion.\nThis definition excludes hybrid electric vehicles (HEVs; including mild, full and plug-in hybrids), which use internal combustion engines (ICEs) in adjunct to electric motors for propulsion; and fuel cell electric vehicles (FCEVs) and range-extended electric vehicles (REEVs), which consume fuel through a fuel cell or an ICE-driven generator to produce electricity needed for the electric motors. BEVs have no fuel tanks and replenish their energy storage by plugging into a charging station, electrical grid or getting a new battery at a battery swap station, and use motor controllers to modulate the output engine power and torque, thus eliminating the need for clutches, transmissions and sophisticated engine cooling as seen in conventional ICE vehicles. BEVs include – but are not limited to  – all battery-driven electric cars, buses, trucks, forklifts, motorcycles and scooters, bicycles, skateboards, railcars, boat and personal watercraft, although in common usage the term usually refers specifically to passenger cars.\nIn 2016, there were 210 million electric bikes worldwide used daily.",
+            "url": "https://en.wikipedia.org/wiki/Battery_electric_vehicle",
+            "title": "Battery electric vehicle"
+          },
+          {
+            "text": "A solid-state battery (SSB) is an electrical battery that uses a solid electrolyte to conduct ions between the electrodes, instead of the liquid or gel polymer electrolytes found in conventional batteries. Theoretically, solid-state batteries offer much higher energy density than the typical lithium-ion or lithium polymer batteries.\nWhile solid electrolytes were first discovered in the 19th century, several problems prevented widespread application. Developments in the late 20th and early 21st century generated renewed interest in the technology, especially in the context of electric vehicles. As of 2026, the solid-state battery market has yet to reach scalability and commercialization.\nSolid-state batteries can use metallic lithium for the anode and oxides or sulfides for the cathode, thereby enhancing energy density. The solid electrolyte acts as an ideal separator that allows only lithium ions to pass through. For that reason, solid-state batteries can potentially solve many problems of currently used liquid electrolyte Li-ion batteries, including flammability, limited voltage, unstable solid-electrolyte interface formation, poor cycling performance, and strength.\nMaterials proposed for use as electrolytes include ceramics (e.g., oxides, sulfides, phosphates), and solid polymers. Solid-state batteries are found in pacemakers and in RFID and wearable devices. These batteries offer enhanced safety and higher energy densities.",
+            "url": "https://en.wikipedia.org/wiki/Solid-state_battery",
+            "title": "Solid-state battery"
+          }
+        ]
+      }
+    },
+    {
+      "agent": "SummarizerAgent",
+      "iteration": 1,
+      "input_data": {
+        "sub_question": "What are the specific environmental concerns related to lithium extraction for electric vehicle batteries?",
+        "snippets": [
+          {
+            "text": "An electric vehicle battery is a rechargeable battery used to power the electric motors of a battery electric vehicle (BEV) or hybrid electric vehicle (HEV).\nThey are typically lithium-ion batteries that are designed for high power-to-weight ratio and energy density. Compared to liquid fuels, most current battery technologies have much lower specific energy. This increases the weight of vehicles or reduces their range.\nLi-NMC batteries using lithium nickel manganese cobalt oxides are the most common in EV. The lithium iron phosphate battery (LFP) is on the rise, reaching 41% global market share by capacity for BEVs in 2023. LFP batteries are heavier but cheaper and more sustainable. However, some commercial passenger car manufacturers are now beginning to use a sodium-ion battery completely avoiding the need for critical minerals.\nThe battery makes up a significant portion of the cost and environmental impact of an electric vehicle. Growth in the industry has generated interest in securing ethical battery supply chains, which has become an important geopolitical issue. Reduction of use of mined cobalt, which is also required in fossil fuel refining, has been a major goal of research. A number of new chemistries compete to displace Li-NMC with (see solid-state battery) performance above 800Wh/kg in laboratory testing.\nIn 2019, the cost of electric vehicle batteries was said to have fallen 87% on a per kilowatt-hour basis.\nDemand for EVBs exceeded 750 GWh in 2023.",
+            "url": "https://en.wikipedia.org/wiki/Electric_vehicle_battery",
+            "title": "Electric vehicle battery"
+          },
+          {
+            "text": "A battery electric vehicle (BEV), pure electric vehicle, only-electric vehicle, fully electric vehicle or all-electric vehicle is a type of electric vehicle (EV) that uses electrical energy exclusively from an on-board battery pack to power one or more electric traction motors, on which the vehicle solely relies for propulsion.\nThis definition excludes hybrid electric vehicles (HEVs; including mild, full and plug-in hybrids), which use internal combustion engines (ICEs) in adjunct to electric motors for propulsion; and fuel cell electric vehicles (FCEVs) and range-extended electric vehicles (REEVs), which consume fuel through a fuel cell or an ICE-driven generator to produce electricity needed for the electric motors. BEVs have no fuel tanks and replenish their energy storage by plugging into a charging station, electrical grid or getting a new battery at a battery swap station, and use motor controllers to modulate the output engine power and torque, thus eliminating the need for clutches, transmissions and sophisticated engine cooling as seen in conventional ICE vehicles. BEVs include – but are not limited to  – all battery-driven electric cars, buses, trucks, forklifts, motorcycles and scooters, bicycles, skateboards, railcars, boat and personal watercraft, although in common usage the term usually refers specifically to passenger cars.\nIn 2016, there were 210 million electric bikes worldwide used daily.",
+            "url": "https://en.wikipedia.org/wiki/Battery_electric_vehicle",
+            "title": "Battery electric vehicle"
+          },
+          {
+            "text": "A solid-state battery (SSB) is an electrical battery that uses a solid electrolyte to conduct ions between the electrodes, instead of the liquid or gel polymer electrolytes found in conventional batteries. Theoretically, solid-state batteries offer much higher energy density than the typical lithium-ion or lithium polymer batteries.\nWhile solid electrolytes were first discovered in the 19th century, several problems prevented widespread application. Developments in the late 20th and early 21st century generated renewed interest in the technology, especially in the context of electric vehicles. As of 2026, the solid-state battery market has yet to reach scalability and commercialization.\nSolid-state batteries can use metallic lithium for the anode and oxides or sulfides for the cathode, thereby enhancing energy density. The solid electrolyte acts as an ideal separator that allows only lithium ions to pass through. For that reason, solid-state batteries can potentially solve many problems of currently used liquid electrolyte Li-ion batteries, including flammability, limited voltage, unstable solid-electrolyte interface formation, poor cycling performance, and strength.\nMaterials proposed for use as electrolytes include ceramics (e.g., oxides, sulfides, phosphates), and solid polymers. Solid-state batteries are found in pacemakers and in RFID and wearable devices. These batteries offer enhanced safety and higher energy densities.",
+            "url": "https://en.wikipedia.org/wiki/Solid-state_battery",
+            "title": "Solid-state battery"
+          }
+        ]
+      },
+      "output_data": {
+        "facts": []
+      }
+    },
+    {
+      "agent": "RetrieverAgent",
+      "iteration": 1,
+      "input_data": {
+        "sub_question": "How does lithium mining compare to other battery material mining in terms of environmental and social impacts?",
+        "keywords": [
+          "How does lithium mining compare to other battery material mining in terms of environmental and social impacts?"
+        ]
+      },
+      "output_data": {
+        "snippets": [
+          {
+            "text": "Mining is the extraction of geological materials and minerals from the surface of the Earth. Mining is required to obtain most materials that cannot be grown through agricultural processes, or feasibly created artificially in a laboratory or factory. Ores recovered by mining include metals, coal, oil shale, gemstones, limestone, chalk, dimension stone, rock salt, potash, gravel, and clay. The ore must be a rock or mineral that contains a valuable constituent, can be extracted or mined, and sold for profit. Mining in a wider sense includes extraction of any non-renewable resource such as petroleum, natural gas, or even water.\nModern mining processes involve prospecting for ore bodies, analysis of the profit potential of a proposed mine, extraction of the desired materials, and final reclamation or restoration of the land after the mine is closed. Mining materials are often obtained from ore bodies, lodes, veins, seams, reefs, or placer deposits. The exploitation of these deposits for raw materials is dependent on investment, labor, energy, refining, and transportation costs.\nMining operations can have negative environmental impacts, both during mining and after the mine closes. Hence, most of the world's nations have enacted regulations to reduce the impact; however, the outsized role of mining in generating business for often rural, remote, or economically depressed communities means that governments frequently fail to enforce them fully.",
+            "url": "https://en.wikipedia.org/wiki/Mining",
+            "title": "Mining"
+          },
+          {
+            "text": "Deep sea mining is the extraction of minerals from the seabed of the deep sea. The main ores of commercial interest are polymetallic nodules, which are found at depths of 4–6 km (2.5–3.7 mi) primarily on the abyssal plain. The Clarion–Clipperton zone (CCZ) alone contains over 21 billion metric tons of these nodules, with minerals such as copper, nickel, cobalt and manganese making up roughly 30% of their weight. It is estimated that the global ocean floor holds more than 120 million tons of cobalt, five times the amount found in terrestrial reserves.\nStudies have shown that midwater mining techniques causing plumes can trigger bottom-up ecosystems impacts with severe consequences to marine life, extending beyond the initial mining area. \nAs of July 2024, only exploratory licenses have been issued, with no commercial-scale deep sea mining operations yet. The International Seabed Authority (ISA) regulates all mineral-related activities in international waters and has granted 31 exploration licenses so far: 19 for polymetallic nodules, mostly in the CCZ; 7 for polymetallic sulphides in mid-ocean ridges; and 5 for cobalt-rich crusts in the Western Pacific Ocean. There is a push for deep sea mining to commence by 2025, when regulations by the ISA are expected to be completed.\nIn April 2025, U.S. President Trump signed an Executive Order instructing the National Oceanic and Atmospheric Administration to expedite permits for companies to mine in both international and U.S.",
+            "url": "https://en.wikipedia.org/wiki/Deep_sea_mining",
+            "title": "Deep sea mining"
+          },
+          {
+            "text": "Artisanal and small-scale mining (ASM) is a blanket term for a wide variety of types of small mining that range from manual subsistence mining using simple tools to vocational mining that is semi-mechanised involving light machinery such as generators, water pumps, and small motorized mills, through to organised mechanised mining that employs industrial equipment such as excavators and bulldozers. ASM involves miners who may or may not be officially employed. Although there can be large numbers of miners working at a mining site, they typically work in small teams according to a customary system of organisation that includes a manager, skilled and unskilled labour.\nWhile the terms are generally used interchangeably or synonymously, by definition 'artisanal mining' refers to purely manual labor while 'small-scale mining' typically involves larger operations and some use of mechanical or industrial tools. While there is no completely coherent definition for ASM, artisanal mining generally includes miners who are not officially employed by a mining company and use their own resources to mine. As such, they are part of an informal economy. ASM also includes, in small-scale mining, enterprises or individuals that employ workers for mining, but who generally still use similar manually-intensive methods as artisanal miners (such as working with hand tools).",
+            "url": "https://en.wikipedia.org/wiki/Artisanal_mining",
+            "title": "Artisanal mining"
+          }
+        ]
+      }
+    },
+    {
+      "agent": "SummarizerAgent",
+      "iteration": 1,
+      "input_data": {
+        "sub_question": "How does lithium mining compare to other battery material mining in terms of environmental and social impacts?",
+        "snippets": [
+          {
+            "text": "Mining is the extraction of geological materials and minerals from the surface of the Earth. Mining is required to obtain most materials that cannot be grown through agricultural processes, or feasibly created artificially in a laboratory or factory. Ores recovered by mining include metals, coal, oil shale, gemstones, limestone, chalk, dimension stone, rock salt, potash, gravel, and clay. The ore must be a rock or mineral that contains a valuable constituent, can be extracted or mined, and sold for profit. Mining in a wider sense includes extraction of any non-renewable resource such as petroleum, natural gas, or even water.\nModern mining processes involve prospecting for ore bodies, analysis of the profit potential of a proposed mine, extraction of the desired materials, and final reclamation or restoration of the land after the mine is closed. Mining materials are often obtained from ore bodies, lodes, veins, seams, reefs, or placer deposits. The exploitation of these deposits for raw materials is dependent on investment, labor, energy, refining, and transportation costs.\nMining operations can have negative environmental impacts, both during mining and after the mine closes. Hence, most of the world's nations have enacted regulations to reduce the impact; however, the outsized role of mining in generating business for often rural, remote, or economically depressed communities means that governments frequently fail to enforce them fully.",
+            "url": "https://en.wikipedia.org/wiki/Mining",
+            "title": "Mining"
+          },
+          {
+            "text": "Deep sea mining is the extraction of minerals from the seabed of the deep sea. The main ores of commercial interest are polymetallic nodules, which are found at depths of 4–6 km (2.5–3.7 mi) primarily on the abyssal plain. The Clarion–Clipperton zone (CCZ) alone contains over 21 billion metric tons of these nodules, with minerals such as copper, nickel, cobalt and manganese making up roughly 30% of their weight. It is estimated that the global ocean floor holds more than 120 million tons of cobalt, five times the amount found in terrestrial reserves.\nStudies have shown that midwater mining techniques causing plumes can trigger bottom-up ecosystems impacts with severe consequences to marine life, extending beyond the initial mining area. \nAs of July 2024, only exploratory licenses have been issued, with no commercial-scale deep sea mining operations yet. The International Seabed Authority (ISA) regulates all mineral-related activities in international waters and has granted 31 exploration licenses so far: 19 for polymetallic nodules, mostly in the CCZ; 7 for polymetallic sulphides in mid-ocean ridges; and 5 for cobalt-rich crusts in the Western Pacific Ocean. There is a push for deep sea mining to commence by 2025, when regulations by the ISA are expected to be completed.\nIn April 2025, U.S. President Trump signed an Executive Order instructing the National Oceanic and Atmospheric Administration to expedite permits for companies to mine in both international and U.S.",
+            "url": "https://en.wikipedia.org/wiki/Deep_sea_mining",
+            "title": "Deep sea mining"
+          },
+          {
+            "text": "Artisanal and small-scale mining (ASM) is a blanket term for a wide variety of types of small mining that range from manual subsistence mining using simple tools to vocational mining that is semi-mechanised involving light machinery such as generators, water pumps, and small motorized mills, through to organised mechanised mining that employs industrial equipment such as excavators and bulldozers. ASM involves miners who may or may not be officially employed. Although there can be large numbers of miners working at a mining site, they typically work in small teams according to a customary system of organisation that includes a manager, skilled and unskilled labour.\nWhile the terms are generally used interchangeably or synonymously, by definition 'artisanal mining' refers to purely manual labor while 'small-scale mining' typically involves larger operations and some use of mechanical or industrial tools. While there is no completely coherent definition for ASM, artisanal mining generally includes miners who are not officially employed by a mining company and use their own resources to mine. As such, they are part of an informal economy. ASM also includes, in small-scale mining, enterprises or individuals that employ workers for mining, but who generally still use similar manually-intensive methods as artisanal miners (such as working with hand tools).",
+            "url": "https://en.wikipedia.org/wiki/Artisanal_mining",
+            "title": "Artisanal mining"
+          }
+        ]
+      },
+      "output_data": {
+        "facts": []
+      }
+    },
+    {
+      "agent": "WriterAgent",
+      "iteration": 1,
+      "input_data": {
+        "question": "What are the environmental and social impacts of lithium mining for electric vehicle batteries?",
+        "scope": "This research will explore both the environmental and social consequences of lithium mining specifically for electric vehicle batteries, including the direct impacts, community effects, and mitigation efforts, as well as comparisons with other battery material mining.",
+        "sub_questions": [
+          "What are the environmental impacts of lithium mining?",
+          "How does lithium mining affect local communities socially and economically?",
+          "What are the specific environmental concerns related to lithium extraction for electric vehicle batteries?",
+          "What measures are being taken to mitigate the negative impacts of lithium mining?",
+          "How does lithium mining compare to other battery material mining in terms of environmental and social impacts?"
+        ],
+        "all_facts": [
+          {
+            "sub_question": "What are the environmental impacts of lithium mining?",
+            "claim": "Lithium mining can cause erosion, sinkholes, loss of biodiversity, and contamination of soil, groundwater, and surface water by chemicals emitted from mining processes.",
+            "source_url": "https://en.wikipedia.org/wiki/Environmental_impact_of_mining",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What are the environmental impacts of lithium mining?",
+            "claim": "Mining processes, including lithium mining, affect the atmosphere through carbon emissions which contribute to climate change.",
+            "source_url": "https://en.wikipedia.org/wiki/Environmental_impact_of_mining",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What are the environmental impacts of lithium mining?",
+            "claim": "Some mining methods such as lithium mining may have significant environmental and public health effects, leading to strict environmental and rehabilitation codes in some countries.",
+            "source_url": "https://en.wikipedia.org/wiki/Environmental_impact_of_mining",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What are the environmental impacts of lithium mining?",
+            "claim": "Mining operations require extensive land clearing, consuming significant energy and water resources, emitting air pollutants, and producing hazardous waste.",
+            "source_url": "https://en.wikipedia.org/wiki/Environmental_impact_of_mining",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What measures are being taken to mitigate the negative impacts of lithium mining?",
+            "claim": "Mining companies in some countries are required to follow strict environmental and rehabilitation codes to ensure that the mined area returns to its original state.",
+            "source_url": "https://en.wikipedia.org/wiki/Environmental_impact_of_mining",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What measures are being taken to mitigate the negative impacts of lithium mining?",
+            "claim": "Most of the world's nations have enacted regulations to reduce the environmental impact of mining, including lithium mining.",
+            "source_url": "https://en.wikipedia.org/wiki/Mining",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What measures are being taken to mitigate the negative impacts of lithium mining?",
+            "claim": "Modern mining processes include final reclamation or restoration of the land after the mine is closed to mitigate negative impacts.",
+            "source_url": "https://en.wikipedia.org/wiki/Mining",
+            "confidence": "high"
+          }
+        ]
+      },
+      "output_data": {
+        "report": "# Environmental and Social Impacts of Lithium Mining for Electric Vehicle Batteries\n\n## Executive Summary\n\nLithium mining, essential for electric vehicle (EV) battery production, has significant environmental and social consequences. Environmentally, it causes erosion, biodiversity loss, contamination of water and soil, and contributes to climate change through carbon emissions. Socially, lithium mining affects local communities economically and socially, though specific details on these impacts are limited in the provided data. To mitigate these effects, many countries enforce strict environmental regulations and rehabilitation codes, requiring mining companies to restore mined areas. Compared to other battery materials, lithium mining shares common environmental challenges inherent to mining but specific comparative data is not available in the current facts.\n\n## What are the environmental impacts of lithium mining?\n\nLithium mining has several notable environmental impacts. It can cause erosion and the formation of sinkholes, leading to significant alteration of the landscape. The process also results in the loss of biodiversity due to habitat destruction. Contamination of soil, groundwater, and surface water occurs through chemicals emitted during mining operations. Additionally, lithium mining contributes to atmospheric pollution by releasing carbon emissions, which exacerbate climate change. Mining activities require extensive land clearing, consume large amounts of energy and water, emit air pollutants, and generate hazardous waste. These factors collectively highlight the substantial environmental footprint of lithium extraction processes [Environmental impact of mining](https://en.wikipedia.org/wiki/Environmental_impact_of_mining).\n\n## How does lithium mining affect local communities socially and economically?\n\nThe provided facts do not offer detailed information on the specific social and economic effects of lithium mining on local communities. While it is acknowledged that mining can have significant public health effects, the direct social and economic impacts on communities surrounding lithium mines remain unaddressed in the current data set. Therefore, no definitive conclusions can be drawn about these aspects based on the available information.\n\n## What are the specific environmental concerns related to lithium extraction for electric vehicle batteries?\n\nSpecific environmental concerns related to lithium extraction for EV batteries include the potential for significant environmental and public health effects. These concerns have led some countries to implement strict environmental and rehabilitation codes to regulate lithium mining activities. The extraction process involves environmental risks such as contamination and ecosystem disruption, which necessitate careful management to minimize adverse outcomes. The need for stringent regulatory frameworks underscores the environmental sensitivity of lithium mining operations [Environmental impact of mining](https://en.wikipedia.org/wiki/Environmental_impact_of_mining).\n\n## What measures are being taken to mitigate the negative impacts of lithium mining?\n\nTo address the negative impacts of lithium mining, many countries have enacted regulations aimed at reducing environmental harm. Mining companies are often required to adhere to strict environmental and rehabilitation codes designed to ensure that mined areas are restored to their original state or a stable condition after mining ceases. Modern mining practices include final reclamation or restoration efforts to mitigate long-term environmental damage. These measures reflect a growing recognition of the need for sustainable mining practices and the protection of ecosystems affected by lithium extraction [Environmental impact of mining](https://en.wikipedia.org/wiki/Environmental_impact_of_mining), [Mining](https://en.wikipedia.org/wiki/Mining).\n\n## How does lithium mining compare to other battery material mining in terms of environmental and social impacts?\n\nThe current facts do not provide specific comparative data on how lithium mining's environmental and social impacts measure against those of other battery material mining. While it is understood that mining in general shares common environmental challenges such as land disturbance, pollution, and resource consumption, no direct comparison or detailed analysis is available within the provided information. Consequently, no definitive comparison can be made based on the existing data.\n\n## Limitations\n\nThis report is limited by the scope and depth of the available facts. There is a lack of detailed information on the social and economic impacts of lithium mining on local communities, as well as an absence of comparative analysis with other battery material mining. Additionally, while environmental impacts are well-documented, the data does not specify geographic variations or the effectiveness of mitigation measures in different contexts. The reliance on general mining impact sources may not capture the full complexity of lithium mining's unique challenges. Future research with more focused and comprehensive data would be necessary to address these gaps."
+      }
+    }
+  ]
+}

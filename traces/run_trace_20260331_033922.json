@@ -1,0 +1,1328 @@
+{
+  "question": "Explain the architecture and key innovations of the Transformer model.",
+  "timestamp": "20260331_033922",
+  "iteration_count": 2,
+  "final_report_path": "outputs/report_explain-the-architecture-and-key_20260331_034023.md",
+  "steps": [
+    {
+      "agent": "PlannerAgent",
+      "iteration": 0,
+      "input_data": {
+        "question": "Explain the architecture and key innovations of the Transformer model."
+      },
+      "output_data": {
+        "sub_questions": [
+          "What is the overall architecture of the Transformer model?",
+          "What are the main components of the Transformer architecture?",
+          "What key innovations distinguish the Transformer from previous models?",
+          "How does the self-attention mechanism work in the Transformer?",
+          "What are the applications and impact of the Transformer model in machine learning?"
+        ],
+        "keywords": [
+          [
+            "Transformer model architecture",
+            "Transformer overview"
+          ],
+          [
+            "Transformer components",
+            "Encoder and decoder in Transformer"
+          ],
+          [
+            "Transformer innovations",
+            "Differences from RNN and CNN"
+          ],
+          [
+            "Self-attention mechanism",
+            "Attention in Transformer"
+          ],
+          [
+            "Transformer applications",
+            "Impact of Transformer in NLP"
+          ]
+        ],
+        "scope": "This research will cover the detailed architecture of the Transformer model, its main components, the novel innovations it introduced compared to prior models, the functioning of its self-attention mechanism, and its applications and impact in the field of machine learning."
+      }
+    },
+    {
+      "agent": "RetrieverAgent",
+      "iteration": 0,
+      "input_data": {
+        "sub_question": "What is the overall architecture of the Transformer model?",
+        "keywords": [
+          "Transformer model architecture",
+          "Transformer overview"
+        ]
+      },
+      "output_data": {
+        "snippets": [
+          {
+            "text": "In deep learning, the transformer is a family of artificial neural network architectures based on the multi-head attention mechanism, in which text is converted to numerical representations called tokens, and each token is converted into a vector via lookup from a word embedding table. At each layer, each token is then contextualized within the scope of the context window with other (unmasked) tokens via a parallel multi-head attention mechanism, allowing the signal for key tokens to be amplified and less important tokens to be diminished. \nTransformers have the advantage of having no recurrent units, therefore requiring less training time than earlier recurrent neural architectures (RNNs) such as long short-term memory (LSTM). Later variations have been widely adopted for training large language models (LLMs) on large (language) datasets.\n\nThe original version of the transformer architecture was proposed in the 2017 paper \"Attention Is All You Need\" by researchers at Google. The predecessors of transformers were developed as an improvement over previous architectures for machine translation, but have found many applications since. They are used in large-scale natural language processing, computer vision (vision transformers), reinforcement learning, audio, multimodal learning, robotics, and playing chess.",
+            "url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+            "title": "Transformer (deep learning)"
+          },
+          {
+            "text": "Bidirectional encoder representations from transformers (BERT) is a language model introduced in October 2018 by researchers at Google. It learns to represent text as a sequence of vectors using self-supervised learning. It uses the encoder-only transformer architecture. BERT dramatically improved the state of the art for large language models. As of 2020, BERT is a ubiquitous baseline in natural language processing (NLP) experiments. \nBERT is trained by masked token prediction and next sentence prediction. With this training, BERT learns contextual, latent representations of tokens in their context, similar to ELMo and GPT-2. It found applications for many natural language processing tasks, such as coreference resolution and polysemy resolution. It improved on ELMo and spawned the study of \"BERTology\", which attempts to interpret what is learned by BERT.\nBERT was originally implemented in the English language at two model sizes, BERTBASE (110 million parameters) and BERTLARGE (340 million parameters). Both were trained on the Toronto BookCorpus (800M words) and English Wikipedia  (2,500M words). The weights were released on GitHub. On March 11, 2020, 24 smaller models were released, the smallest being BERTTINY with just 4 million parameters.",
+            "url": "https://en.wikipedia.org/wiki/BERT_(language_model)",
+            "title": "BERT (language model)"
+          },
+          {
+            "text": "A vision transformer (ViT) is a transformer designed for computer vision. A ViT decomposes an input image into a series of patches (rather than text into tokens), serializes each patch into a vector, and maps it to a smaller dimension with a single matrix multiplication. These vector embeddings are then processed by a transformer encoder as if they were token embeddings.\nViTs were designed as alternatives to convolutional neural networks (CNNs) in computer vision applications. They have different inductive biases, training stability, and data efficiency. Compared to CNNs, ViTs are less data efficient, but have higher capacity. Some of the largest modern computer vision models are ViTs, such as one with 22B parameters.\nSubsequent to its publication, many variants were proposed, with hybrid architectures with both features of ViTs and CNNs. ViTs have found application in image recognition, image segmentation, weather prediction, and autonomous driving.",
+            "url": "https://en.wikipedia.org/wiki/Vision_transformer",
+            "title": "Vision transformer"
+          }
+        ]
+      }
+    },
+    {
+      "agent": "SummarizerAgent",
+      "iteration": 0,
+      "input_data": {
+        "sub_question": "What is the overall architecture of the Transformer model?",
+        "snippets": [
+          {
+            "text": "In deep learning, the transformer is a family of artificial neural network architectures based on the multi-head attention mechanism, in which text is converted to numerical representations called tokens, and each token is converted into a vector via lookup from a word embedding table. At each layer, each token is then contextualized within the scope of the context window with other (unmasked) tokens via a parallel multi-head attention mechanism, allowing the signal for key tokens to be amplified and less important tokens to be diminished. \nTransformers have the advantage of having no recurrent units, therefore requiring less training time than earlier recurrent neural architectures (RNNs) such as long short-term memory (LSTM). Later variations have been widely adopted for training large language models (LLMs) on large (language) datasets.\n\nThe original version of the transformer architecture was proposed in the 2017 paper \"Attention Is All You Need\" by researchers at Google. The predecessors of transformers were developed as an improvement over previous architectures for machine translation, but have found many applications since. They are used in large-scale natural language processing, computer vision (vision transformers), reinforcement learning, audio, multimodal learning, robotics, and playing chess.",
+            "url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+            "title": "Transformer (deep learning)"
+          },
+          {
+            "text": "Bidirectional encoder representations from transformers (BERT) is a language model introduced in October 2018 by researchers at Google. It learns to represent text as a sequence of vectors using self-supervised learning. It uses the encoder-only transformer architecture. BERT dramatically improved the state of the art for large language models. As of 2020, BERT is a ubiquitous baseline in natural language processing (NLP) experiments. \nBERT is trained by masked token prediction and next sentence prediction. With this training, BERT learns contextual, latent representations of tokens in their context, similar to ELMo and GPT-2. It found applications for many natural language processing tasks, such as coreference resolution and polysemy resolution. It improved on ELMo and spawned the study of \"BERTology\", which attempts to interpret what is learned by BERT.\nBERT was originally implemented in the English language at two model sizes, BERTBASE (110 million parameters) and BERTLARGE (340 million parameters). Both were trained on the Toronto BookCorpus (800M words) and English Wikipedia  (2,500M words). The weights were released on GitHub. On March 11, 2020, 24 smaller models were released, the smallest being BERTTINY with just 4 million parameters.",
+            "url": "https://en.wikipedia.org/wiki/BERT_(language_model)",
+            "title": "BERT (language model)"
+          },
+          {
+            "text": "A vision transformer (ViT) is a transformer designed for computer vision. A ViT decomposes an input image into a series of patches (rather than text into tokens), serializes each patch into a vector, and maps it to a smaller dimension with a single matrix multiplication. These vector embeddings are then processed by a transformer encoder as if they were token embeddings.\nViTs were designed as alternatives to convolutional neural networks (CNNs) in computer vision applications. They have different inductive biases, training stability, and data efficiency. Compared to CNNs, ViTs are less data efficient, but have higher capacity. Some of the largest modern computer vision models are ViTs, such as one with 22B parameters.\nSubsequent to its publication, many variants were proposed, with hybrid architectures with both features of ViTs and CNNs. ViTs have found application in image recognition, image segmentation, weather prediction, and autonomous driving.",
+            "url": "https://en.wikipedia.org/wiki/Vision_transformer",
+            "title": "Vision transformer"
+          }
+        ]
+      },
+      "output_data": {
+        "facts": [
+          {
+            "claim": "The Transformer architecture is based on the multi-head attention mechanism, where text is converted into tokens and then into vectors via word embeddings, and each token is contextualized with others through parallel multi-head attention layers.",
+            "source_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+            "confidence": "high"
+          },
+          {
+            "claim": "Transformers do not use recurrent units, which allows them to require less training time compared to earlier recurrent neural architectures like LSTMs.",
+            "source_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+            "confidence": "high"
+          },
+          {
+            "claim": "The original Transformer architecture was proposed in the 2017 paper 'Attention Is All You Need' by researchers at Google.",
+            "source_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+            "confidence": "high"
+          },
+          {
+            "claim": "The Transformer architecture consists of an encoder and decoder stack, where each layer uses multi-head self-attention and feed-forward neural networks to process input sequences.",
+            "source_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+            "confidence": "medium"
+          }
+        ]
+      }
+    },
+    {
+      "agent": "RetrieverAgent",
+      "iteration": 0,
+      "input_data": {
+        "sub_question": "What are the main components of the Transformer architecture?",
+        "keywords": [
+          "Transformer components",
+          "Encoder and decoder in Transformer"
+        ]
+      },
+      "output_data": {
+        "snippets": [
+          {
+            "text": "This article shows a list of characters from The Transformers television series that aired during the debut of the American and Japanese Transformers media franchise from 1984 to 1991.",
+            "url": "https://en.wikipedia.org/wiki/List_of_The_Transformers_characters",
+            "title": "List of The Transformers characters"
+          },
+          {
+            "text": "In deep learning, the transformer is a family of artificial neural network architectures based on the multi-head attention mechanism, in which text is converted to numerical representations called tokens, and each token is converted into a vector via lookup from a word embedding table. At each layer, each token is then contextualized within the scope of the context window with other (unmasked) tokens via a parallel multi-head attention mechanism, allowing the signal for key tokens to be amplified and less important tokens to be diminished. \nTransformers have the advantage of having no recurrent units, therefore requiring less training time than earlier recurrent neural architectures (RNNs) such as long short-term memory (LSTM). Later variations have been widely adopted for training large language models (LLMs) on large (language) datasets.\n\nThe original version of the transformer architecture was proposed in the 2017 paper \"Attention Is All You Need\" by researchers at Google. The predecessors of transformers were developed as an improvement over previous architectures for machine translation, but have found many applications since. They are used in large-scale natural language processing, computer vision (vision transformers), reinforcement learning, audio, multimodal learning, robotics, and playing chess.",
+            "url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+            "title": "Transformer (deep learning)"
+          },
+          {
+            "text": "\"Attention Is All You Need\" is a 2017 research paper in machine learning authored by eight scientists working at Google. The paper introduced a new deep learning architecture known as the transformer, based on the attention mechanism proposed in 2014 by Bahdanau et al. The transformer approach it describes has become the main architecture of a wide variety of artificial intelligence, including large language models. At the time, the focus of the research was on improving Seq2seq techniques for machine translation, but the authors go further in the paper, foreseeing the technique's potential for other tasks like question answering and what is now known as multimodal generative AI.\nSome early examples that the team tried their Transformer architecture on included English-to-German translation, generating Wikipedia articles on \"The Transformer\", and parsing. These convinced the team that the Transformer is a general-purpose language model, and not just good for translation.\nAs of 2025, the paper has been cited more than 173,000 times, placing it among the top ten most-cited papers of the 21st century. After the paper was published by Google, each of the authors left the company to join other companies or to found startups.",
+            "url": "https://en.wikipedia.org/wiki/Attention_Is_All_You_Need",
+            "title": "Attention Is All You Need"
+          }
+        ]
+      }
+    },
+    {
+      "agent": "SummarizerAgent",
+      "iteration": 0,
+      "input_data": {
+        "sub_question": "What are the main components of the Transformer architecture?",
+        "snippets": [
+          {
+            "text": "This article shows a list of characters from The Transformers television series that aired during the debut of the American and Japanese Transformers media franchise from 1984 to 1991.",
+            "url": "https://en.wikipedia.org/wiki/List_of_The_Transformers_characters",
+            "title": "List of The Transformers characters"
+          },
+          {
+            "text": "In deep learning, the transformer is a family of artificial neural network architectures based on the multi-head attention mechanism, in which text is converted to numerical representations called tokens, and each token is converted into a vector via lookup from a word embedding table. At each layer, each token is then contextualized within the scope of the context window with other (unmasked) tokens via a parallel multi-head attention mechanism, allowing the signal for key tokens to be amplified and less important tokens to be diminished. \nTransformers have the advantage of having no recurrent units, therefore requiring less training time than earlier recurrent neural architectures (RNNs) such as long short-term memory (LSTM). Later variations have been widely adopted for training large language models (LLMs) on large (language) datasets.\n\nThe original version of the transformer architecture was proposed in the 2017 paper \"Attention Is All You Need\" by researchers at Google. The predecessors of transformers were developed as an improvement over previous architectures for machine translation, but have found many applications since. They are used in large-scale natural language processing, computer vision (vision transformers), reinforcement learning, audio, multimodal learning, robotics, and playing chess.",
+            "url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+            "title": "Transformer (deep learning)"
+          },
+          {
+            "text": "\"Attention Is All You Need\" is a 2017 research paper in machine learning authored by eight scientists working at Google. The paper introduced a new deep learning architecture known as the transformer, based on the attention mechanism proposed in 2014 by Bahdanau et al. The transformer approach it describes has become the main architecture of a wide variety of artificial intelligence, including large language models. At the time, the focus of the research was on improving Seq2seq techniques for machine translation, but the authors go further in the paper, foreseeing the technique's potential for other tasks like question answering and what is now known as multimodal generative AI.\nSome early examples that the team tried their Transformer architecture on included English-to-German translation, generating Wikipedia articles on \"The Transformer\", and parsing. These convinced the team that the Transformer is a general-purpose language model, and not just good for translation.\nAs of 2025, the paper has been cited more than 173,000 times, placing it among the top ten most-cited papers of the 21st century. After the paper was published by Google, each of the authors left the company to join other companies or to found startups.",
+            "url": "https://en.wikipedia.org/wiki/Attention_Is_All_You_Need",
+            "title": "Attention Is All You Need"
+          }
+        ]
+      },
+      "output_data": {
+        "facts": [
+          {
+            "claim": "The Transformer architecture is based on the multi-head attention mechanism.",
+            "source_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+            "confidence": "high"
+          },
+          {
+            "claim": "In the Transformer, text is converted into tokens, which are then represented as vectors via a word embedding table.",
+            "source_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+            "confidence": "high"
+          },
+          {
+            "claim": "Each token is contextualized within the context window using a parallel multi-head attention mechanism at each layer.",
+            "source_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+            "confidence": "high"
+          },
+          {
+            "claim": "The Transformer architecture does not use recurrent units, which reduces training time compared to RNNs like LSTMs.",
+            "source_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+            "confidence": "high"
+          },
+          {
+            "claim": "The original Transformer architecture was introduced in the 2017 paper 'Attention Is All You Need' by researchers at Google.",
+            "source_url": "https://en.wikipedia.org/wiki/Attention_Is_All_You_Need",
+            "confidence": "high"
+          }
+        ]
+      }
+    },
+    {
+      "agent": "RetrieverAgent",
+      "iteration": 0,
+      "input_data": {
+        "sub_question": "What key innovations distinguish the Transformer from previous models?",
+        "keywords": [
+          "Transformer innovations",
+          "Differences from RNN and CNN"
+        ]
+      },
+      "output_data": {
+        "snippets": [
+          {
+            "text": "In machine learning, a neural network (NN) or neural net, also known as an artificial neural network (ANN), is a computational model inspired by the structure and functions of biological neural networks.\nA neural network consists of connected units or nodes called artificial neurons, which loosely model the neurons in the brain. Artificial neuron models that mimic biological neurons more closely have also been recently investigated and shown to significantly improve performance. These are connected by edges, which model the synapses in the brain. Each artificial neuron receives signals from connected neurons, then processes them and sends a signal to other connected neurons. The \"signal\" is a real number, and the output of each neuron is computed by some non-linear function of the totality of its inputs, called the activation function. The strength of the signal at each connection is determined by a weight, which adjusts during the learning process.\nTypically, neurons are aggregated into layers. Different layers may perform different transformations on their inputs. Signals travel from the first layer (the input layer) to the last layer (the output layer), possibly passing through multiple intermediate layers (hidden layers). A network is typically called a deep neural network if it has at least two hidden layers.",
+            "url": "https://en.wikipedia.org/wiki/Neural_network_(machine_learning)",
+            "title": "Neural network (machine learning)"
+          },
+          {
+            "text": "A convolutional neural network (CNN) is a type of feedforward neural network that learns features via filter (or kernel) optimization. This type of deep learning network has been applied to process and make predictions from many different types of data including text, images and audio. CNNs are the de-facto standard in deep learning-based approaches to computer vision and image processing, and have only recently been replaced—in some cases—by newer deep learning architectures such as the transformer.\nVanishing gradients and exploding gradients, seen during backpropagation in earlier neural networks, are prevented by the regularization that comes from using shared weights over fewer connections. For example, for each neuron in the fully-connected layer, 10,000 weights would be required for processing an image sized 100 × 100 pixels. However, applying cascaded convolution (or cross-correlation) kernels, only 25 weights for each convolutional layer are required to process 5x5-sized tiles. Higher-layer features are extracted from wider context windows, compared to lower-layer features.\nSome applications of CNNs include: \n\nimage and video recognition,\nrecommender systems,\nimage classification,\nimage segmentation,\nmedical image analysis,\nnatural language processing,\nbrain–computer interfaces, and\nfinancial time series.",
+            "url": "https://en.wikipedia.org/wiki/Convolutional_neural_network",
+            "title": "Convolutional neural network"
+          },
+          {
+            "text": "A large language model (LLM) is a computational model trained on a vast amount of data, designed for natural language processing tasks, especially language generation. The largest and most capable LLMs are generative pre-trained transformers (GPTs) that provide the core capabilities of modern chatbots. LLMs use large numbers of artificial intelligence parameters to generate, summarize, translate and reason over text in a large variety of contexts. Models may be fine-tuned to perform specific tasks, or users can give them more specific prompts to refine their output. As LLMs are trained on collections of human-written text, they are able to reflect patterns in natural language. They may include inaccuracies and biases which the humans who produced the training data held.\nCompared to earlier statistical and recurrent neural network approaches to language modeling, LLMs use a transformer architecture. This allows for more efficient parallelization, longer context handling, and scalable training using higher data volumes. Models like GPT, BERT, and their successors used these advances to demonstrate emergent behaviors at scale, such as finding specific data from a large data set and compositional reasoning.\nBenchmark evaluations for LLMs test a model's ability to perform one or more language tasks. Modern LLMs may face comprehensive, multi-task evaluations measuring reasoning, factual accuracy, alignment, and safety.",
+            "url": "https://en.wikipedia.org/wiki/Large_language_model",
+            "title": "Large language model"
+          }
+        ]
+      }
+    },
+    {
+      "agent": "SummarizerAgent",
+      "iteration": 0,
+      "input_data": {
+        "sub_question": "What key innovations distinguish the Transformer from previous models?",
+        "snippets": [
+          {
+            "text": "In machine learning, a neural network (NN) or neural net, also known as an artificial neural network (ANN), is a computational model inspired by the structure and functions of biological neural networks.\nA neural network consists of connected units or nodes called artificial neurons, which loosely model the neurons in the brain. Artificial neuron models that mimic biological neurons more closely have also been recently investigated and shown to significantly improve performance. These are connected by edges, which model the synapses in the brain. Each artificial neuron receives signals from connected neurons, then processes them and sends a signal to other connected neurons. The \"signal\" is a real number, and the output of each neuron is computed by some non-linear function of the totality of its inputs, called the activation function. The strength of the signal at each connection is determined by a weight, which adjusts during the learning process.\nTypically, neurons are aggregated into layers. Different layers may perform different transformations on their inputs. Signals travel from the first layer (the input layer) to the last layer (the output layer), possibly passing through multiple intermediate layers (hidden layers). A network is typically called a deep neural network if it has at least two hidden layers.",
+            "url": "https://en.wikipedia.org/wiki/Neural_network_(machine_learning)",
+            "title": "Neural network (machine learning)"
+          },
+          {
+            "text": "A convolutional neural network (CNN) is a type of feedforward neural network that learns features via filter (or kernel) optimization. This type of deep learning network has been applied to process and make predictions from many different types of data including text, images and audio. CNNs are the de-facto standard in deep learning-based approaches to computer vision and image processing, and have only recently been replaced—in some cases—by newer deep learning architectures such as the transformer.\nVanishing gradients and exploding gradients, seen during backpropagation in earlier neural networks, are prevented by the regularization that comes from using shared weights over fewer connections. For example, for each neuron in the fully-connected layer, 10,000 weights would be required for processing an image sized 100 × 100 pixels. However, applying cascaded convolution (or cross-correlation) kernels, only 25 weights for each convolutional layer are required to process 5x5-sized tiles. Higher-layer features are extracted from wider context windows, compared to lower-layer features.\nSome applications of CNNs include: \n\nimage and video recognition,\nrecommender systems,\nimage classification,\nimage segmentation,\nmedical image analysis,\nnatural language processing,\nbrain–computer interfaces, and\nfinancial time series.",
+            "url": "https://en.wikipedia.org/wiki/Convolutional_neural_network",
+            "title": "Convolutional neural network"
+          },
+          {
+            "text": "A large language model (LLM) is a computational model trained on a vast amount of data, designed for natural language processing tasks, especially language generation. The largest and most capable LLMs are generative pre-trained transformers (GPTs) that provide the core capabilities of modern chatbots. LLMs use large numbers of artificial intelligence parameters to generate, summarize, translate and reason over text in a large variety of contexts. Models may be fine-tuned to perform specific tasks, or users can give them more specific prompts to refine their output. As LLMs are trained on collections of human-written text, they are able to reflect patterns in natural language. They may include inaccuracies and biases which the humans who produced the training data held.\nCompared to earlier statistical and recurrent neural network approaches to language modeling, LLMs use a transformer architecture. This allows for more efficient parallelization, longer context handling, and scalable training using higher data volumes. Models like GPT, BERT, and their successors used these advances to demonstrate emergent behaviors at scale, such as finding specific data from a large data set and compositional reasoning.\nBenchmark evaluations for LLMs test a model's ability to perform one or more language tasks. Modern LLMs may face comprehensive, multi-task evaluations measuring reasoning, factual accuracy, alignment, and safety.",
+            "url": "https://en.wikipedia.org/wiki/Large_language_model",
+            "title": "Large language model"
+          }
+        ]
+      },
+      "output_data": {
+        "facts": [
+          {
+            "claim": "The Transformer architecture allows for more efficient parallelization compared to earlier statistical and recurrent neural network approaches.",
+            "source_url": "https://en.wikipedia.org/wiki/Large_language_model",
+            "confidence": "high"
+          },
+          {
+            "claim": "Transformers enable handling of longer context lengths in language modeling tasks.",
+            "source_url": "https://en.wikipedia.org/wiki/Large_language_model",
+            "confidence": "high"
+          },
+          {
+            "claim": "Transformers support scalable training using higher volumes of data, which contributes to their effectiveness in large language models.",
+            "source_url": "https://en.wikipedia.org/wiki/Large_language_model",
+            "confidence": "high"
+          },
+          {
+            "claim": "The Transformer architecture underpins large language models like GPT and BERT, which demonstrate emergent behaviors such as compositional reasoning and specific data retrieval from large datasets.",
+            "source_url": "https://en.wikipedia.org/wiki/Large_language_model",
+            "confidence": "high"
+          }
+        ]
+      }
+    },
+    {
+      "agent": "RetrieverAgent",
+      "iteration": 0,
+      "input_data": {
+        "sub_question": "How does the self-attention mechanism work in the Transformer?",
+        "keywords": [
+          "Self-attention mechanism",
+          "Attention in Transformer"
+        ]
+      },
+      "output_data": {
+        "snippets": [
+          {
+            "text": "In deep learning, the transformer is a family of artificial neural network architectures based on the multi-head attention mechanism, in which text is converted to numerical representations called tokens, and each token is converted into a vector via lookup from a word embedding table. At each layer, each token is then contextualized within the scope of the context window with other (unmasked) tokens via a parallel multi-head attention mechanism, allowing the signal for key tokens to be amplified and less important tokens to be diminished. \nTransformers have the advantage of having no recurrent units, therefore requiring less training time than earlier recurrent neural architectures (RNNs) such as long short-term memory (LSTM). Later variations have been widely adopted for training large language models (LLMs) on large (language) datasets.\n\nThe original version of the transformer architecture was proposed in the 2017 paper \"Attention Is All You Need\" by researchers at Google. The predecessors of transformers were developed as an improvement over previous architectures for machine translation, but have found many applications since. They are used in large-scale natural language processing, computer vision (vision transformers), reinforcement learning, audio, multimodal learning, robotics, and playing chess.",
+            "url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+            "title": "Transformer (deep learning)"
+          },
+          {
+            "text": "In machine learning, attention is a method that determines the importance of each component in a sequence relative to the other components in that sequence. In natural language processing, importance is represented by \"soft\" weights assigned to each word in a sentence. More generally, attention encodes vectors called token embeddings across a fixed-width sequence that can range from tens to millions of tokens in size.\nUnlike \"hard\" weights, which are computed during the backwards training pass, \"soft\" weights exist only in the forward pass and therefore change with every step of the input. Earlier designs implemented the attention mechanism in a serial recurrent neural network (RNN) language translation system, but a more recent design, namely the transformer, removed the slower sequential RNN and relied more heavily on the faster parallel attention scheme.\nInspired by ideas about attention in humans, the attention mechanism was developed to address the weaknesses of using information from the hidden layers of recurrent neural networks. Recurrent neural networks favor more recent information contained in words at the end of a sentence, while information earlier in the sentence tends to be attenuated. Attention allows a token equal access to any part of a sentence directly, rather than only through the previous state.",
+            "url": "https://en.wikipedia.org/wiki/Attention_(machine_learning)",
+            "title": "Attention (machine learning)"
+          },
+          {
+            "text": "\"Attention Is All You Need\" is a 2017 research paper in machine learning authored by eight scientists working at Google. The paper introduced a new deep learning architecture known as the transformer, based on the attention mechanism proposed in 2014 by Bahdanau et al. The transformer approach it describes has become the main architecture of a wide variety of artificial intelligence, including large language models. At the time, the focus of the research was on improving Seq2seq techniques for machine translation, but the authors go further in the paper, foreseeing the technique's potential for other tasks like question answering and what is now known as multimodal generative AI.\nSome early examples that the team tried their Transformer architecture on included English-to-German translation, generating Wikipedia articles on \"The Transformer\", and parsing. These convinced the team that the Transformer is a general-purpose language model, and not just good for translation.\nAs of 2025, the paper has been cited more than 173,000 times, placing it among the top ten most-cited papers of the 21st century. After the paper was published by Google, each of the authors left the company to join other companies or to found startups.",
+            "url": "https://en.wikipedia.org/wiki/Attention_Is_All_You_Need",
+            "title": "Attention Is All You Need"
+          }
+        ]
+      }
+    },
+    {
+      "agent": "SummarizerAgent",
+      "iteration": 0,
+      "input_data": {
+        "sub_question": "How does the self-attention mechanism work in the Transformer?",
+        "snippets": [
+          {
+            "text": "In deep learning, the transformer is a family of artificial neural network architectures based on the multi-head attention mechanism, in which text is converted to numerical representations called tokens, and each token is converted into a vector via lookup from a word embedding table. At each layer, each token is then contextualized within the scope of the context window with other (unmasked) tokens via a parallel multi-head attention mechanism, allowing the signal for key tokens to be amplified and less important tokens to be diminished. \nTransformers have the advantage of having no recurrent units, therefore requiring less training time than earlier recurrent neural architectures (RNNs) such as long short-term memory (LSTM). Later variations have been widely adopted for training large language models (LLMs) on large (language) datasets.\n\nThe original version of the transformer architecture was proposed in the 2017 paper \"Attention Is All You Need\" by researchers at Google. The predecessors of transformers were developed as an improvement over previous architectures for machine translation, but have found many applications since. They are used in large-scale natural language processing, computer vision (vision transformers), reinforcement learning, audio, multimodal learning, robotics, and playing chess.",
+            "url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+            "title": "Transformer (deep learning)"
+          },
+          {
+            "text": "In machine learning, attention is a method that determines the importance of each component in a sequence relative to the other components in that sequence. In natural language processing, importance is represented by \"soft\" weights assigned to each word in a sentence. More generally, attention encodes vectors called token embeddings across a fixed-width sequence that can range from tens to millions of tokens in size.\nUnlike \"hard\" weights, which are computed during the backwards training pass, \"soft\" weights exist only in the forward pass and therefore change with every step of the input. Earlier designs implemented the attention mechanism in a serial recurrent neural network (RNN) language translation system, but a more recent design, namely the transformer, removed the slower sequential RNN and relied more heavily on the faster parallel attention scheme.\nInspired by ideas about attention in humans, the attention mechanism was developed to address the weaknesses of using information from the hidden layers of recurrent neural networks. Recurrent neural networks favor more recent information contained in words at the end of a sentence, while information earlier in the sentence tends to be attenuated. Attention allows a token equal access to any part of a sentence directly, rather than only through the previous state.",
+            "url": "https://en.wikipedia.org/wiki/Attention_(machine_learning)",
+            "title": "Attention (machine learning)"
+          },
+          {
+            "text": "\"Attention Is All You Need\" is a 2017 research paper in machine learning authored by eight scientists working at Google. The paper introduced a new deep learning architecture known as the transformer, based on the attention mechanism proposed in 2014 by Bahdanau et al. The transformer approach it describes has become the main architecture of a wide variety of artificial intelligence, including large language models. At the time, the focus of the research was on improving Seq2seq techniques for machine translation, but the authors go further in the paper, foreseeing the technique's potential for other tasks like question answering and what is now known as multimodal generative AI.\nSome early examples that the team tried their Transformer architecture on included English-to-German translation, generating Wikipedia articles on \"The Transformer\", and parsing. These convinced the team that the Transformer is a general-purpose language model, and not just good for translation.\nAs of 2025, the paper has been cited more than 173,000 times, placing it among the top ten most-cited papers of the 21st century. After the paper was published by Google, each of the authors left the company to join other companies or to found startups.",
+            "url": "https://en.wikipedia.org/wiki/Attention_Is_All_You_Need",
+            "title": "Attention Is All You Need"
+          }
+        ]
+      },
+      "output_data": {
+        "facts": [
+          {
+            "claim": "The self-attention mechanism in the Transformer converts text into tokens, which are then represented as vectors via word embeddings, and each token is contextualized within the sequence using a parallel multi-head attention mechanism.",
+            "source_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+            "confidence": "high"
+          },
+          {
+            "claim": "Self-attention assigns 'soft' weights to each token in a sequence, allowing the model to determine the importance of each token relative to others dynamically during the forward pass.",
+            "source_url": "https://en.wikipedia.org/wiki/Attention_(machine_learning)",
+            "confidence": "high"
+          },
+          {
+            "claim": "Unlike recurrent neural networks, the Transformer uses self-attention to allow each token equal access to all other tokens in the sequence directly, rather than relying on sequential processing.",
+            "source_url": "https://en.wikipedia.org/wiki/Attention_(machine_learning)",
+            "confidence": "high"
+          },
+          {
+            "claim": "The Transformer architecture is based entirely on the attention mechanism without recurrent units, enabling faster training and better handling of long-range dependencies in sequences.",
+            "source_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+            "confidence": "high"
+          }
+        ]
+      }
+    },
+    {
+      "agent": "RetrieverAgent",
+      "iteration": 0,
+      "input_data": {
+        "sub_question": "What are the applications and impact of the Transformer model in machine learning?",
+        "keywords": [
+          "Transformer applications",
+          "Impact of Transformer in NLP"
+        ]
+      },
+      "output_data": {
+        "snippets": [
+          {
+            "text": "Bidirectional encoder representations from transformers (BERT) is a language model introduced in October 2018 by researchers at Google. It learns to represent text as a sequence of vectors using self-supervised learning. It uses the encoder-only transformer architecture. BERT dramatically improved the state of the art for large language models. As of 2020, BERT is a ubiquitous baseline in natural language processing (NLP) experiments. \nBERT is trained by masked token prediction and next sentence prediction. With this training, BERT learns contextual, latent representations of tokens in their context, similar to ELMo and GPT-2. It found applications for many natural language processing tasks, such as coreference resolution and polysemy resolution. It improved on ELMo and spawned the study of \"BERTology\", which attempts to interpret what is learned by BERT.\nBERT was originally implemented in the English language at two model sizes, BERTBASE (110 million parameters) and BERTLARGE (340 million parameters). Both were trained on the Toronto BookCorpus (800M words) and English Wikipedia  (2,500M words). The weights were released on GitHub. On March 11, 2020, 24 smaller models were released, the smallest being BERTTINY with just 4 million parameters.",
+            "url": "https://en.wikipedia.org/wiki/BERT_(language_model)",
+            "title": "BERT (language model)"
+          },
+          {
+            "text": "Generative Pre-trained Transformer 3 (GPT-3) is a large language model released by OpenAI in 2020.\nLike its predecessor, GPT-2, it is a decoder-only transformer model of deep neural network, which supersedes recurrence and convolution-based architectures with a technique known as \"attention\". This attention mechanism allows the model to focus selectively on segments of input text it predicts to be most relevant. GPT-3 has 175 billion parameters, each with 16-bit precision, requiring 350GB of storage since each parameter occupies 2 bytes. It has a context window size of 2,048 tokens, and has demonstrated strong \"zero-shot\" and \"few-shot\" learning abilities on many tasks.\nOn September 22, 2020, Microsoft announced that it had licensed GPT-3 exclusively. Others can still receive output from its public API, but only Microsoft has access to the underlying model.",
+            "url": "https://en.wikipedia.org/wiki/GPT-3",
+            "title": "GPT-3"
+          },
+          {
+            "text": "A generative pre-trained transformer (GPT) is a type of large language model (LLM) that is widely used in generative artificial intelligence chatbots. GPTs are based on a deep learning architecture called the transformer. They are pre-trained on large datasets of unlabeled content, and able to generate novel content.\nOpenAI was the first to apply generative pre-training to the transformer architecture, introducing the GPT-1 model in 2018. The company has since released many bigger GPT models. The chatbot ChatGPT, released in late 2022 (using GPT-3.5), was followed by many competitor chatbots using their own generative pre-trained transformers to generate text, such as Gemini, DeepSeek and Claude.\nGPTs are primarily used to generate text, but can be trained to generate other kinds of data. For example, GPT-4o can process and generate text, images and audio. To improve performance on complex tasks, some GPTs, such as OpenAI o3, allocate more computation time analyzing the problem before generating an output, and are called reasoning models. In 2025, GPT-5 was released with a router that automatically selects whether to use a faster model or slower reasoning model based on the provided task.",
+            "url": "https://en.wikipedia.org/wiki/Generative_pre-trained_transformer",
+            "title": "Generative pre-trained transformer"
+          }
+        ]
+      }
+    },
+    {
+      "agent": "SummarizerAgent",
+      "iteration": 0,
+      "input_data": {
+        "sub_question": "What are the applications and impact of the Transformer model in machine learning?",
+        "snippets": [
+          {
+            "text": "Bidirectional encoder representations from transformers (BERT) is a language model introduced in October 2018 by researchers at Google. It learns to represent text as a sequence of vectors using self-supervised learning. It uses the encoder-only transformer architecture. BERT dramatically improved the state of the art for large language models. As of 2020, BERT is a ubiquitous baseline in natural language processing (NLP) experiments. \nBERT is trained by masked token prediction and next sentence prediction. With this training, BERT learns contextual, latent representations of tokens in their context, similar to ELMo and GPT-2. It found applications for many natural language processing tasks, such as coreference resolution and polysemy resolution. It improved on ELMo and spawned the study of \"BERTology\", which attempts to interpret what is learned by BERT.\nBERT was originally implemented in the English language at two model sizes, BERTBASE (110 million parameters) and BERTLARGE (340 million parameters). Both were trained on the Toronto BookCorpus (800M words) and English Wikipedia  (2,500M words). The weights were released on GitHub. On March 11, 2020, 24 smaller models were released, the smallest being BERTTINY with just 4 million parameters.",
+            "url": "https://en.wikipedia.org/wiki/BERT_(language_model)",
+            "title": "BERT (language model)"
+          },
+          {
+            "text": "Generative Pre-trained Transformer 3 (GPT-3) is a large language model released by OpenAI in 2020.\nLike its predecessor, GPT-2, it is a decoder-only transformer model of deep neural network, which supersedes recurrence and convolution-based architectures with a technique known as \"attention\". This attention mechanism allows the model to focus selectively on segments of input text it predicts to be most relevant. GPT-3 has 175 billion parameters, each with 16-bit precision, requiring 350GB of storage since each parameter occupies 2 bytes. It has a context window size of 2,048 tokens, and has demonstrated strong \"zero-shot\" and \"few-shot\" learning abilities on many tasks.\nOn September 22, 2020, Microsoft announced that it had licensed GPT-3 exclusively. Others can still receive output from its public API, but only Microsoft has access to the underlying model.",
+            "url": "https://en.wikipedia.org/wiki/GPT-3",
+            "title": "GPT-3"
+          },
+          {
+            "text": "A generative pre-trained transformer (GPT) is a type of large language model (LLM) that is widely used in generative artificial intelligence chatbots. GPTs are based on a deep learning architecture called the transformer. They are pre-trained on large datasets of unlabeled content, and able to generate novel content.\nOpenAI was the first to apply generative pre-training to the transformer architecture, introducing the GPT-1 model in 2018. The company has since released many bigger GPT models. The chatbot ChatGPT, released in late 2022 (using GPT-3.5), was followed by many competitor chatbots using their own generative pre-trained transformers to generate text, such as Gemini, DeepSeek and Claude.\nGPTs are primarily used to generate text, but can be trained to generate other kinds of data. For example, GPT-4o can process and generate text, images and audio. To improve performance on complex tasks, some GPTs, such as OpenAI o3, allocate more computation time analyzing the problem before generating an output, and are called reasoning models. In 2025, GPT-5 was released with a router that automatically selects whether to use a faster model or slower reasoning model based on the provided task.",
+            "url": "https://en.wikipedia.org/wiki/Generative_pre-trained_transformer",
+            "title": "Generative pre-trained transformer"
+          }
+        ]
+      },
+      "output_data": {
+        "facts": [
+          {
+            "claim": "The Transformer model architecture has been foundational in developing large language models such as BERT, which uses an encoder-only transformer architecture and has significantly improved the state of the art in natural language processing tasks.",
+            "source_url": "https://en.wikipedia.org/wiki/BERT_(language_model)",
+            "confidence": "high"
+          },
+          {
+            "claim": "GPT models, including GPT-3, are decoder-only transformer models that utilize attention mechanisms to focus on relevant segments of input text, enabling strong zero-shot and few-shot learning capabilities.",
+            "source_url": "https://en.wikipedia.org/wiki/GPT-3",
+            "confidence": "high"
+          },
+          {
+            "claim": "Generative pre-trained transformers (GPTs) are widely used in generative AI chatbots to generate novel text and other data types, with models evolving to handle multimodal inputs such as text, images, and audio.",
+            "source_url": "https://en.wikipedia.org/wiki/Generative_pre-trained_transformer",
+            "confidence": "high"
+          },
+          {
+            "claim": "The Transformer model's impact includes enabling the creation of advanced AI chatbots like ChatGPT, which leverage generative pre-trained transformers to produce human-like text and have inspired many competitor models.",
+            "source_url": "https://en.wikipedia.org/wiki/Generative_pre-trained_transformer",
+            "confidence": "high"
+          }
+        ]
+      }
+    },
+    {
+      "agent": "CriticAgent",
+      "iteration": 0,
+      "input_data": {
+        "all_facts": [
+          {
+            "sub_question": "What is the overall architecture of the Transformer model?",
+            "claim": "The Transformer architecture is based on the multi-head attention mechanism, where text is converted into tokens and then into vectors via word embeddings, and each token is contextualized with others through parallel multi-head attention layers.",
+            "source_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What is the overall architecture of the Transformer model?",
+            "claim": "Transformers do not use recurrent units, which allows them to require less training time compared to earlier recurrent neural architectures like LSTMs.",
+            "source_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What is the overall architecture of the Transformer model?",
+            "claim": "The original Transformer architecture was proposed in the 2017 paper 'Attention Is All You Need' by researchers at Google.",
+            "source_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What is the overall architecture of the Transformer model?",
+            "claim": "The Transformer architecture consists of an encoder and decoder stack, where each layer uses multi-head self-attention and feed-forward neural networks to process input sequences.",
+            "source_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+            "confidence": "medium"
+          },
+          {
+            "sub_question": "What are the main components of the Transformer architecture?",
+            "claim": "The Transformer architecture is based on the multi-head attention mechanism.",
+            "source_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What are the main components of the Transformer architecture?",
+            "claim": "In the Transformer, text is converted into tokens, which are then represented as vectors via a word embedding table.",
+            "source_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What are the main components of the Transformer architecture?",
+            "claim": "Each token is contextualized within the context window using a parallel multi-head attention mechanism at each layer.",
+            "source_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What are the main components of the Transformer architecture?",
+            "claim": "The Transformer architecture does not use recurrent units, which reduces training time compared to RNNs like LSTMs.",
+            "source_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What are the main components of the Transformer architecture?",
+            "claim": "The original Transformer architecture was introduced in the 2017 paper 'Attention Is All You Need' by researchers at Google.",
+            "source_url": "https://en.wikipedia.org/wiki/Attention_Is_All_You_Need",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What key innovations distinguish the Transformer from previous models?",
+            "claim": "The Transformer architecture allows for more efficient parallelization compared to earlier statistical and recurrent neural network approaches.",
+            "source_url": "https://en.wikipedia.org/wiki/Large_language_model",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What key innovations distinguish the Transformer from previous models?",
+            "claim": "Transformers enable handling of longer context lengths in language modeling tasks.",
+            "source_url": "https://en.wikipedia.org/wiki/Large_language_model",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What key innovations distinguish the Transformer from previous models?",
+            "claim": "Transformers support scalable training using higher volumes of data, which contributes to their effectiveness in large language models.",
+            "source_url": "https://en.wikipedia.org/wiki/Large_language_model",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What key innovations distinguish the Transformer from previous models?",
+            "claim": "The Transformer architecture underpins large language models like GPT and BERT, which demonstrate emergent behaviors such as compositional reasoning and specific data retrieval from large datasets.",
+            "source_url": "https://en.wikipedia.org/wiki/Large_language_model",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "How does the self-attention mechanism work in the Transformer?",
+            "claim": "The self-attention mechanism in the Transformer converts text into tokens, which are then represented as vectors via word embeddings, and each token is contextualized within the sequence using a parallel multi-head attention mechanism.",
+            "source_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "How does the self-attention mechanism work in the Transformer?",
+            "claim": "Self-attention assigns 'soft' weights to each token in a sequence, allowing the model to determine the importance of each token relative to others dynamically during the forward pass.",
+            "source_url": "https://en.wikipedia.org/wiki/Attention_(machine_learning)",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "How does the self-attention mechanism work in the Transformer?",
+            "claim": "Unlike recurrent neural networks, the Transformer uses self-attention to allow each token equal access to all other tokens in the sequence directly, rather than relying on sequential processing.",
+            "source_url": "https://en.wikipedia.org/wiki/Attention_(machine_learning)",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "How does the self-attention mechanism work in the Transformer?",
+            "claim": "The Transformer architecture is based entirely on the attention mechanism without recurrent units, enabling faster training and better handling of long-range dependencies in sequences.",
+            "source_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What are the applications and impact of the Transformer model in machine learning?",
+            "claim": "The Transformer model architecture has been foundational in developing large language models such as BERT, which uses an encoder-only transformer architecture and has significantly improved the state of the art in natural language processing tasks.",
+            "source_url": "https://en.wikipedia.org/wiki/BERT_(language_model)",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What are the applications and impact of the Transformer model in machine learning?",
+            "claim": "GPT models, including GPT-3, are decoder-only transformer models that utilize attention mechanisms to focus on relevant segments of input text, enabling strong zero-shot and few-shot learning capabilities.",
+            "source_url": "https://en.wikipedia.org/wiki/GPT-3",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What are the applications and impact of the Transformer model in machine learning?",
+            "claim": "Generative pre-trained transformers (GPTs) are widely used in generative AI chatbots to generate novel text and other data types, with models evolving to handle multimodal inputs such as text, images, and audio.",
+            "source_url": "https://en.wikipedia.org/wiki/Generative_pre-trained_transformer",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What are the applications and impact of the Transformer model in machine learning?",
+            "claim": "The Transformer model's impact includes enabling the creation of advanced AI chatbots like ChatGPT, which leverage generative pre-trained transformers to produce human-like text and have inspired many competitor models.",
+            "source_url": "https://en.wikipedia.org/wiki/Generative_pre-trained_transformer",
+            "confidence": "high"
+          }
+        ],
+        "sub_questions": [
+          "What is the overall architecture of the Transformer model?",
+          "What are the main components of the Transformer architecture?",
+          "What key innovations distinguish the Transformer from previous models?",
+          "How does the self-attention mechanism work in the Transformer?",
+          "What are the applications and impact of the Transformer model in machine learning?"
+        ]
+      },
+      "output_data": {
+        "gaps": [
+          "Lack of detailed explanation of the internal structure of the encoder and decoder layers beyond mentioning multi-head attention and feed-forward networks.",
+          "No explicit description of positional encoding and its role in the Transformer architecture.",
+          "No detailed explanation of the mathematical operations or steps involved in the self-attention mechanism (e.g., query, key, value vectors, attention score calculation).",
+          "Limited information on the broader range of applications of the Transformer beyond large language models and chatbots, such as in vision, speech, or other domains."
+        ],
+        "requery_needed": true,
+        "requery_questions": [
+          "What is the detailed internal structure of the encoder and decoder layers in the Transformer architecture?",
+          "How does positional encoding work and why is it important in the Transformer model?",
+          "What are the mathematical steps involved in the self-attention mechanism, including the roles of query, key, and value vectors?",
+          "What are the diverse applications of the Transformer model beyond natural language processing, such as in computer vision or speech recognition?"
+        ]
+      }
+    },
+    {
+      "agent": "RetrieverAgent",
+      "iteration": 0,
+      "input_data": {
+        "sub_question": "What is the detailed internal structure of the encoder and decoder layers in the Transformer architecture?",
+        "keywords": [
+          "What is the detailed internal structure of the encoder and decoder layers in the Transformer architecture?"
+        ]
+      },
+      "output_data": {
+        "snippets": [
+          {
+            "text": "The history of artificial intelligence (AI) began in antiquity, with myths, stories, and rumors of artificial beings endowed with intelligence or consciousness by master craftsmen. The study of logic and formal reasoning from antiquity to the present led to the development of the programmable digital computer in the 1940s, a machine predicated on abstract mathematical reasoning. This device and the ideas behind it inspired scientists to begin discussing the possibility of building an electronic brain.\nThe field of AI research was founded at a workshop held on the campus of Dartmouth College in 1956. At the workshop, the first AI program, Logic Theorist, was presented by future Turing Awardee Allen Newell and future Nobel Laureate Herbert A. Simon, with help from J. C. Shaw. Attendees of the workshop became the leaders of AI research for decades. Many of them predicted that machines as intelligent as humans would exist within a generation. The U.S. government provided millions of dollars with the hope of making this vision come true.\nIt became apparent that researchers had underestimated the complexity of this objective. In 1974, criticism from James Lighthill and pressure from the U.S. Congress led the U.S. and British Governments to stop funding undirected research into artificial intelligence.",
+            "url": "https://en.wikipedia.org/wiki/History_of_artificial_intelligence",
+            "title": "History of artificial intelligence"
+          },
+          {
+            "text": "An autoencoder is a type of artificial neural network used to learn efficient codings of unlabeled data (unsupervised learning). An autoencoder learns two functions: an encoding function that transforms the input data, and a decoding function that recreates the input data from the encoded representation. The autoencoder learns an efficient representation (encoding) for a set of data, typically for dimensionality reduction, to generate lower-dimensional embeddings for subsequent use by other machine learning algorithms.\nVariants exist which aim to make the learned representations assume useful properties. Examples are regularized autoencoders (sparse, denoising and contractive autoencoders), which are effective in learning representations for subsequent classification tasks, and variational autoencoders, which can be used as generative models. Autoencoders are applied to many problems, including facial recognition, feature detection, anomaly detection, and learning the meaning of words. In terms of data synthesis, autoencoders can also be used to randomly generate new data that is similar to the input (training) data.",
+            "url": "https://en.wikipedia.org/wiki/Autoencoder",
+            "title": "Autoencoder"
+          },
+          {
+            "text": "In machine learning, deep learning (DL) focuses on utilizing multilayered neural networks to perform tasks such as classification, regression, and representation learning. The field takes inspiration from biological neuroscience and revolves around stacking artificial neurons into layers and \"training\" them to process data. The adjective \"deep\" refers to the use of multiple layers (ranging from three to several hundred or thousands) in the network. Methods used can be supervised, semi-supervised or unsupervised.\nSome common deep learning network architectures include fully connected networks, deep belief networks, recurrent neural networks, convolutional neural networks, generative adversarial networks, transformers, and neural radiance fields. These architectures have been applied to fields including computer vision, speech recognition, natural language processing, machine translation, bioinformatics, drug design, medical image analysis, climate science, material inspection and board game programs, where they have produced results comparable to and in some cases surpassing human expert performance.\nEarly forms of neural networks were inspired by information processing and distributed communication nodes in biological systems, particularly the human brain. However, current neural networks do not intend to model the brain function of organisms, and are generally seen as low-quality models for that purpose.",
+            "url": "https://en.wikipedia.org/wiki/Deep_learning",
+            "title": "Deep learning"
+          }
+        ]
+      }
+    },
+    {
+      "agent": "SummarizerAgent",
+      "iteration": 0,
+      "input_data": {
+        "sub_question": "What is the detailed internal structure of the encoder and decoder layers in the Transformer architecture?",
+        "snippets": [
+          {
+            "text": "The history of artificial intelligence (AI) began in antiquity, with myths, stories, and rumors of artificial beings endowed with intelligence or consciousness by master craftsmen. The study of logic and formal reasoning from antiquity to the present led to the development of the programmable digital computer in the 1940s, a machine predicated on abstract mathematical reasoning. This device and the ideas behind it inspired scientists to begin discussing the possibility of building an electronic brain.\nThe field of AI research was founded at a workshop held on the campus of Dartmouth College in 1956. At the workshop, the first AI program, Logic Theorist, was presented by future Turing Awardee Allen Newell and future Nobel Laureate Herbert A. Simon, with help from J. C. Shaw. Attendees of the workshop became the leaders of AI research for decades. Many of them predicted that machines as intelligent as humans would exist within a generation. The U.S. government provided millions of dollars with the hope of making this vision come true.\nIt became apparent that researchers had underestimated the complexity of this objective. In 1974, criticism from James Lighthill and pressure from the U.S. Congress led the U.S. and British Governments to stop funding undirected research into artificial intelligence.",
+            "url": "https://en.wikipedia.org/wiki/History_of_artificial_intelligence",
+            "title": "History of artificial intelligence"
+          },
+          {
+            "text": "An autoencoder is a type of artificial neural network used to learn efficient codings of unlabeled data (unsupervised learning). An autoencoder learns two functions: an encoding function that transforms the input data, and a decoding function that recreates the input data from the encoded representation. The autoencoder learns an efficient representation (encoding) for a set of data, typically for dimensionality reduction, to generate lower-dimensional embeddings for subsequent use by other machine learning algorithms.\nVariants exist which aim to make the learned representations assume useful properties. Examples are regularized autoencoders (sparse, denoising and contractive autoencoders), which are effective in learning representations for subsequent classification tasks, and variational autoencoders, which can be used as generative models. Autoencoders are applied to many problems, including facial recognition, feature detection, anomaly detection, and learning the meaning of words. In terms of data synthesis, autoencoders can also be used to randomly generate new data that is similar to the input (training) data.",
+            "url": "https://en.wikipedia.org/wiki/Autoencoder",
+            "title": "Autoencoder"
+          },
+          {
+            "text": "In machine learning, deep learning (DL) focuses on utilizing multilayered neural networks to perform tasks such as classification, regression, and representation learning. The field takes inspiration from biological neuroscience and revolves around stacking artificial neurons into layers and \"training\" them to process data. The adjective \"deep\" refers to the use of multiple layers (ranging from three to several hundred or thousands) in the network. Methods used can be supervised, semi-supervised or unsupervised.\nSome common deep learning network architectures include fully connected networks, deep belief networks, recurrent neural networks, convolutional neural networks, generative adversarial networks, transformers, and neural radiance fields. These architectures have been applied to fields including computer vision, speech recognition, natural language processing, machine translation, bioinformatics, drug design, medical image analysis, climate science, material inspection and board game programs, where they have produced results comparable to and in some cases surpassing human expert performance.\nEarly forms of neural networks were inspired by information processing and distributed communication nodes in biological systems, particularly the human brain. However, current neural networks do not intend to model the brain function of organisms, and are generally seen as low-quality models for that purpose.",
+            "url": "https://en.wikipedia.org/wiki/Deep_learning",
+            "title": "Deep learning"
+          }
+        ]
+      },
+      "output_data": {
+        "facts": []
+      }
+    },
+    {
+      "agent": "RetrieverAgent",
+      "iteration": 0,
+      "input_data": {
+        "sub_question": "How does positional encoding work and why is it important in the Transformer model?",
+        "keywords": [
+          "How does positional encoding work and why is it important in the Transformer model?"
+        ]
+      },
+      "output_data": {
+        "snippets": [
+          {
+            "text": "Color blindness or color vision deficiency (CVD) is the decreased ability to see color, differences in color, or distinguish shades of color. The severity of color blindness ranges from mostly unnoticeable to full absence of color perception.\nColor blindness is usually a sex-linked inherited problem or variation in the functionality of one or more of the three classes of cone cells in the retina, which mediate color vision. The most common form is caused by a genetic condition called congenital red–green color blindness (including protan and deutan types), which affects up to 1 in 12 males (8%) and 1 in 200 females (0.5%). The condition is more prevalent in males, because the opsin genes responsible are located on the X chromosome. Rarer genetic conditions causing color blindness include congenital blue–yellow color blindness (tritan type), blue cone monochromacy, and achromatopsia. Color blindness can also result from physical or chemical damage to the eye, the optic nerve, parts of the brain, or from medication toxicity. Color vision also naturally degrades in old age.\nDiagnosis of color blindness is usually done with a color vision test, such as the Ishihara test. There is no cure for most causes of color blindness; however, there is ongoing research into gene therapy for some severe conditions causing color blindness.",
+            "url": "https://en.wikipedia.org/wiki/Color_blindness",
+            "title": "Color blindness"
+          },
+          {
+            "text": "Computer chess includes both hardware (dedicated computers) and software capable of playing chess. Computer chess provides opportunities for players to practice even in the absence of human opponents, and also provides opportunities for analysis, entertainment and training. Computer chess applications that play at the level of a chess grandmaster or higher are available on hardware from supercomputers to smart phones. Standalone chess-playing machines are also available. Stockfish, Leela Chess Zero, GNU Chess, Fruit, and other free open source applications are available for various platforms.\nComputer chess applications, whether implemented in hardware or software, use different strategies than humans to choose their moves: they use heuristic methods to build, search and evaluate trees representing sequences of moves from the current position and attempt to execute the best such sequence during play. Such trees are typically quite large, thousands to millions of nodes. The computational speed of modern computers, capable of processing tens of thousands to hundreds of thousands of nodes or more per second, along with extension and reduction heuristics that narrow the tree to mostly relevant nodes, make such an approach effective.\nThe first chess machines capable of playing chess or reduced chess-like games were software programs running on digital computers early in the vacuum-tube computer age (1950s).",
+            "url": "https://en.wikipedia.org/wiki/Computer_chess",
+            "title": "Computer chess"
+          },
+          {
+            "text": "In machine learning, deep learning (DL) focuses on utilizing multilayered neural networks to perform tasks such as classification, regression, and representation learning. The field takes inspiration from biological neuroscience and revolves around stacking artificial neurons into layers and \"training\" them to process data. The adjective \"deep\" refers to the use of multiple layers (ranging from three to several hundred or thousands) in the network. Methods used can be supervised, semi-supervised or unsupervised.\nSome common deep learning network architectures include fully connected networks, deep belief networks, recurrent neural networks, convolutional neural networks, generative adversarial networks, transformers, and neural radiance fields. These architectures have been applied to fields including computer vision, speech recognition, natural language processing, machine translation, bioinformatics, drug design, medical image analysis, climate science, material inspection and board game programs, where they have produced results comparable to and in some cases surpassing human expert performance.\nEarly forms of neural networks were inspired by information processing and distributed communication nodes in biological systems, particularly the human brain. However, current neural networks do not intend to model the brain function of organisms, and are generally seen as low-quality models for that purpose.",
+            "url": "https://en.wikipedia.org/wiki/Deep_learning",
+            "title": "Deep learning"
+          }
+        ]
+      }
+    },
+    {
+      "agent": "SummarizerAgent",
+      "iteration": 0,
+      "input_data": {
+        "sub_question": "How does positional encoding work and why is it important in the Transformer model?",
+        "snippets": [
+          {
+            "text": "Color blindness or color vision deficiency (CVD) is the decreased ability to see color, differences in color, or distinguish shades of color. The severity of color blindness ranges from mostly unnoticeable to full absence of color perception.\nColor blindness is usually a sex-linked inherited problem or variation in the functionality of one or more of the three classes of cone cells in the retina, which mediate color vision. The most common form is caused by a genetic condition called congenital red–green color blindness (including protan and deutan types), which affects up to 1 in 12 males (8%) and 1 in 200 females (0.5%). The condition is more prevalent in males, because the opsin genes responsible are located on the X chromosome. Rarer genetic conditions causing color blindness include congenital blue–yellow color blindness (tritan type), blue cone monochromacy, and achromatopsia. Color blindness can also result from physical or chemical damage to the eye, the optic nerve, parts of the brain, or from medication toxicity. Color vision also naturally degrades in old age.\nDiagnosis of color blindness is usually done with a color vision test, such as the Ishihara test. There is no cure for most causes of color blindness; however, there is ongoing research into gene therapy for some severe conditions causing color blindness.",
+            "url": "https://en.wikipedia.org/wiki/Color_blindness",
+            "title": "Color blindness"
+          },
+          {
+            "text": "Computer chess includes both hardware (dedicated computers) and software capable of playing chess. Computer chess provides opportunities for players to practice even in the absence of human opponents, and also provides opportunities for analysis, entertainment and training. Computer chess applications that play at the level of a chess grandmaster or higher are available on hardware from supercomputers to smart phones. Standalone chess-playing machines are also available. Stockfish, Leela Chess Zero, GNU Chess, Fruit, and other free open source applications are available for various platforms.\nComputer chess applications, whether implemented in hardware or software, use different strategies than humans to choose their moves: they use heuristic methods to build, search and evaluate trees representing sequences of moves from the current position and attempt to execute the best such sequence during play. Such trees are typically quite large, thousands to millions of nodes. The computational speed of modern computers, capable of processing tens of thousands to hundreds of thousands of nodes or more per second, along with extension and reduction heuristics that narrow the tree to mostly relevant nodes, make such an approach effective.\nThe first chess machines capable of playing chess or reduced chess-like games were software programs running on digital computers early in the vacuum-tube computer age (1950s).",
+            "url": "https://en.wikipedia.org/wiki/Computer_chess",
+            "title": "Computer chess"
+          },
+          {
+            "text": "In machine learning, deep learning (DL) focuses on utilizing multilayered neural networks to perform tasks such as classification, regression, and representation learning. The field takes inspiration from biological neuroscience and revolves around stacking artificial neurons into layers and \"training\" them to process data. The adjective \"deep\" refers to the use of multiple layers (ranging from three to several hundred or thousands) in the network. Methods used can be supervised, semi-supervised or unsupervised.\nSome common deep learning network architectures include fully connected networks, deep belief networks, recurrent neural networks, convolutional neural networks, generative adversarial networks, transformers, and neural radiance fields. These architectures have been applied to fields including computer vision, speech recognition, natural language processing, machine translation, bioinformatics, drug design, medical image analysis, climate science, material inspection and board game programs, where they have produced results comparable to and in some cases surpassing human expert performance.\nEarly forms of neural networks were inspired by information processing and distributed communication nodes in biological systems, particularly the human brain. However, current neural networks do not intend to model the brain function of organisms, and are generally seen as low-quality models for that purpose.",
+            "url": "https://en.wikipedia.org/wiki/Deep_learning",
+            "title": "Deep learning"
+          }
+        ]
+      },
+      "output_data": {
+        "facts": []
+      }
+    },
+    {
+      "agent": "RetrieverAgent",
+      "iteration": 0,
+      "input_data": {
+        "sub_question": "What are the mathematical steps involved in the self-attention mechanism, including the roles of query, key, and value vectors?",
+        "keywords": [
+          "What are the mathematical steps involved in the self-attention mechanism, including the roles of query, key, and value vectors?"
+        ]
+      },
+      "output_data": {
+        "snippets": [
+          {
+            "text": "Computer security (also cybersecurity, digital security, or information technology (IT) security) is a subdiscipline within the field of information security. It focuses on protecting computer software, systems, and networks from threats that can lead to unauthorized information disclosure, theft, or damage to hardware, software, or data, as well as to the disruption or misdirection of the services they provide.\nThe growing significance of computer security reflects the increasing dependence on computer systems, the Internet, and evolving wireless network standards. This reliance has expanded with the proliferation of smart devices, including smartphones, televisions, and other components of the Internet of things (IoT).\nAs digital infrastructure becomes more embedded in everyday life, cybersecurity has emerged as a critical concern. The complexity of modern information systems—and the societal functions they underpin—has introduced new vulnerabilities. Systems that manage essential services, such as power grids, electoral processes, and finance, are particularly sensitive to security breaches.\nAlthough many aspects of computer security involve digital security, such as electronic passwords and encryption, physical security measures, such as metal locks, are still used to prevent unauthorized tampering. IT security is not a perfect subset of information security and therefore does not  completely align with the security convergence schema.",
+            "url": "https://en.wikipedia.org/wiki/Computer_security",
+            "title": "Computer security"
+          },
+          {
+            "text": "This glossary of artificial intelligence is a list of definitions of terms and concepts relevant to the study of artificial intelligence (AI), its subdisciplines, and related fields. Related glossaries include Glossary of computer science, Glossary of robotics, Glossary of machine vision, and Glossary of logic.",
+            "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+            "title": "Glossary of artificial intelligence"
+          },
+          {
+            "text": "A large language model (LLM) is a computational model trained on a vast amount of data, designed for natural language processing tasks, especially language generation. The largest and most capable LLMs are generative pre-trained transformers (GPTs) that provide the core capabilities of modern chatbots. LLMs use large numbers of artificial intelligence parameters to generate, summarize, translate and reason over text in a large variety of contexts. Models may be fine-tuned to perform specific tasks, or users can give them more specific prompts to refine their output. As LLMs are trained on collections of human-written text, they are able to reflect patterns in natural language. They may include inaccuracies and biases which the humans who produced the training data held.\nCompared to earlier statistical and recurrent neural network approaches to language modeling, LLMs use a transformer architecture. This allows for more efficient parallelization, longer context handling, and scalable training using higher data volumes. Models like GPT, BERT, and their successors used these advances to demonstrate emergent behaviors at scale, such as finding specific data from a large data set and compositional reasoning.\nBenchmark evaluations for LLMs test a model's ability to perform one or more language tasks. Modern LLMs may face comprehensive, multi-task evaluations measuring reasoning, factual accuracy, alignment, and safety.",
+            "url": "https://en.wikipedia.org/wiki/Large_language_model",
+            "title": "Large language model"
+          }
+        ]
+      }
+    },
+    {
+      "agent": "SummarizerAgent",
+      "iteration": 0,
+      "input_data": {
+        "sub_question": "What are the mathematical steps involved in the self-attention mechanism, including the roles of query, key, and value vectors?",
+        "snippets": [
+          {
+            "text": "Computer security (also cybersecurity, digital security, or information technology (IT) security) is a subdiscipline within the field of information security. It focuses on protecting computer software, systems, and networks from threats that can lead to unauthorized information disclosure, theft, or damage to hardware, software, or data, as well as to the disruption or misdirection of the services they provide.\nThe growing significance of computer security reflects the increasing dependence on computer systems, the Internet, and evolving wireless network standards. This reliance has expanded with the proliferation of smart devices, including smartphones, televisions, and other components of the Internet of things (IoT).\nAs digital infrastructure becomes more embedded in everyday life, cybersecurity has emerged as a critical concern. The complexity of modern information systems—and the societal functions they underpin—has introduced new vulnerabilities. Systems that manage essential services, such as power grids, electoral processes, and finance, are particularly sensitive to security breaches.\nAlthough many aspects of computer security involve digital security, such as electronic passwords and encryption, physical security measures, such as metal locks, are still used to prevent unauthorized tampering. IT security is not a perfect subset of information security and therefore does not  completely align with the security convergence schema.",
+            "url": "https://en.wikipedia.org/wiki/Computer_security",
+            "title": "Computer security"
+          },
+          {
+            "text": "This glossary of artificial intelligence is a list of definitions of terms and concepts relevant to the study of artificial intelligence (AI), its subdisciplines, and related fields. Related glossaries include Glossary of computer science, Glossary of robotics, Glossary of machine vision, and Glossary of logic.",
+            "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+            "title": "Glossary of artificial intelligence"
+          },
+          {
+            "text": "A large language model (LLM) is a computational model trained on a vast amount of data, designed for natural language processing tasks, especially language generation. The largest and most capable LLMs are generative pre-trained transformers (GPTs) that provide the core capabilities of modern chatbots. LLMs use large numbers of artificial intelligence parameters to generate, summarize, translate and reason over text in a large variety of contexts. Models may be fine-tuned to perform specific tasks, or users can give them more specific prompts to refine their output. As LLMs are trained on collections of human-written text, they are able to reflect patterns in natural language. They may include inaccuracies and biases which the humans who produced the training data held.\nCompared to earlier statistical and recurrent neural network approaches to language modeling, LLMs use a transformer architecture. This allows for more efficient parallelization, longer context handling, and scalable training using higher data volumes. Models like GPT, BERT, and their successors used these advances to demonstrate emergent behaviors at scale, such as finding specific data from a large data set and compositional reasoning.\nBenchmark evaluations for LLMs test a model's ability to perform one or more language tasks. Modern LLMs may face comprehensive, multi-task evaluations measuring reasoning, factual accuracy, alignment, and safety.",
+            "url": "https://en.wikipedia.org/wiki/Large_language_model",
+            "title": "Large language model"
+          }
+        ]
+      },
+      "output_data": {
+        "facts": []
+      }
+    },
+    {
+      "agent": "RetrieverAgent",
+      "iteration": 0,
+      "input_data": {
+        "sub_question": "What are the diverse applications of the Transformer model beyond natural language processing, such as in computer vision or speech recognition?",
+        "keywords": [
+          "What are the diverse applications of the Transformer model beyond natural language processing, such as in computer vision or speech recognition?"
+        ]
+      },
+      "output_data": {
+        "snippets": [
+          {
+            "text": "Natural language processing (NLP) is the processing of natural language information by a computer. NLP is a subfield of computer science and is closely associated with artificial intelligence. NLP is also related to information retrieval, knowledge representation, computational linguistics, and linguistics more broadly.\nMajor processing tasks in an NLP system include: speech recognition, text classification, natural language understanding, and natural language generation.",
+            "url": "https://en.wikipedia.org/wiki/Natural_language_processing",
+            "title": "Natural language processing"
+          },
+          {
+            "text": "Bidirectional encoder representations from transformers (BERT) is a language model introduced in October 2018 by researchers at Google. It learns to represent text as a sequence of vectors using self-supervised learning. It uses the encoder-only transformer architecture. BERT dramatically improved the state of the art for large language models. As of 2020, BERT is a ubiquitous baseline in natural language processing (NLP) experiments. \nBERT is trained by masked token prediction and next sentence prediction. With this training, BERT learns contextual, latent representations of tokens in their context, similar to ELMo and GPT-2. It found applications for many natural language processing tasks, such as coreference resolution and polysemy resolution. It improved on ELMo and spawned the study of \"BERTology\", which attempts to interpret what is learned by BERT.\nBERT was originally implemented in the English language at two model sizes, BERTBASE (110 million parameters) and BERTLARGE (340 million parameters). Both were trained on the Toronto BookCorpus (800M words) and English Wikipedia  (2,500M words). The weights were released on GitHub. On March 11, 2020, 24 smaller models were released, the smallest being BERTTINY with just 4 million parameters.",
+            "url": "https://en.wikipedia.org/wiki/BERT_(language_model)",
+            "title": "BERT (language model)"
+          },
+          {
+            "text": "Gemini is a family of multimodal large language models (LLMs) developed by Google DeepMind, and the successor to LaMDA and PaLM 2. Comprising Gemini Pro, Gemini Deep Think, Gemini Flash, and Gemini Flash Lite, it was announced on December 6, 2023. It powers the chatbot of the same name.",
+            "url": "https://en.wikipedia.org/wiki/Gemini_(language_model)",
+            "title": "Gemini (language model)"
+          }
+        ]
+      }
+    },
+    {
+      "agent": "SummarizerAgent",
+      "iteration": 0,
+      "input_data": {
+        "sub_question": "What are the diverse applications of the Transformer model beyond natural language processing, such as in computer vision or speech recognition?",
+        "snippets": [
+          {
+            "text": "Natural language processing (NLP) is the processing of natural language information by a computer. NLP is a subfield of computer science and is closely associated with artificial intelligence. NLP is also related to information retrieval, knowledge representation, computational linguistics, and linguistics more broadly.\nMajor processing tasks in an NLP system include: speech recognition, text classification, natural language understanding, and natural language generation.",
+            "url": "https://en.wikipedia.org/wiki/Natural_language_processing",
+            "title": "Natural language processing"
+          },
+          {
+            "text": "Bidirectional encoder representations from transformers (BERT) is a language model introduced in October 2018 by researchers at Google. It learns to represent text as a sequence of vectors using self-supervised learning. It uses the encoder-only transformer architecture. BERT dramatically improved the state of the art for large language models. As of 2020, BERT is a ubiquitous baseline in natural language processing (NLP) experiments. \nBERT is trained by masked token prediction and next sentence prediction. With this training, BERT learns contextual, latent representations of tokens in their context, similar to ELMo and GPT-2. It found applications for many natural language processing tasks, such as coreference resolution and polysemy resolution. It improved on ELMo and spawned the study of \"BERTology\", which attempts to interpret what is learned by BERT.\nBERT was originally implemented in the English language at two model sizes, BERTBASE (110 million parameters) and BERTLARGE (340 million parameters). Both were trained on the Toronto BookCorpus (800M words) and English Wikipedia  (2,500M words). The weights were released on GitHub. On March 11, 2020, 24 smaller models were released, the smallest being BERTTINY with just 4 million parameters.",
+            "url": "https://en.wikipedia.org/wiki/BERT_(language_model)",
+            "title": "BERT (language model)"
+          },
+          {
+            "text": "Gemini is a family of multimodal large language models (LLMs) developed by Google DeepMind, and the successor to LaMDA and PaLM 2. Comprising Gemini Pro, Gemini Deep Think, Gemini Flash, and Gemini Flash Lite, it was announced on December 6, 2023. It powers the chatbot of the same name.",
+            "url": "https://en.wikipedia.org/wiki/Gemini_(language_model)",
+            "title": "Gemini (language model)"
+          }
+        ]
+      },
+      "output_data": {
+        "facts": []
+      }
+    },
+    {
+      "agent": "CriticAgent",
+      "iteration": 1,
+      "input_data": {
+        "all_facts": [
+          {
+            "sub_question": "What is the overall architecture of the Transformer model?",
+            "claim": "The Transformer architecture is based on the multi-head attention mechanism, where text is converted into tokens and then into vectors via word embeddings, and each token is contextualized with others through parallel multi-head attention layers.",
+            "source_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What is the overall architecture of the Transformer model?",
+            "claim": "Transformers do not use recurrent units, which allows them to require less training time compared to earlier recurrent neural architectures like LSTMs.",
+            "source_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What is the overall architecture of the Transformer model?",
+            "claim": "The original Transformer architecture was proposed in the 2017 paper 'Attention Is All You Need' by researchers at Google.",
+            "source_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What is the overall architecture of the Transformer model?",
+            "claim": "The Transformer architecture consists of an encoder and decoder stack, where each layer uses multi-head self-attention and feed-forward neural networks to process input sequences.",
+            "source_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+            "confidence": "medium"
+          },
+          {
+            "sub_question": "What are the main components of the Transformer architecture?",
+            "claim": "The Transformer architecture is based on the multi-head attention mechanism.",
+            "source_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What are the main components of the Transformer architecture?",
+            "claim": "In the Transformer, text is converted into tokens, which are then represented as vectors via a word embedding table.",
+            "source_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What are the main components of the Transformer architecture?",
+            "claim": "Each token is contextualized within the context window using a parallel multi-head attention mechanism at each layer.",
+            "source_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What are the main components of the Transformer architecture?",
+            "claim": "The Transformer architecture does not use recurrent units, which reduces training time compared to RNNs like LSTMs.",
+            "source_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What are the main components of the Transformer architecture?",
+            "claim": "The original Transformer architecture was introduced in the 2017 paper 'Attention Is All You Need' by researchers at Google.",
+            "source_url": "https://en.wikipedia.org/wiki/Attention_Is_All_You_Need",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What key innovations distinguish the Transformer from previous models?",
+            "claim": "The Transformer architecture allows for more efficient parallelization compared to earlier statistical and recurrent neural network approaches.",
+            "source_url": "https://en.wikipedia.org/wiki/Large_language_model",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What key innovations distinguish the Transformer from previous models?",
+            "claim": "Transformers enable handling of longer context lengths in language modeling tasks.",
+            "source_url": "https://en.wikipedia.org/wiki/Large_language_model",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What key innovations distinguish the Transformer from previous models?",
+            "claim": "Transformers support scalable training using higher volumes of data, which contributes to their effectiveness in large language models.",
+            "source_url": "https://en.wikipedia.org/wiki/Large_language_model",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What key innovations distinguish the Transformer from previous models?",
+            "claim": "The Transformer architecture underpins large language models like GPT and BERT, which demonstrate emergent behaviors such as compositional reasoning and specific data retrieval from large datasets.",
+            "source_url": "https://en.wikipedia.org/wiki/Large_language_model",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "How does the self-attention mechanism work in the Transformer?",
+            "claim": "The self-attention mechanism in the Transformer converts text into tokens, which are then represented as vectors via word embeddings, and each token is contextualized within the sequence using a parallel multi-head attention mechanism.",
+            "source_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "How does the self-attention mechanism work in the Transformer?",
+            "claim": "Self-attention assigns 'soft' weights to each token in a sequence, allowing the model to determine the importance of each token relative to others dynamically during the forward pass.",
+            "source_url": "https://en.wikipedia.org/wiki/Attention_(machine_learning)",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "How does the self-attention mechanism work in the Transformer?",
+            "claim": "Unlike recurrent neural networks, the Transformer uses self-attention to allow each token equal access to all other tokens in the sequence directly, rather than relying on sequential processing.",
+            "source_url": "https://en.wikipedia.org/wiki/Attention_(machine_learning)",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "How does the self-attention mechanism work in the Transformer?",
+            "claim": "The Transformer architecture is based entirely on the attention mechanism without recurrent units, enabling faster training and better handling of long-range dependencies in sequences.",
+            "source_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What are the applications and impact of the Transformer model in machine learning?",
+            "claim": "The Transformer model architecture has been foundational in developing large language models such as BERT, which uses an encoder-only transformer architecture and has significantly improved the state of the art in natural language processing tasks.",
+            "source_url": "https://en.wikipedia.org/wiki/BERT_(language_model)",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What are the applications and impact of the Transformer model in machine learning?",
+            "claim": "GPT models, including GPT-3, are decoder-only transformer models that utilize attention mechanisms to focus on relevant segments of input text, enabling strong zero-shot and few-shot learning capabilities.",
+            "source_url": "https://en.wikipedia.org/wiki/GPT-3",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What are the applications and impact of the Transformer model in machine learning?",
+            "claim": "Generative pre-trained transformers (GPTs) are widely used in generative AI chatbots to generate novel text and other data types, with models evolving to handle multimodal inputs such as text, images, and audio.",
+            "source_url": "https://en.wikipedia.org/wiki/Generative_pre-trained_transformer",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What are the applications and impact of the Transformer model in machine learning?",
+            "claim": "The Transformer model's impact includes enabling the creation of advanced AI chatbots like ChatGPT, which leverage generative pre-trained transformers to produce human-like text and have inspired many competitor models.",
+            "source_url": "https://en.wikipedia.org/wiki/Generative_pre-trained_transformer",
+            "confidence": "high"
+          }
+        ],
+        "sub_questions": [
+          "What is the overall architecture of the Transformer model?",
+          "What are the main components of the Transformer architecture?",
+          "What key innovations distinguish the Transformer from previous models?",
+          "How does the self-attention mechanism work in the Transformer?",
+          "What are the applications and impact of the Transformer model in machine learning?"
+        ]
+      },
+      "output_data": {
+        "gaps": [
+          "Lack of detailed explanation of the internal structure of the encoder and decoder layers beyond mentioning multi-head attention and feed-forward networks.",
+          "No explicit description of positional encoding or how the model handles token order.",
+          "No detailed explanation of the mathematical operations or steps within the self-attention mechanism (e.g., query, key, value computations).",
+          "Limited information on specific applications beyond large language models and chatbots; other domains or tasks where Transformers have impacted machine learning are not covered."
+        ],
+        "requery_needed": true,
+        "requery_questions": [
+          "What are the detailed components and functions within the encoder and decoder layers of the Transformer architecture?",
+          "How does the Transformer model incorporate positional information to handle token order?",
+          "What are the mathematical steps involved in the self-attention mechanism, including query, key, and value computations?",
+          "What are the diverse applications of the Transformer model beyond natural language processing, including other machine learning domains?"
+        ]
+      }
+    },
+    {
+      "agent": "RetrieverAgent",
+      "iteration": 1,
+      "input_data": {
+        "sub_question": "What are the detailed components and functions within the encoder and decoder layers of the Transformer architecture?",
+        "keywords": [
+          "What are the detailed components and functions within the encoder and decoder layers of the Transformer architecture?"
+        ]
+      },
+      "output_data": {
+        "snippets": [
+          {
+            "text": "In processor design, microcode serves as an intermediary layer situated between the central processing unit (CPU) hardware and the programmer-visible instruction set architecture of a computer. It consists of a set of hardware-level instructions that implement the higher-level machine code instructions or control internal finite-state machine sequencing in many digital processing components. While microcode is utilized in Intel and AMD general-purpose CPUs in contemporary desktops and laptops, it functions only as a fallback path for scenarios that the faster hardwired control unit is unable to manage.\nHoused in special high-speed memory, microcode translates machine instructions, state machine data, or other input into sequences of detailed circuit-level operations. It separates the machine instructions from the underlying electronics, thereby enabling greater flexibility in designing and altering instructions. Moreover, it facilitates the construction of complex multi-step instructions, while simultaneously reducing the complexity of computer circuits. The act of writing microcode is often referred to as microprogramming, and the microcode in a specific processor implementation is sometimes termed a microprogram.\nThrough extensive microprogramming, microarchitectures of smaller scale and simplicity can emulate more robust architectures with wider word lengths, additional execution units, and so forth.",
+            "url": "https://en.wikipedia.org/wiki/Microcode",
+            "title": "Microcode"
+          },
+          {
+            "text": "In machine learning, deep learning (DL) focuses on utilizing multilayered neural networks to perform tasks such as classification, regression, and representation learning. The field takes inspiration from biological neuroscience and revolves around stacking artificial neurons into layers and \"training\" them to process data. The adjective \"deep\" refers to the use of multiple layers (ranging from three to several hundred or thousands) in the network. Methods used can be supervised, semi-supervised or unsupervised.\nSome common deep learning network architectures include fully connected networks, deep belief networks, recurrent neural networks, convolutional neural networks, generative adversarial networks, transformers, and neural radiance fields. These architectures have been applied to fields including computer vision, speech recognition, natural language processing, machine translation, bioinformatics, drug design, medical image analysis, climate science, material inspection and board game programs, where they have produced results comparable to and in some cases surpassing human expert performance.\nEarly forms of neural networks were inspired by information processing and distributed communication nodes in biological systems, particularly the human brain. However, current neural networks do not intend to model the brain function of organisms, and are generally seen as low-quality models for that purpose.",
+            "url": "https://en.wikipedia.org/wiki/Deep_learning",
+            "title": "Deep learning"
+          },
+          {
+            "text": "The following scientific events occurred in 2022.",
+            "url": "https://en.wikipedia.org/wiki/2022_in_science",
+            "title": "2022 in science"
+          }
+        ]
+      }
+    },
+    {
+      "agent": "SummarizerAgent",
+      "iteration": 1,
+      "input_data": {
+        "sub_question": "What are the detailed components and functions within the encoder and decoder layers of the Transformer architecture?",
+        "snippets": [
+          {
+            "text": "In processor design, microcode serves as an intermediary layer situated between the central processing unit (CPU) hardware and the programmer-visible instruction set architecture of a computer. It consists of a set of hardware-level instructions that implement the higher-level machine code instructions or control internal finite-state machine sequencing in many digital processing components. While microcode is utilized in Intel and AMD general-purpose CPUs in contemporary desktops and laptops, it functions only as a fallback path for scenarios that the faster hardwired control unit is unable to manage.\nHoused in special high-speed memory, microcode translates machine instructions, state machine data, or other input into sequences of detailed circuit-level operations. It separates the machine instructions from the underlying electronics, thereby enabling greater flexibility in designing and altering instructions. Moreover, it facilitates the construction of complex multi-step instructions, while simultaneously reducing the complexity of computer circuits. The act of writing microcode is often referred to as microprogramming, and the microcode in a specific processor implementation is sometimes termed a microprogram.\nThrough extensive microprogramming, microarchitectures of smaller scale and simplicity can emulate more robust architectures with wider word lengths, additional execution units, and so forth.",
+            "url": "https://en.wikipedia.org/wiki/Microcode",
+            "title": "Microcode"
+          },
+          {
+            "text": "In machine learning, deep learning (DL) focuses on utilizing multilayered neural networks to perform tasks such as classification, regression, and representation learning. The field takes inspiration from biological neuroscience and revolves around stacking artificial neurons into layers and \"training\" them to process data. The adjective \"deep\" refers to the use of multiple layers (ranging from three to several hundred or thousands) in the network. Methods used can be supervised, semi-supervised or unsupervised.\nSome common deep learning network architectures include fully connected networks, deep belief networks, recurrent neural networks, convolutional neural networks, generative adversarial networks, transformers, and neural radiance fields. These architectures have been applied to fields including computer vision, speech recognition, natural language processing, machine translation, bioinformatics, drug design, medical image analysis, climate science, material inspection and board game programs, where they have produced results comparable to and in some cases surpassing human expert performance.\nEarly forms of neural networks were inspired by information processing and distributed communication nodes in biological systems, particularly the human brain. However, current neural networks do not intend to model the brain function of organisms, and are generally seen as low-quality models for that purpose.",
+            "url": "https://en.wikipedia.org/wiki/Deep_learning",
+            "title": "Deep learning"
+          },
+          {
+            "text": "The following scientific events occurred in 2022.",
+            "url": "https://en.wikipedia.org/wiki/2022_in_science",
+            "title": "2022 in science"
+          }
+        ]
+      },
+      "output_data": {
+        "facts": []
+      }
+    },
+    {
+      "agent": "RetrieverAgent",
+      "iteration": 1,
+      "input_data": {
+        "sub_question": "How does the Transformer model incorporate positional information to handle token order?",
+        "keywords": [
+          "How does the Transformer model incorporate positional information to handle token order?"
+        ]
+      },
+      "output_data": {
+        "snippets": [
+          {
+            "text": "In deep learning, the transformer is a family of artificial neural network architectures based on the multi-head attention mechanism, in which text is converted to numerical representations called tokens, and each token is converted into a vector via lookup from a word embedding table. At each layer, each token is then contextualized within the scope of the context window with other (unmasked) tokens via a parallel multi-head attention mechanism, allowing the signal for key tokens to be amplified and less important tokens to be diminished. \nTransformers have the advantage of having no recurrent units, therefore requiring less training time than earlier recurrent neural architectures (RNNs) such as long short-term memory (LSTM). Later variations have been widely adopted for training large language models (LLMs) on large (language) datasets.\n\nThe original version of the transformer architecture was proposed in the 2017 paper \"Attention Is All You Need\" by researchers at Google. The predecessors of transformers were developed as an improvement over previous architectures for machine translation, but have found many applications since. They are used in large-scale natural language processing, computer vision (vision transformers), reinforcement learning, audio, multimodal learning, robotics, and playing chess.",
+            "url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+            "title": "Transformer (deep learning)"
+          }
+        ]
+      }
+    },
+    {
+      "agent": "SummarizerAgent",
+      "iteration": 1,
+      "input_data": {
+        "sub_question": "How does the Transformer model incorporate positional information to handle token order?",
+        "snippets": [
+          {
+            "text": "In deep learning, the transformer is a family of artificial neural network architectures based on the multi-head attention mechanism, in which text is converted to numerical representations called tokens, and each token is converted into a vector via lookup from a word embedding table. At each layer, each token is then contextualized within the scope of the context window with other (unmasked) tokens via a parallel multi-head attention mechanism, allowing the signal for key tokens to be amplified and less important tokens to be diminished. \nTransformers have the advantage of having no recurrent units, therefore requiring less training time than earlier recurrent neural architectures (RNNs) such as long short-term memory (LSTM). Later variations have been widely adopted for training large language models (LLMs) on large (language) datasets.\n\nThe original version of the transformer architecture was proposed in the 2017 paper \"Attention Is All You Need\" by researchers at Google. The predecessors of transformers were developed as an improvement over previous architectures for machine translation, but have found many applications since. They are used in large-scale natural language processing, computer vision (vision transformers), reinforcement learning, audio, multimodal learning, robotics, and playing chess.",
+            "url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+            "title": "Transformer (deep learning)"
+          }
+        ]
+      },
+      "output_data": {
+        "facts": []
+      }
+    },
+    {
+      "agent": "RetrieverAgent",
+      "iteration": 1,
+      "input_data": {
+        "sub_question": "What are the mathematical steps involved in the self-attention mechanism, including query, key, and value computations?",
+        "keywords": [
+          "What are the mathematical steps involved in the self-attention mechanism, including query, key, and value computations?"
+        ]
+      },
+      "output_data": {
+        "snippets": [
+          {
+            "text": "This glossary of computer science is a list of definitions of terms and concepts used in computer science, its sub-disciplines, and related fields, including terms relevant to software, data science, and computer programming.",
+            "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+            "title": "Glossary of computer science"
+          },
+          {
+            "text": "In deep learning, the transformer is a family of artificial neural network architectures based on the multi-head attention mechanism, in which text is converted to numerical representations called tokens, and each token is converted into a vector via lookup from a word embedding table. At each layer, each token is then contextualized within the scope of the context window with other (unmasked) tokens via a parallel multi-head attention mechanism, allowing the signal for key tokens to be amplified and less important tokens to be diminished. \nTransformers have the advantage of having no recurrent units, therefore requiring less training time than earlier recurrent neural architectures (RNNs) such as long short-term memory (LSTM). Later variations have been widely adopted for training large language models (LLMs) on large (language) datasets.\n\nThe original version of the transformer architecture was proposed in the 2017 paper \"Attention Is All You Need\" by researchers at Google. The predecessors of transformers were developed as an improvement over previous architectures for machine translation, but have found many applications since. They are used in large-scale natural language processing, computer vision (vision transformers), reinforcement learning, audio, multimodal learning, robotics, and playing chess.",
+            "url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+            "title": "Transformer (deep learning)"
+          },
+          {
+            "text": "A large language model (LLM) is a computational model trained on a vast amount of data, designed for natural language processing tasks, especially language generation. The largest and most capable LLMs are generative pre-trained transformers (GPTs) that provide the core capabilities of modern chatbots. LLMs use large numbers of artificial intelligence parameters to generate, summarize, translate and reason over text in a large variety of contexts. Models may be fine-tuned to perform specific tasks, or users can give them more specific prompts to refine their output. As LLMs are trained on collections of human-written text, they are able to reflect patterns in natural language. They may include inaccuracies and biases which the humans who produced the training data held.\nCompared to earlier statistical and recurrent neural network approaches to language modeling, LLMs use a transformer architecture. This allows for more efficient parallelization, longer context handling, and scalable training using higher data volumes. Models like GPT, BERT, and their successors used these advances to demonstrate emergent behaviors at scale, such as finding specific data from a large data set and compositional reasoning.\nBenchmark evaluations for LLMs test a model's ability to perform one or more language tasks. Modern LLMs may face comprehensive, multi-task evaluations measuring reasoning, factual accuracy, alignment, and safety.",
+            "url": "https://en.wikipedia.org/wiki/Large_language_model",
+            "title": "Large language model"
+          }
+        ]
+      }
+    },
+    {
+      "agent": "SummarizerAgent",
+      "iteration": 1,
+      "input_data": {
+        "sub_question": "What are the mathematical steps involved in the self-attention mechanism, including query, key, and value computations?",
+        "snippets": [
+          {
+            "text": "This glossary of computer science is a list of definitions of terms and concepts used in computer science, its sub-disciplines, and related fields, including terms relevant to software, data science, and computer programming.",
+            "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+            "title": "Glossary of computer science"
+          },
+          {
+            "text": "In deep learning, the transformer is a family of artificial neural network architectures based on the multi-head attention mechanism, in which text is converted to numerical representations called tokens, and each token is converted into a vector via lookup from a word embedding table. At each layer, each token is then contextualized within the scope of the context window with other (unmasked) tokens via a parallel multi-head attention mechanism, allowing the signal for key tokens to be amplified and less important tokens to be diminished. \nTransformers have the advantage of having no recurrent units, therefore requiring less training time than earlier recurrent neural architectures (RNNs) such as long short-term memory (LSTM). Later variations have been widely adopted for training large language models (LLMs) on large (language) datasets.\n\nThe original version of the transformer architecture was proposed in the 2017 paper \"Attention Is All You Need\" by researchers at Google. The predecessors of transformers were developed as an improvement over previous architectures for machine translation, but have found many applications since. They are used in large-scale natural language processing, computer vision (vision transformers), reinforcement learning, audio, multimodal learning, robotics, and playing chess.",
+            "url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+            "title": "Transformer (deep learning)"
+          },
+          {
+            "text": "A large language model (LLM) is a computational model trained on a vast amount of data, designed for natural language processing tasks, especially language generation. The largest and most capable LLMs are generative pre-trained transformers (GPTs) that provide the core capabilities of modern chatbots. LLMs use large numbers of artificial intelligence parameters to generate, summarize, translate and reason over text in a large variety of contexts. Models may be fine-tuned to perform specific tasks, or users can give them more specific prompts to refine their output. As LLMs are trained on collections of human-written text, they are able to reflect patterns in natural language. They may include inaccuracies and biases which the humans who produced the training data held.\nCompared to earlier statistical and recurrent neural network approaches to language modeling, LLMs use a transformer architecture. This allows for more efficient parallelization, longer context handling, and scalable training using higher data volumes. Models like GPT, BERT, and their successors used these advances to demonstrate emergent behaviors at scale, such as finding specific data from a large data set and compositional reasoning.\nBenchmark evaluations for LLMs test a model's ability to perform one or more language tasks. Modern LLMs may face comprehensive, multi-task evaluations measuring reasoning, factual accuracy, alignment, and safety.",
+            "url": "https://en.wikipedia.org/wiki/Large_language_model",
+            "title": "Large language model"
+          }
+        ]
+      },
+      "output_data": {
+        "facts": []
+      }
+    },
+    {
+      "agent": "RetrieverAgent",
+      "iteration": 1,
+      "input_data": {
+        "sub_question": "What are the diverse applications of the Transformer model beyond natural language processing, including other machine learning domains?",
+        "keywords": [
+          "What are the diverse applications of the Transformer model beyond natural language processing, including other machine learning domains?"
+        ]
+      },
+      "output_data": {
+        "snippets": [
+          {
+            "text": "Bidirectional encoder representations from transformers (BERT) is a language model introduced in October 2018 by researchers at Google. It learns to represent text as a sequence of vectors using self-supervised learning. It uses the encoder-only transformer architecture. BERT dramatically improved the state of the art for large language models. As of 2020, BERT is a ubiquitous baseline in natural language processing (NLP) experiments. \nBERT is trained by masked token prediction and next sentence prediction. With this training, BERT learns contextual, latent representations of tokens in their context, similar to ELMo and GPT-2. It found applications for many natural language processing tasks, such as coreference resolution and polysemy resolution. It improved on ELMo and spawned the study of \"BERTology\", which attempts to interpret what is learned by BERT.\nBERT was originally implemented in the English language at two model sizes, BERTBASE (110 million parameters) and BERTLARGE (340 million parameters). Both were trained on the Toronto BookCorpus (800M words) and English Wikipedia  (2,500M words). The weights were released on GitHub. On March 11, 2020, 24 smaller models were released, the smallest being BERTTINY with just 4 million parameters.",
+            "url": "https://en.wikipedia.org/wiki/BERT_(language_model)",
+            "title": "BERT (language model)"
+          },
+          {
+            "text": "A large language model (LLM) is a computational model trained on a vast amount of data, designed for natural language processing tasks, especially language generation. The largest and most capable LLMs are generative pre-trained transformers (GPTs) that provide the core capabilities of modern chatbots. LLMs use large numbers of artificial intelligence parameters to generate, summarize, translate and reason over text in a large variety of contexts. Models may be fine-tuned to perform specific tasks, or users can give them more specific prompts to refine their output. As LLMs are trained on collections of human-written text, they are able to reflect patterns in natural language. They may include inaccuracies and biases which the humans who produced the training data held.\nCompared to earlier statistical and recurrent neural network approaches to language modeling, LLMs use a transformer architecture. This allows for more efficient parallelization, longer context handling, and scalable training using higher data volumes. Models like GPT, BERT, and their successors used these advances to demonstrate emergent behaviors at scale, such as finding specific data from a large data set and compositional reasoning.\nBenchmark evaluations for LLMs test a model's ability to perform one or more language tasks. Modern LLMs may face comprehensive, multi-task evaluations measuring reasoning, factual accuracy, alignment, and safety.",
+            "url": "https://en.wikipedia.org/wiki/Large_language_model",
+            "title": "Large language model"
+          },
+          {
+            "text": "Gemini is a family of multimodal large language models (LLMs) developed by Google DeepMind, and the successor to LaMDA and PaLM 2. Comprising Gemini Pro, Gemini Deep Think, Gemini Flash, and Gemini Flash Lite, it was announced on December 6, 2023. It powers the chatbot of the same name.",
+            "url": "https://en.wikipedia.org/wiki/Gemini_(language_model)",
+            "title": "Gemini (language model)"
+          }
+        ]
+      }
+    },
+    {
+      "agent": "SummarizerAgent",
+      "iteration": 1,
+      "input_data": {
+        "sub_question": "What are the diverse applications of the Transformer model beyond natural language processing, including other machine learning domains?",
+        "snippets": [
+          {
+            "text": "Bidirectional encoder representations from transformers (BERT) is a language model introduced in October 2018 by researchers at Google. It learns to represent text as a sequence of vectors using self-supervised learning. It uses the encoder-only transformer architecture. BERT dramatically improved the state of the art for large language models. As of 2020, BERT is a ubiquitous baseline in natural language processing (NLP) experiments. \nBERT is trained by masked token prediction and next sentence prediction. With this training, BERT learns contextual, latent representations of tokens in their context, similar to ELMo and GPT-2. It found applications for many natural language processing tasks, such as coreference resolution and polysemy resolution. It improved on ELMo and spawned the study of \"BERTology\", which attempts to interpret what is learned by BERT.\nBERT was originally implemented in the English language at two model sizes, BERTBASE (110 million parameters) and BERTLARGE (340 million parameters). Both were trained on the Toronto BookCorpus (800M words) and English Wikipedia  (2,500M words). The weights were released on GitHub. On March 11, 2020, 24 smaller models were released, the smallest being BERTTINY with just 4 million parameters.",
+            "url": "https://en.wikipedia.org/wiki/BERT_(language_model)",
+            "title": "BERT (language model)"
+          },
+          {
+            "text": "A large language model (LLM) is a computational model trained on a vast amount of data, designed for natural language processing tasks, especially language generation. The largest and most capable LLMs are generative pre-trained transformers (GPTs) that provide the core capabilities of modern chatbots. LLMs use large numbers of artificial intelligence parameters to generate, summarize, translate and reason over text in a large variety of contexts. Models may be fine-tuned to perform specific tasks, or users can give them more specific prompts to refine their output. As LLMs are trained on collections of human-written text, they are able to reflect patterns in natural language. They may include inaccuracies and biases which the humans who produced the training data held.\nCompared to earlier statistical and recurrent neural network approaches to language modeling, LLMs use a transformer architecture. This allows for more efficient parallelization, longer context handling, and scalable training using higher data volumes. Models like GPT, BERT, and their successors used these advances to demonstrate emergent behaviors at scale, such as finding specific data from a large data set and compositional reasoning.\nBenchmark evaluations for LLMs test a model's ability to perform one or more language tasks. Modern LLMs may face comprehensive, multi-task evaluations measuring reasoning, factual accuracy, alignment, and safety.",
+            "url": "https://en.wikipedia.org/wiki/Large_language_model",
+            "title": "Large language model"
+          },
+          {
+            "text": "Gemini is a family of multimodal large language models (LLMs) developed by Google DeepMind, and the successor to LaMDA and PaLM 2. Comprising Gemini Pro, Gemini Deep Think, Gemini Flash, and Gemini Flash Lite, it was announced on December 6, 2023. It powers the chatbot of the same name.",
+            "url": "https://en.wikipedia.org/wiki/Gemini_(language_model)",
+            "title": "Gemini (language model)"
+          }
+        ]
+      },
+      "output_data": {
+        "facts": []
+      }
+    },
+    {
+      "agent": "WriterAgent",
+      "iteration": 1,
+      "input_data": {
+        "question": "Explain the architecture and key innovations of the Transformer model.",
+        "scope": "This research will cover the detailed architecture of the Transformer model, its main components, the novel innovations it introduced compared to prior models, the functioning of its self-attention mechanism, and its applications and impact in the field of machine learning.",
+        "sub_questions": [
+          "What is the overall architecture of the Transformer model?",
+          "What are the main components of the Transformer architecture?",
+          "What key innovations distinguish the Transformer from previous models?",
+          "How does the self-attention mechanism work in the Transformer?",
+          "What are the applications and impact of the Transformer model in machine learning?"
+        ],
+        "all_facts": [
+          {
+            "sub_question": "What is the overall architecture of the Transformer model?",
+            "claim": "The Transformer architecture is based on the multi-head attention mechanism, where text is converted into tokens and then into vectors via word embeddings, and each token is contextualized with others through parallel multi-head attention layers.",
+            "source_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What is the overall architecture of the Transformer model?",
+            "claim": "Transformers do not use recurrent units, which allows them to require less training time compared to earlier recurrent neural architectures like LSTMs.",
+            "source_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What is the overall architecture of the Transformer model?",
+            "claim": "The original Transformer architecture was proposed in the 2017 paper 'Attention Is All You Need' by researchers at Google.",
+            "source_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What is the overall architecture of the Transformer model?",
+            "claim": "The Transformer architecture consists of an encoder and decoder stack, where each layer uses multi-head self-attention and feed-forward neural networks to process input sequences.",
+            "source_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+            "confidence": "medium"
+          },
+          {
+            "sub_question": "What are the main components of the Transformer architecture?",
+            "claim": "The Transformer architecture is based on the multi-head attention mechanism.",
+            "source_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What are the main components of the Transformer architecture?",
+            "claim": "In the Transformer, text is converted into tokens, which are then represented as vectors via a word embedding table.",
+            "source_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What are the main components of the Transformer architecture?",
+            "claim": "Each token is contextualized within the context window using a parallel multi-head attention mechanism at each layer.",
+            "source_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What are the main components of the Transformer architecture?",
+            "claim": "The Transformer architecture does not use recurrent units, which reduces training time compared to RNNs like LSTMs.",
+            "source_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What are the main components of the Transformer architecture?",
+            "claim": "The original Transformer architecture was introduced in the 2017 paper 'Attention Is All You Need' by researchers at Google.",
+            "source_url": "https://en.wikipedia.org/wiki/Attention_Is_All_You_Need",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What key innovations distinguish the Transformer from previous models?",
+            "claim": "The Transformer architecture allows for more efficient parallelization compared to earlier statistical and recurrent neural network approaches.",
+            "source_url": "https://en.wikipedia.org/wiki/Large_language_model",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What key innovations distinguish the Transformer from previous models?",
+            "claim": "Transformers enable handling of longer context lengths in language modeling tasks.",
+            "source_url": "https://en.wikipedia.org/wiki/Large_language_model",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What key innovations distinguish the Transformer from previous models?",
+            "claim": "Transformers support scalable training using higher volumes of data, which contributes to their effectiveness in large language models.",
+            "source_url": "https://en.wikipedia.org/wiki/Large_language_model",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What key innovations distinguish the Transformer from previous models?",
+            "claim": "The Transformer architecture underpins large language models like GPT and BERT, which demonstrate emergent behaviors such as compositional reasoning and specific data retrieval from large datasets.",
+            "source_url": "https://en.wikipedia.org/wiki/Large_language_model",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "How does the self-attention mechanism work in the Transformer?",
+            "claim": "The self-attention mechanism in the Transformer converts text into tokens, which are then represented as vectors via word embeddings, and each token is contextualized within the sequence using a parallel multi-head attention mechanism.",
+            "source_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "How does the self-attention mechanism work in the Transformer?",
+            "claim": "Self-attention assigns 'soft' weights to each token in a sequence, allowing the model to determine the importance of each token relative to others dynamically during the forward pass.",
+            "source_url": "https://en.wikipedia.org/wiki/Attention_(machine_learning)",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "How does the self-attention mechanism work in the Transformer?",
+            "claim": "Unlike recurrent neural networks, the Transformer uses self-attention to allow each token equal access to all other tokens in the sequence directly, rather than relying on sequential processing.",
+            "source_url": "https://en.wikipedia.org/wiki/Attention_(machine_learning)",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "How does the self-attention mechanism work in the Transformer?",
+            "claim": "The Transformer architecture is based entirely on the attention mechanism without recurrent units, enabling faster training and better handling of long-range dependencies in sequences.",
+            "source_url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What are the applications and impact of the Transformer model in machine learning?",
+            "claim": "The Transformer model architecture has been foundational in developing large language models such as BERT, which uses an encoder-only transformer architecture and has significantly improved the state of the art in natural language processing tasks.",
+            "source_url": "https://en.wikipedia.org/wiki/BERT_(language_model)",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What are the applications and impact of the Transformer model in machine learning?",
+            "claim": "GPT models, including GPT-3, are decoder-only transformer models that utilize attention mechanisms to focus on relevant segments of input text, enabling strong zero-shot and few-shot learning capabilities.",
+            "source_url": "https://en.wikipedia.org/wiki/GPT-3",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What are the applications and impact of the Transformer model in machine learning?",
+            "claim": "Generative pre-trained transformers (GPTs) are widely used in generative AI chatbots to generate novel text and other data types, with models evolving to handle multimodal inputs such as text, images, and audio.",
+            "source_url": "https://en.wikipedia.org/wiki/Generative_pre-trained_transformer",
+            "confidence": "high"
+          },
+          {
+            "sub_question": "What are the applications and impact of the Transformer model in machine learning?",
+            "claim": "The Transformer model's impact includes enabling the creation of advanced AI chatbots like ChatGPT, which leverage generative pre-trained transformers to produce human-like text and have inspired many competitor models.",
+            "source_url": "https://en.wikipedia.org/wiki/Generative_pre-trained_transformer",
+            "confidence": "high"
+          }
+        ]
+      },
+      "output_data": {
+        "report": "# Architecture and Key Innovations of the Transformer Model\n\n## Executive Summary\n\nThe Transformer model, introduced in 2017 by Google researchers, revolutionized natural language processing by replacing recurrent neural networks with a novel attention-based architecture. Its core innovation, the multi-head self-attention mechanism, enables efficient parallelization and effective handling of long-range dependencies in sequences. This architecture underpins state-of-the-art large language models such as BERT and GPT, which have significantly advanced machine learning applications, including generative AI chatbots. The Transformer’s design has facilitated scalable training on large datasets, leading to emergent capabilities like compositional reasoning and improved contextual understanding.\n\n## What is the overall architecture of the Transformer model?\n\nThe Transformer architecture is fundamentally based on the multi-head attention mechanism. It processes text by first converting it into tokens, which are then transformed into vector representations through word embeddings. Each token is contextualized relative to others in the sequence using parallel multi-head attention layers. Unlike earlier models such as LSTMs, the Transformer does not rely on recurrent units, which allows it to train more efficiently and faster. The original architecture, proposed in the 2017 paper *Attention Is All You Need* by researchers at Google, consists of an encoder and decoder stack. Each layer in these stacks applies multi-head self-attention followed by feed-forward neural networks to process input sequences effectively [Transformer (deep learning)](https://en.wikipedia.org/wiki/Transformer_(deep_learning)).\n\n## What are the main components of the Transformer architecture?\n\nThe main components of the Transformer architecture include the multi-head attention mechanism, the tokenization and embedding process, and the feed-forward neural networks within each layer. Text input is first tokenized and then mapped into vector space using a word embedding table. Each token’s representation is then contextualized by attending to other tokens in the sequence through parallel multi-head attention layers. This design eschews recurrent units entirely, which reduces training time compared to traditional recurrent neural networks like LSTMs. The architecture was introduced in the seminal 2017 paper *Attention Is All You Need* by Google researchers [Transformer (deep learning)](https://en.wikipedia.org/wiki/Transformer_(deep_learning)), [Attention Is All You Need](https://en.wikipedia.org/wiki/Attention_Is_All_You_Need).\n\n## What key innovations distinguish the Transformer from previous models?\n\nThe Transformer introduced several key innovations that distinguish it from prior models. Most notably, it enables efficient parallelization of training by dispensing with sequential recurrent units, which were a bottleneck in earlier statistical and recurrent neural network approaches. This parallelism allows the model to handle longer context lengths in language modeling tasks more effectively. Additionally, the Transformer supports scalable training on large volumes of data, which is crucial for the development of large language models. These models, such as GPT and BERT, demonstrate emergent behaviors including compositional reasoning and targeted data retrieval from extensive datasets. The Transformer architecture thus forms the foundation for many advances in natural language processing and large-scale machine learning [Large language model](https://en.wikipedia.org/wiki/Large_language_model).\n\n## How does the self-attention mechanism work in the Transformer?\n\nThe self-attention mechanism is central to the Transformer’s operation. It begins by converting text into tokens, which are then represented as vectors via word embeddings. Each token is contextualized within the entire sequence using a parallel multi-head attention mechanism. Self-attention assigns \"soft\" weights to every token in the sequence, allowing the model to dynamically determine the relative importance of each token during the forward pass. Unlike recurrent neural networks, which process tokens sequentially, self-attention allows each token to have direct access to all other tokens in the sequence simultaneously. This design eliminates the need for recurrence, enabling faster training and better modeling of long-range dependencies in sequences [Transformer (deep learning)](https://en.wikipedia.org/wiki/Transformer_(deep_learning)), [Attention (machine learning)](https://en.wikipedia.org/wiki/Attention_(machine_learning)).\n\n## What are the applications and impact of the Transformer model in machine learning?\n\nThe Transformer model has had a profound impact on machine learning, particularly in natural language processing. It serves as the foundational architecture for large language models such as BERT, which uses an encoder-only Transformer architecture and has set new benchmarks across various NLP tasks. Decoder-only Transformer models like GPT-3 utilize attention mechanisms to focus on relevant input segments, enabling strong zero-shot and few-shot learning capabilities. Generative pre-trained transformers (GPTs) are widely employed in generative AI chatbots, capable of producing novel text and other data types. These models have evolved to handle multimodal inputs, including text, images, and audio. The Transformer architecture has enabled the creation of advanced AI chatbots like ChatGPT, which generate human-like text and have inspired numerous competitor models, significantly advancing the field of generative AI [BERT (language model)](https://en.wikipedia.org/wiki/BERT_(language_model)), [GPT-3](https://en.wikipedia.org/wiki/GPT-3), [Generative pre-trained transformer](https://en.wikipedia.org/wiki/Generative_pre-trained_transformer).\n\n## Limitations\n\nWhile the facts presented provide a comprehensive overview of the Transformer architecture and its innovations, some claims have medium confidence, such as the detailed description of the encoder-decoder stack layers. The sources primarily focus on high-level architectural features and applications, with limited technical depth on implementation specifics or mathematical formulations. Additionally, the scope of applications is centered on language models and generative AI, with less coverage on other domains where Transformers have been applied. Future research could explore more detailed empirical evaluations, variant architectures, and broader application areas beyond natural language processing."
+      }
+    }
+  ]
+}
